@@ -59,6 +59,12 @@ MANGROVE_GALLERY = (
     ("ochre_froglight", "ochre_froglight[axis=z]", "verdant_froglight", "verdant_froglight[axis=z]",
      "pearlescent_froglight", "pearlescent_froglight[axis=z]"),
 )
+CHERRY_GALLERY = (
+    ("cherry_log", "cherry_log[axis=z]", "stripped_cherry_log", "stripped_cherry_log[axis=z]",
+     "cherry_planks", "cherry_stairs[facing=north]"),
+    ("cherry_wood", "stripped_cherry_wood", "cherry_slab[type=top]", "cherry_fence",
+     "pink_terracotta", "white_terracotta"),
+)
 
 
 def wall_panel(block, x, first_y, z):
@@ -422,6 +428,86 @@ def mangrove_joins():
     return commands
 
 
+def cherry_gallery():
+    commands = [
+        "gamemode creative @s",
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -12 201 520 12 201 544 minecraft:smooth_stone",
+        "fill -10 202 541 10 208 541 minecraft:gray_concrete",
+    ]
+    for row, group in enumerate(CHERRY_GALLERY):
+        for column, block in enumerate(group):
+            commands.append(wall_panel(block, -8 + 3 * column, 206 - row * 3, 540))
+    commands.append("tp @s 0.5 202 526.5 facing 0.5 204 540")
+    return commands
+
+
+def cherry_garden():
+    commands = [
+        "fill -12 201 546 12 201 572 minecraft:grass_block",
+        "fillbiome -16 196 546 16 213 572 minecraft:cherry_grove",
+        "fill -1 208 547 1 208 548 minecraft:barrier",
+        "setblock -8 202 558 minecraft:cherry_sapling",
+        "setblock 8 202 558 minecraft:cherry_sapling",
+    ]
+    for row, facing in enumerate(("north", "east", "south", "west")):
+        for amount in range(1, 5):
+            x, z = -6 + 4 * (amount - 1), 557 + 4 * row
+            commands.append(f"setblock {x} 202 {z} minecraft:pink_petals[facing={facing},flower_amount={amount}]")
+    commands.append("tp @s 0.5 209 547.5 facing 0.5 202 563")
+    return commands
+
+
+def cherry_petal_detail():
+    return [
+        "fill -1 207 551 1 207 552 minecraft:barrier",
+        "tp @s 0.5 208 552 facing 0.5 202 558",
+    ]
+
+
+def cherry_faces():
+    return [
+        "fill -12 201 574 12 201 587 minecraft:smooth_stone",
+        "setblock -5 206 584 minecraft:cherry_log[axis=x]",
+        "setblock -2 206 584 minecraft:stripped_cherry_log[axis=z]",
+        "setblock 1 206 584 minecraft:pink_terracotta",
+        "setblock 4 206 584 minecraft:white_terracotta",
+        "tp @s 0.5 202 578 facing 0.5 205.5 584",
+    ]
+
+
+def cherry_canopy():
+    return [
+        "fill -12 201 589 12 201 609 minecraft:grass_block",
+        "fillbiome -16 196 589 16 214 609 minecraft:cherry_grove",
+        "fill -5 202 604 -5 205 604 minecraft:cherry_log",
+        "fill -7 204 601 -2 206 605 minecraft:cherry_leaves[persistent=true]",
+        "fill -6 207 601 -3 207 604 minecraft:cherry_leaves[persistent=true]",
+        "setblock 4 204 600 minecraft:cherry_leaves[persistent=true]",
+        "setblock 3 202 602 minecraft:cherry_sapling",
+        "tp @s 0.5 203 593.5 facing -0.5 204.4 602",
+    ]
+
+
+def cherry_joins():
+    commands = [
+        "fill -15 201 611 15 201 638 minecraft:smooth_stone",
+        "fill -1 210 614 1 210 615 minecraft:barrier",
+    ]
+    for column, block in enumerate(("cherry_planks", "pink_terracotta", "white_terracotta")):
+        x = -13 + 9 * column
+        commands.extend([
+            f"fill {x} 201 620 {x + 7} 201 632 minecraft:{block}",
+            f"fill {x} 202 632 {x + 7} 207 632 minecraft:{block}",
+        ])
+    commands.append("tp @s 0.5 211 614.5 facing 0.5 203 628")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -531,6 +617,16 @@ def main():
         "phase_2_mangrove_joins": mangrove_joins(),
     }
     for name, commands in mangrove_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    cherry_views = {
+        "phase_2_cherry": cherry_gallery(),
+        "phase_2_cherry_garden": cherry_garden(),
+        "phase_2_cherry_petal_detail": cherry_petal_detail(),
+        "phase_2_cherry_faces": cherry_faces(),
+        "phase_2_cherry_canopy": cherry_canopy(),
+        "phase_2_cherry_joins": cherry_joins(),
+    }
+    for name, commands in cherry_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     print(output)
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0-dev
+
+- Added cherry logs, stripped wood, planks, and fuller blossom faces with inset foliage.
+- Added cherry saplings and pink petals for the four flowerbed densities, with a matching item sprite.
+- Added pink and white terracotta with repeatable surface textures.
+- Added cherry grove showcase views for petal placement, foliage depth, exposed faces, and adjoining floors and walls.
+
 ## 0.7.0-dev
 
 - Added mangrove logs, stripped wood, planks, and fuller leaves with inset foliage.

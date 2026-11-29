@@ -37,6 +37,8 @@ From the savanna joins, run `/function everforged:phase_2_dark_oak` to place the
 
 From the deepslate tile detail, run `/function everforged:phase_2_mangrove` to place the mangrove gallery. Use `phase_2_mangrove_grove` for the pool and `phase_2_mangrove_propagules` for all five hanging growth stages and the planted forms. Then use `phase_2_mangrove_faces`, `phase_2_mangrove_canopy`, and `phase_2_mangrove_joins` to inspect exposed faces, inset foliage, and adjoining surfaces.
 
+From the mangrove joins, run `/function everforged:phase_2_cherry` to place the cherry gallery. Use `phase_2_cherry_garden` and `phase_2_cherry_petal_detail` to inspect petal densities and rotations. Use `phase_2_cherry_faces`, `phase_2_cherry_canopy`, and `phase_2_cherry_joins` to check exposed faces, blossom interiors, and adjoining floors and walls.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

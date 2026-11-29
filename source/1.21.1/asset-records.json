@@ -39,6 +39,18 @@
     "source_sha256": "b62f2738a0caedc94cf73f22c5bf58f5497f6b2f1540840f4747f8bfe6d93f14",
     "stage": "in_game_tested"
   },
+  "assets/everforged/textures/block/cherry_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "672fa2d7ea4c65a8ce70e9df44553884e1b047cc5e3fa6cff6ade2278d8fc6a3",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d17bf0175f1cac97c60cfc75edd19d07813b2f0a8897635815b130b83c392b3b",
+    "stage": "in_game_tested"
+  },
   "assets/everforged/textures/block/dark_oak_leaves_interior.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
@@ -172,6 +184,16 @@
     ],
     "sha256": "c83b2fe24b3a925632b98d556b7eba0787f9886434b6ed7c4d00c865ec8836d4",
     "source": "Everforged leaf cube with three inset, double-sided tinted leaf planes",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/models/block/cherry_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "ce3803d22733be4d0544d6e748f38875aa900d0d5eb062fe02b38246afeba93b",
+    "source": "Everforged full outer faces and three double-sided inset blossom planes",
     "stage": "in_game_tested"
   },
   "assets/minecraft/models/block/chiseled_stone_bricks.json": {
@@ -432,6 +454,67 @@
     "sha256": "a772b70321a90ef895744c0056bb9bb166f2c138ed1a243dca78ce60b520a74a",
     "source": "OpenAI ImageGen original for calcite, finished for a 64x64 tile",
     "source_sha256": "a9572967fbb1aabc09120b7adda3f3146d86554660d8e473871f4532dfd9965e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cherry_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "94e08de01a91c7a4566b6b6376f98fcd8bed184a815d50983b68ac3e4858e1eb",
+    "source": "Original ImageGen cherry blossom canopy with distributed gaps and edge coverage fitted for adjoining blocks",
+    "source_sha256": "cb1ac17f424df7abe77c4302e90efa7b8396a0641eb1a0aee7704d70965dcf12",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cherry_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "687e0387b06d61e1f93483e6737c16014bc0e73981a8f91ee8c4e64e8ccd9c0c",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d750791571bc7eda1d68c7062c5796662c4b49152b7cab58a4a35d712b7c39c8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cherry_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b5861dc47efa06e9f1e95c53abc0af80d62beb1887fa013ca4093004f1eeaecb",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "473480243fd4c4d2577d8540575fe3552cebc5d0ae8ccd4963f541f14d44069d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cherry_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "2358d7f335b4921966f80f829c2c8f7b04c89b9377703762c0dad3e9df3dff1a",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "35825a09c31db637667bda3de3b34292693e13c347565478dbe9225b5f50ba82",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cherry_sapling.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "40232e2af16b6c0ee452adb817188d88f45cd27505cd07c4ccadedf51a4f3dbb",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "873e82ece92411766c55827b3c0174c7dd34c21dd429db1165f20f6eef031e3b",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/chiseled_stone_bricks.png": {
@@ -1480,6 +1563,42 @@
     "source_sha256": "3b73205cd4d03b94ad5bc57691d0e9d27f8154a35b2c5b51d2e30373eb6f7520",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/pink_petals.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0dfadb49bbf35c394bbf70e6a30bfb0814381fa05d1cdcb4bba161994c979832",
+    "source": "OpenAI ImageGen blossom stamps fitted to all four vanilla flowerbed UV quadrants",
+    "source_sha256": "27c79a14c2dd4055ae2448179e04566eecb494e9f398e2e0d1b385822351f759",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pink_petals_stem.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9df66523ae450ab03d918ca7e1d0f2fd586bd7937f4dadd5404f1072cd2e6c1b",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "b55a388524e4523b72c62f7042c5fc27f4d5adc27bf62fc144d78704b3d9bc97",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pink_terracotta.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "b19aa501b8b632719b45285f6d4198c9e52f055b0872d66c22cbe959474f0ab4",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "646e1a57870019c13c24d4f6aa04fad78f02490a0f2aa6c409adb434f8830006",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/polished_andesite.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -1885,6 +2004,30 @@
     "source_sha256": "7196da961f5808d4ab2275ba7f848ebb94fccd0824be382a885087a37ed01f07",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/stripped_cherry_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4bfb74481b804ccb4d8c2baa6ca0e90bec3a0ae9175a1fb1aef294f196ca7cd5",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "e7b79f0891d964f2d109e8add906798ae68e30672314b39334c980d31b2c4627",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_cherry_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c6633e2938d07da3e85b64102a6bfe335c1cca08ca3eec04f26c4a229732ca58",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d9fbf44eb7f85d2a6edb9834e7699cf3a1a7c4a87055a35794d16c4b01169a51",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/stripped_dark_oak_log.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
@@ -2065,6 +2208,18 @@
     "source_sha256": "344a9824b67534ee156ea4eda7c48e8c1023dcb0e4b7b4bd222e4b7edf098578",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/white_terracotta.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "cab6e8827c07f96686229e715bf686f9dbe0f054698438ebd59c4f60ffe760c8",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "83b7cd8a25c7d36028fd8be48069e92d51884bb1b31997a6f9278f07aa46782f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/apple.png": {
     "automated_validation": "passed",
     "seamless": false,
@@ -2110,6 +2265,18 @@
     "sha256": "fb32ef3ad0523a3f5be3720ca7c49a9cbba3ed2d78fbf2126a97154dc9c1a4e7",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "df10e0491c666309f8e14bb663d25efec786df2c0d9efd4e5ed5d2772b786e39",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/pink_petals.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "966ae255423b3724dee45f6da0efc438cab19fa1d3d9b08a468f2a70eec7641d",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "b4be4557f5a28107a0feb0f4c6359d20d23b7909230db8eede413a6fc3c24326",
     "stage": "in_game_tested"
   },
   "icons/pbr.png": {
