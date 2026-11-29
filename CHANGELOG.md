@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0-dev
+
+- Added 21 original 64×64 birch, woodland plant, sandstone, smooth and polished stone, and quartz textures.
+- Added top, bottom and side artwork for the new building families, plus the separate smooth stone slab edge.
+- Added solid-face coverage checks and new showcase views for end grain, plant cutouts and undersides.
+- Removed the gray trim from the quartz sides after checking stacked blocks in-game.
+- Reworked oak, spruce and birch canopies with fuller outer faces, visible gaps and inset planes made from the same original foliage.
+
 ## 0.2.0-dev
 
 - Added 20 original terrain, spruce, vegetation and masonry textures shared by the three editions.

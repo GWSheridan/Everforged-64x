@@ -1,9 +1,55 @@
 {
+  "assets/everforged/models/block/layered_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "58af055acda1d5442e1999f1c0cfb10f5ebacee570b91245e9d78afa24ba9ffc",
+    "source": "Everforged leaf cube with three inset, double-sided tinted leaf planes",
+    "stage": "in_game_tested"
+  },
   "assets/everforged/models/block/stone_flecked.json": {
     "automated_validation": "passed",
     "sha256": "6ecd1b11797b4a15f8e99be2f680b6884e55ef3a87f422ed81decf3d34c67aa7",
     "source": "Everforged native cube variant model",
     "stage": "model_complete"
+  },
+  "assets/everforged/textures/block/birch_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e2c7f84207e3c63ba842cc808d82a4f253898f255bba8264667793d00d1eb198",
+    "source": "OpenAI ImageGen foliage prepared for the approved inset cutout density",
+    "source_sha256": "b62f2738a0caedc94cf73f22c5bf58f5497f6b2f1540840f4747f8bfe6d93f14",
+    "stage": "in_game_tested"
+  },
+  "assets/everforged/textures/block/oak_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2c3be3fa878ea6fbb6c15f70164458fcc4114b79479e58fe5b06f01f074a2e75",
+    "source": "OpenAI ImageGen foliage prepared for the approved inset cutout density",
+    "source_sha256": "15e6ae0c742fb0d4176b5d8ebfcc5aac0e103f510b1b870aef208b7d4fc282d4",
+    "stage": "in_game_tested"
+  },
+  "assets/everforged/textures/block/spruce_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "28d1780bc345517a1e2672893c7258b90c3175dfa1187c22c59ed05c3f5be8a4",
+    "source": "OpenAI ImageGen foliage prepared for the approved inset cutout density",
+    "source_sha256": "490629ea823aeae9feb139a241798d4ef44e882e52647d0cfe5a61a7f465ee81",
+    "stage": "in_game_tested"
   },
   "assets/everforged/textures/block/stone_flecked.png": {
     "automated_validation": "passed",
@@ -18,11 +64,41 @@
     "source": "Everforged weighted vanilla blockstate variant",
     "stage": "model_complete"
   },
+  "assets/minecraft/models/block/birch_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "c83b2fe24b3a925632b98d556b7eba0787f9886434b6ed7c4d00c865ec8836d4",
+    "source": "Everforged leaf cube with three inset, double-sided tinted leaf planes",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/models/block/chiseled_stone_bricks.json": {
     "automated_validation": "passed",
     "sha256": "999c15f31500600baa6b8f5cf7e4a205d112ee6ef28b34a22698d18ae1ad61f3",
     "source": "Everforged hand-authored recessed relief geometry",
     "stage": "model_complete"
+  },
+  "assets/minecraft/models/block/oak_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "9a8b7c4ac79ff2bec427ce4eef18c636f006417edd664a2f63ef691a2349b29b",
+    "source": "Everforged leaf cube with three inset, double-sided tinted leaf planes",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/models/block/spruce_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "815015c8cca59b3790b1d8485515fbc8f986b03ee55cbcf164a0f4e429d4f238",
+    "source": "Everforged leaf cube with three inset, double-sided tinted leaf planes",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/optifine/texture.properties": {
     "automated_validation": "passed",
@@ -58,6 +134,66 @@
     "sha256": "ca6b60defb4525131fc892d300bd48f24d81ba065c116c4a970e1234b76e2a44",
     "source": "OpenAI ImageGen original for basalt_top",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/birch_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ff2e089200d84b274be1492a495bef6fb8f2ffb7a213ba2217c023c0287fc32c",
+    "source": "OpenAI ImageGen outer foliage repaint with additional leaf clusters and slightly fuller cutout coverage",
+    "source_sha256": "8836cc96a2063b23a0c1127e0f536a5c284a69905df36e73b7eb611b20dee55a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/birch_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "50abdb03bbf3d7e68763db6d38a46b8559f4f2612194435a7b083f9e92454ea5",
+    "source": "OpenAI ImageGen original for birch_log, palette and edge finishing for 64x64 output",
+    "source_sha256": "dd4a8dd7f101b988434d4a9e49476cf0c257421ae7ba2befd980c03697f1fb6c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/birch_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f1750a0e29650cc83c5029e197e2588456d0c07ea3de1b6de5426a0cd356f0b1",
+    "source": "OpenAI ImageGen original for birch_log_top, palette and edge finishing for 64x64 output",
+    "source_sha256": "333c5c0b24e9ba699404b49ab314ae98900aabe40b1c0f78129c5d6834bb03de",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/birch_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "2a46b629b045a96233b4fc6d38452d1e0918be1aa1a112b70abe375de856dc8b",
+    "source": "OpenAI ImageGen original for birch_planks, palette and edge finishing for 64x64 output",
+    "source_sha256": "6b6ffe0581edd28dd836c08a764e3685e2da2870368876bb98e7f32df36312bf",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/birch_sapling.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8e3b6ab1b84e8acaba4fac9d580a0638edf0d05e25eddb9661b648df49852a16",
+    "source": "OpenAI ImageGen original for birch_sapling, bottom-aligned stem and preserved ImageGen alpha",
+    "source_sha256": "3f4ce3dbdf2d2c8314a39415887fa53d842b4bf842c181568d614cf9f7760511",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/bricks.png": {
     "automated_validation": "passed",
@@ -149,6 +285,18 @@
     "seamless": true,
     "sha256": "e2482e2bdb5be735dc020ea6f142cedb4cde96c6c4aa0a87e5a305ef28f76bde",
     "source": "OpenAI ImageGen original copper inclusions on Everforged stone artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cut_sandstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ba03924b5d5bac68e4902b761949708bcb75ec5e91d8e0d167d165f26f21f3a9",
+    "source": "OpenAI ImageGen original for cut_sandstone, palette and edge finishing for 64x64 output",
+    "source_sha256": "185808ec02d97a0884687fa5698daff3a932470f0c6f4681f4f3b593bd20569b",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/deepslate.png": {
@@ -412,6 +560,18 @@
     "source": "OpenAI ImageGen original lapis inclusions on Everforged stone artwork",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/lily_of_the_valley.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "356483d72d234c7d37e041c1084210df3693c027dda57b480b33f5c5ced142f9",
+    "source": "OpenAI ImageGen original for lily_of_the_valley, bottom-aligned stem and preserved ImageGen alpha",
+    "source_sha256": "b49f88ae3843442d8fcc54b8874f31b5e647c8d139f845103155e80a06a408a4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/magma.png": {
     "animation": "complete",
     "automated_validation": "passed",
@@ -481,10 +641,15 @@
   },
   "assets/minecraft/textures/block/oak_leaves.png": {
     "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
     "seamless": false,
-    "sha256": "5280fc14c86f8fbb98275c54ddbba76fefb82b29e9f34e1d846212b69d49f89a",
-    "source": "OpenAI ImageGen biome-tinted oak leaf canopy",
-    "stage": "automated_validation_passed"
+    "sha256": "ad5ed09a45bd478088095411bf7d0427bce3c399dbc3e4f20435b166d4ebc386",
+    "source": "OpenAI ImageGen outer foliage repaint with additional leaf clusters and slightly fuller cutout coverage",
+    "source_sha256": "45818564d68ab7aa46e9dc408f4a0ab5c23b8b5d145b95a5f3fd848df6cbe3cb",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/oak_log.png": {
     "automated_validation": "passed",
@@ -530,6 +695,54 @@
     "source": "OpenAI ImageGen original for obsidian",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/oxeye_daisy.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5c7aaf919ff6854350a80b8a4638f27eef7abdef20e173109d0e38eb9a803f07",
+    "source": "OpenAI ImageGen original for oxeye_daisy, bottom-aligned stem and preserved ImageGen alpha",
+    "source_sha256": "0f65e25626fd92e09bf8701ba432257bb2a68f0dd3e6b42dcdc385d848a75b2f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/polished_andesite.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1e6d58083d901b0a9458f483803912f5586c957889786f3dbbccbac9c3b53106",
+    "source": "OpenAI ImageGen original for polished_andesite, palette and edge finishing for 64x64 output",
+    "source_sha256": "068d60ae2b3b056d0a82da08333bac2e034b0846fd9527307a87729d2a9a0af0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/polished_diorite.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9921759aee9540ed2fd9fcf3fa0705a7000732b2e7b45a8900817810b8b021e5",
+    "source": "OpenAI ImageGen original for polished_diorite, palette and edge finishing for 64x64 output",
+    "source_sha256": "d70e6db2d26a09ddd7efdd5ee68f336805e1e827fc7a25f06e8904b156537329",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/polished_granite.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "60ca0bc890be80a1fa9cddd929543a90e58de79f544d2269182453da98f323c5",
+    "source": "OpenAI ImageGen original for polished_granite, palette and edge finishing for 64x64 output",
+    "source_sha256": "d438e90ecbe1319b35a3feb7272bf74cf7770035a1cd897e0885058a0d66dd25",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/polished_tuff.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
@@ -552,6 +765,42 @@
     "sha256": "5cf65331981c15e864adc77ad7d0dc85b869b515d0f830832635183c884e9d33",
     "source": "OpenAI ImageGen poppy with bottom-aligned stem",
     "source_sha256": "b162d6fb5ca6b6d9775cfeb7c3cb5869e20521b2df2d9c658bc685f32d6fb9f2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/quartz_block_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c7f16fd5c1e13186e37730b2946956b9b6dde86405da226340cf165e94403540",
+    "source": "OpenAI ImageGen original for quartz_block_bottom, palette and edge finishing for 64x64 output",
+    "source_sha256": "e15f00e0b224d0577c49b1c90421d9e1500655812e52c3360df897449bc1918e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/quartz_block_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9e7e21c02b8c9c637cabdc2875670e0a59d8ab66e24710e41c4c4d3b2d6d567e",
+    "source": "OpenAI ImageGen revision with the horizontal gray trim removed from the continuous quartz face",
+    "source_sha256": "961d499ccce8bf9035300e3bf72b2f2004e8e31bf44f4288995810628c3ae62d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/quartz_block_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "35622b86f53d8da8dc3e920cf233bb6f724face50e4adca8f43ffac4ff4ef8fc",
+    "source": "OpenAI ImageGen original for quartz_block_top, palette and edge finishing for 64x64 output",
+    "source_sha256": "9dadeb25df83d0d1a382518782a6ced6d4f3c4a6b9160799086c22d42a39f04e",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/red_sand.png": {
@@ -588,6 +837,66 @@
     "source": "OpenAI ImageGen original for sand",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/sandstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "e235f9f85308c9b59585fb7915b65fc2ecbd9b6c3df3c36d06a4239886374947",
+    "source": "OpenAI ImageGen original for sandstone, palette and edge finishing for 64x64 output",
+    "source_sha256": "c66e67688aedbc9cd62bf981d7d683d621000fa50060cafa58007d77efe4f31b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/sandstone_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "370274c87414265e01334dbfbbffda28359c56802a4ab7398e65bf45b457d51f",
+    "source": "OpenAI ImageGen original for sandstone_bottom, palette and edge finishing for 64x64 output",
+    "source_sha256": "42150a786005cc5c19d2316dddb931752907a13695813b93d2fee01bbdfd0cad",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/sandstone_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "eed7fd61520e8933b5ddb2bf67788db5431444b052f5b1e4bbceacd300679e2c",
+    "source": "OpenAI ImageGen original for sandstone_top, palette and edge finishing for 64x64 output",
+    "source_sha256": "c02d781aee82030643166dab629274957e1d157eef4a5187879c3678472fdb65",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smooth_stone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f5349c8248535f1c83d985426fbf867f61e03e6a335cb92fd67c20732a486b74",
+    "source": "OpenAI ImageGen original for smooth_stone, palette and edge finishing for 64x64 output",
+    "source_sha256": "f1935f83aab7277597d572929f77ee5502aff3ae35cf41f5add8465109233de5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smooth_stone_slab_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5f7a81c0976fb77e0fd096f488c0480beebf071fb8cf6ae3b8061a95dae80eb4",
+    "source": "OpenAI ImageGen original for smooth_stone_slab_side, palette and edge finishing for 64x64 output",
+    "source_sha256": "6ec9b3d0c3e5b828bcc3f27d7f884156daf9207fedb1584e0346a2a91b0b064d",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/snow.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
@@ -602,14 +911,14 @@
   },
   "assets/minecraft/textures/block/spruce_leaves.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": false,
-    "sha256": "404bb6f837c93287d8a07c38fe10b8a1654dab85913bb6ef01261ac6bf0cdad4",
-    "source": "OpenAI ImageGen second generation with neutral grayscale and actual canopy holes",
-    "source_sha256": "a8b81119c771ecd69f2b3f75665f7fbd61425687729349943fe6172ff50fd26b",
+    "sha256": "f00b8b2084a556b2797cfb0c38cd47c79b7f0c410f8fe8f36982e6db253392b0",
+    "source": "OpenAI ImageGen outer foliage repaint with additional leaf clusters and slightly fuller cutout coverage",
+    "source_sha256": "beeab92b2838e18202b17a7fc118201d0f36f40de43d878535029e7bfe81aa1e",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/spruce_log.png": {
@@ -681,6 +990,30 @@
     "sha256": "ca36dc960663dbf7e699a272670e34081688206f017a0940c263998ef783c2e5",
     "source": "OpenAI ImageGen original for stone_bricks, finished for a 64x64 tile",
     "source_sha256": "980c8324ce92dc8f6d2d4c0840c8c681191a01dd96268155da0068a5fde62eec",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_birch_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "6acc50471469e695fbac423f0a21e1c1fa19fa198afde5913d923c11fd4c9b4a",
+    "source": "OpenAI ImageGen original for stripped_birch_log, palette and edge finishing for 64x64 output",
+    "source_sha256": "2109aa1a27d7806f40becc1749c8117859fad2d4af06e8587abc317b88ee13a9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_birch_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ba1146359bf800e6876c88fbfff8d3536999d6cfd9d150a19327fb4b510a6d9e",
+    "source": "OpenAI ImageGen original for stripped_birch_log_top, palette and edge finishing for 64x64 output",
+    "source_sha256": "7196da961f5808d4ab2275ba7f848ebb94fccd0824be382a885087a37ed01f07",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/stripped_spruce_log.png": {

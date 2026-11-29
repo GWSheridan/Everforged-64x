@@ -1,0 +1,7 @@
+{
+  "parent": "everforged:block/layered_leaves",
+  "textures": {
+    "all": "minecraft:block/birch_leaves",
+    "interior": "everforged:block/birch_leaves_interior"
+  }
+}

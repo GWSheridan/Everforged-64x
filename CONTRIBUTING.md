@@ -27,4 +27,10 @@ To make the review room, create a disposable Creative world with commands enable
 python tools/showcase.py "path/to/QA World/datapacks/everforged"
 ```
 
-The functions place the panels at fixed coordinates. Use a disposable world so the structures and test settings are isolated. Run `/function everforged:phase_2` from the first review room to place the Phase 2 masonry and spruce displays. Then run `/function everforged:phase_2_grove` to inspect the plants.
+The functions place the panels at fixed coordinates. Use a disposable world so the structures and test settings are isolated. Run `/function everforged:phase_2` from the first review room to place the Phase 2 masonry and spruce displays. Then run `/function everforged:phase_2_grove` to inspect the plants. From that grove, `/function everforged:phase_2_birch` places the birch and masonry gallery. Use `/function everforged:phase_2_birch_grove` and `/function everforged:phase_2_birch_faces` to inspect plant cutouts and elevated block undersides. From the underside view, run `/function everforged:phase_2_canopies` to compare neighboring birch, spruce and oak leaf blocks, then `/function everforged:phase_2_canopy_detail` to inspect each interior.
+
+Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
+
+```console
+python tools/audit_faces.py path/to/1.21.1.jar path/to/preview.zip birch_log sandstone sandstone_stairs quartz_block
+```
