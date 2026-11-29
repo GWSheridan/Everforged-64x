@@ -33,6 +33,8 @@ From the canopy detail platform, run `/function everforged:phase_2_jungle` to pl
 
 From the continuity review, run `/function everforged:phase_2_acacia` to place the savanna gallery. Use `phase_2_acacia_plants` and `phase_2_acacia_faces` for the planting and underside views, then use `phase_2_acacia_canopy` and `phase_2_acacia_joins` to compare adjoining leaf blocks and building surfaces.
 
+From the savanna joins, run `/function everforged:phase_2_dark_oak` to place the dark forest gallery. Use `phase_2_dark_oak_mushrooms` and `phase_2_dark_oak_faces` to inspect both mushroom sizes and the exposed faces, then use `phase_2_dark_oak_canopy` and `phase_2_dark_oak_joins` to inspect foliage depth and adjoining materials. Use `phase_2_dark_oak_tile_detail` for a close view of the tile joints.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

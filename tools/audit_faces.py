@@ -11,14 +11,24 @@ from packlib import image_from, parse_json, resource_name
 from validate import FACE_NAMES
 
 
-def state_models(state):
+def state_choices(state):
     variants = list(state.get("variants", {}).values())
     variants.extend(part["apply"] for part in state.get("multipart", []))
     return [
-        choice["model"]
+        choice
         for variant in variants
         for choice in (variant if isinstance(variant, list) else [variant])
     ]
+
+
+def rotate_face(direction, choice):
+    """Apply the blockstate's X turn before its Y turn."""
+    for axis, cycle in (("x", ("north", "down", "south", "up")),
+                        ("y", ("north", "east", "south", "west"))):
+        if direction in cycle:
+            quarter_turns = choice.get(axis, 0) // 90
+            direction = cycle[(cycle.index(direction) + quarter_turns) % 4]
+    return direction
 
 
 def face_textures(read_asset, model_id):
@@ -67,23 +77,25 @@ def audit(client, archive, blocks):
 
     for block in blocks:
         state = parse_json(read_asset(resource_name(block, "blockstates", ".json")))
-        choices = state_models(state)
+        choices = state_choices(state)
         if not choices:
             raise ValueError(f"{block}: no blockstate model choices")
         variant_count += len(choices)
         multipart = "multipart" in state
         all_directions = set()
-        for model in dict.fromkeys(choices):
+        for choice in choices:
+            model = choice["model"]
             if model not in models:
                 try:
                     models[model] = face_textures(read_asset, model)
                 except (KeyError, ValueError) as error:
                     raise ValueError(f"{block}, {model}: {error}") from error
-            directions = {direction for direction, _ in models[model]}
+            faces = [(rotate_face(direction, choice), texture) for direction, texture in models[model]]
+            directions = {direction for direction, _ in faces}
             if not multipart and directions != FACE_NAMES:
                 raise ValueError(f"{block}, {model}: missing an exposed face direction")
             all_directions.update(directions)
-            for direction, texture in models[model]:
+            for direction, texture in faces:
                 textures[texture].add(f"{block} {direction}")
         if multipart and all_directions != FACE_NAMES:
             raise ValueError(f"{block}: multipart model set is missing an exposed face direction")

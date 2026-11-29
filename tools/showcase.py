@@ -43,6 +43,14 @@ ACACIA_GALLERY = (
     ("mud", "packed_mud", "mud_bricks", "mud_brick_stairs[facing=north]",
      "mud_brick_slab[type=top]", "mud_brick_wall"),
 )
+DARK_OAK_GALLERY = (
+    ("dark_oak_log", "dark_oak_log[axis=z]", "stripped_dark_oak_log", "stripped_dark_oak_log[axis=z]",
+     "dark_oak_planks", "dark_oak_stairs[facing=north]"),
+    ("red_mushroom_block", "brown_mushroom_block", "mushroom_stem", "mushroom_stem[north=false]",
+     "mycelium", "mycelium[snowy=true]"),
+    ("deepslate_bricks", "cracked_deepslate_bricks", "deepslate_tiles",
+     "deepslate_tile_stairs[facing=north]", "deepslate_brick_slab[type=top]", "deepslate_tile_wall"),
+)
 
 
 def wall_panel(block, x, first_y, z):
@@ -231,6 +239,83 @@ def acacia_joins():
     ]
 
 
+def dark_oak_gallery():
+    commands = [
+        "gamemode creative @s",
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -12 201 282 12 201 303 minecraft:smooth_stone",
+        "fill -10 202 302 10 210 302 minecraft:light_gray_concrete",
+    ]
+    for row, group in enumerate(DARK_OAK_GALLERY):
+        for column, block in enumerate(group):
+            commands.append(wall_panel(block, -8 + 3 * column, 208 - row * 3, 301))
+    commands.extend([
+        "fill 7 207 301 8 207 301 minecraft:snow",
+        "tp @s 0.5 202 287.5 facing 0.5 205 301",
+    ])
+    return commands
+
+
+def dark_oak_mushrooms():
+    return [
+        "fill -11 201 305 11 201 325 minecraft:mycelium",
+        "fill -1 201 311 1 201 316 minecraft:grass_block",
+        "fillbiome -12 198 305 12 213 325 minecraft:dark_forest",
+        "setblock -3 202 314 minecraft:red_mushroom",
+        "setblock 0 202 314 minecraft:dark_oak_sapling",
+        "setblock 3 202 314 minecraft:brown_mushroom",
+        "fill 5 202 320 5 205 320 minecraft:mushroom_stem",
+        "fill 3 206 319 7 206 321 minecraft:red_mushroom_block",
+        "fill 4 207 319 6 207 321 minecraft:red_mushroom_block",
+        "fill -5 202 321 -5 204 321 minecraft:mushroom_stem",
+        "fill -7 205 319 -3 205 323 minecraft:brown_mushroom_block[down=false]",
+        "tp @s 0.5 202 307.7 facing 0.5 203 319",
+    ]
+
+
+def dark_oak_faces():
+    return [
+        "fill -12 201 327 12 201 339 minecraft:smooth_stone",
+        "setblock -5 206 338 minecraft:brown_mushroom_block[down=false,north=false]",
+        "setblock -2 206 338 minecraft:red_mushroom_block[down=false]",
+        "setblock 1 206 338 minecraft:dark_oak_log[axis=x]",
+        "setblock 4 206 338 minecraft:stripped_dark_oak_log[axis=z]",
+        "tp @s 0.5 202 332 facing 0.5 205.5 338",
+    ]
+
+
+def dark_oak_canopy():
+    return [
+        "fill -12 201 341 12 201 364 minecraft:grass_block",
+        "fillbiome -12 198 341 12 213 364 minecraft:dark_forest",
+        "fill -5 202 358 -5 204 358 minecraft:dark_oak_log",
+        "fill -7 204 356 -2 206 359 minecraft:dark_oak_leaves[persistent=true]",
+        "fill -6 207 356 -3 207 358 minecraft:dark_oak_leaves[persistent=true]",
+        "setblock 4 204 355 minecraft:dark_oak_leaves[persistent=true]",
+        "tp @s 0.5 203 348 facing -0.5 204.4 357",
+    ]
+
+
+def dark_oak_joins():
+    commands = [
+        "fill -15 201 367 15 201 393 minecraft:smooth_stone",
+        "fill -1 210 370 1 210 371 minecraft:barrier",
+    ]
+    for row, group in enumerate((
+        ("dark_oak_planks", "mycelium", "deepslate_tiles"),
+        ("red_mushroom_block", "brown_mushroom_block", "deepslate_bricks"),
+    )):
+        for column, block in enumerate(group):
+            x, z = -13 + 9 * column, 376 + 8 * row
+            commands.append(f"fill {x} 201 {z} {x + 7} 201 {z + 6} minecraft:{block}")
+    commands.append("tp @s 0.5 211 370.5 facing 0.5 201 383")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -317,6 +402,19 @@ def main():
         "phase_2_acacia_joins": acacia_joins(),
     }
     for name, commands in acacia_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    dark_oak_views = {
+        "phase_2_dark_oak": dark_oak_gallery(),
+        "phase_2_dark_oak_mushrooms": dark_oak_mushrooms(),
+        "phase_2_dark_oak_faces": dark_oak_faces(),
+        "phase_2_dark_oak_canopy": dark_oak_canopy(),
+        "phase_2_dark_oak_joins": dark_oak_joins(),
+        "phase_2_dark_oak_tile_detail": [
+            "fill 8 204 372 10 204 374 minecraft:barrier",
+            "tp @s 9.5 205 373.5 facing 9.5 201 379",
+        ],
+    }
+    for name, commands in dark_oak_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     print(output)
 

@@ -39,6 +39,18 @@
     "source_sha256": "b62f2738a0caedc94cf73f22c5bf58f5497f6b2f1540840f4747f8bfe6d93f14",
     "stage": "in_game_tested"
   },
+  "assets/everforged/textures/block/dark_oak_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0d21e48387efe137345c7afb9b9a709fe472e15cd9fd1ea4277444d0eca8e27b",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "9b4346a2bc70aaccdba7ef0e19d619077b883487bf9ad9dc73aee7c008d5076b",
+    "stage": "in_game_tested"
+  },
   "assets/everforged/textures/block/jungle_leaves_interior.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
@@ -98,6 +110,16 @@
     "source": "Everforged native texture coordinate lock for rotated terrain blockstates",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/blockstates/mycelium.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "262e3458f368d01d7ecc7db7d3c4a8c9a34e064c53d8571a2dfc1a11eb92c195",
+    "source": "Everforged UV lock for adjoining rotated mycelium blocks",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/blockstates/red_sand.json": {
     "automated_validation": "passed",
     "sha256": "41b114b0a1a49bb54ed4ceaf546ef9571eab9a047be8be2c0fc76c8cc82fb272",
@@ -145,6 +167,16 @@
     "sha256": "999c15f31500600baa6b8f5cf7e4a205d112ee6ef28b34a22698d18ae1ad61f3",
     "source": "Everforged hand-authored recessed relief geometry",
     "stage": "model_complete"
+  },
+  "assets/minecraft/models/block/dark_oak_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "5732299ed936ae69c92ddff65fff5676d9fc91910278007d0ef0d8b27c7930d9",
+    "source": "Everforged full outer faces and three double-sided tinted inset foliage planes",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/models/block/jungle_leaves.json": {
     "automated_validation": "passed",
@@ -344,6 +376,30 @@
     "source_sha256": "98ef7eb7b9bd3a21939bd0649e99cb4ead152d42e20b1d2d93bd6e159b2759ae",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/brown_mushroom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b175916999095484ae7096d9a173d0ba86146efed85bb87bd982cf6b0e784982",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "f83cc0f90b4038fdd2a46c781ff11b9d58536c36f8c74ffc54421b3cb21aff5b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/brown_mushroom_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "48b6d42d4e840790ecbbdc20ef57933906cf0c7239eb773e19a31fdf92786f81",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "3d78fedb943b3845328d9711591f10a33a3a318ffe1fa15f5c32d319abed3553",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/calcite.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
@@ -472,6 +528,19 @@
     "source": "OpenAI ImageGen original copper inclusions on Everforged stone artwork",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/cracked_deepslate_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "cbfbdbde29bbb9bae583f9897fe525541bc5409e6c4e27711b9faba3ddd6b544",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "bc8a664124b72db78d1d170b4e997c7a4ad06c792832fa0d2bebbeb93cd0bf93",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/cracked_stone_bricks.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
@@ -513,6 +582,67 @@
     "source_sha256": "185808ec02d97a0884687fa5698daff3a932470f0c6f4681f4f3b593bd20569b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/dark_oak_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6b3c3451d6ce6b240b05c7b392d9909bc8d46bba4d4003f54cf3ae6e60dc9ef2",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "31cd8ee42a44cd86ed001de21cde4478749757140b4fccb0ae198f930ec59945",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dark_oak_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "3e455642f2a325fbacf70a50ab1c6a03034128ce9fa7e528be82ea2b4cb1faaa",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "475738a07f1850958169cf74758ac1c2cbe67eccd5e31628f054ba497cfa4644",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dark_oak_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bbf2a1631658a84ea87db010dbfc1b6a8678d29b093a7ba4aeee1ca39a7bb339",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "44b8f557bf11e64338cd6675050422ed85ad87e372fe2b57e59df6bac6bbc285",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dark_oak_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "80f76aefdbb60699291486931263d65dbc3618d54fe9d26c82d00ab34a1fc08d",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "5e2e94894f2099e82d11a08dcd1c5192b2ae39c983476474fed473373aa66b99",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dark_oak_sapling.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5a1821c583c7b2bad83f4038df6121edf7822fa4304d0dfd472dd0f1fd738d4c",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "46b1854a2c81c529284e073f4e2a673e439447ec8a09a7556a011c88d972a02c",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/dead_bush.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
@@ -534,6 +664,19 @@
     "seamless": true,
     "sha256": "c4861f6cc98f77ad4bbbbe1ce0a35d6593f34d7e69be47e2a242d049248c0090",
     "source": "OpenAI ImageGen original for deepslate",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/deepslate_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "90c803bfa9df4d3f8f75e8828a095383550d0cfa2e4daaf45d5b8dbdaee72c16",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "4f115ed9b07483fec45520fae891426bcab1f60d81b1f1937c51bd4d9ab97aaf",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/deepslate_coal_ore.png": {
@@ -622,6 +765,18 @@
     "seamless": true,
     "sha256": "99c43d4a4f7f6b9f5abc2b02b18263e09917405112624e072d345a26027d8644",
     "source": "OpenAI ImageGen original redstone inclusions on Everforged deepslate artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/deepslate_tiles.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "81b8fb5ae44079ed56a3a331d1f329b786c4303015ab56edba0721d26c437889",
+    "source": "OpenAI ImageGen deepslate diffuse with even readable grout and periodic 64px finishing",
+    "source_sha256": "04ac2f7bd92e62e3e3340ba32888c2512b6782509796d234d0fd05a5ba8ae49d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/deepslate_top.png": {
@@ -740,6 +895,19 @@
     "seamless": false,
     "sha256": "3513d253fc29114380e640628dd26b6cec0229990409d3a936e45c86c0cc8ab8",
     "source": "OpenAI ImageGen biome-tinted grass fringe",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/grass_block_snow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "3296ddb9dbed95f23010ba8e713b68be16779d74303942fbc5154dadfeb48cd5",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d14ee0e9cd3d562091b710c14f3286f229f48627b5bec630d0c3a5821b5f3ae0",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/grass_block_top.png": {
@@ -957,6 +1125,55 @@
     "source_sha256": "c6a0b6eb7bf9ab0f6fd09613ffde409f92a5d758f4ba50205e4fb2c3b6a13bb8",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/mushroom_block_inside.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4b43b1b2845134e5e0e10585fb6330e1333408c6f95a8a7392d8593be6c1719b",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "c769340e69282d0d7f480917a868d745993f7d85df3c6b8fb83fd5ce7ea2189d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mushroom_stem.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c4979fd249afc06103d11bb22cfcaedf975fb2013762b221fbd4945909c57bfe",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "3ec27069ac19246ab6cc49ebed49101df1807a6a31e91c87f8464798300d620e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mycelium_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "b03c0df18979a00435b442a6f31cbdd2f0a7d0b4d52ef5e8aeaaee8fb57ae5aa",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "a0cccf4225d30003321ea1fbdfc7c74a3e53898ad40d6cfad0473c0791af17c5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mycelium_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "3ed832193550ef313b54d475b2c513ba8f1f61fcb92dbfe4d9ef73af84fad771",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "fd4a6619a6870238b79b0b34ee0b6d44b52e0a34453cad3016cc5355b33f55b0",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/netherrack.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -1142,6 +1359,30 @@
     "sha256": "35622b86f53d8da8dc3e920cf233bb6f724face50e4adca8f43ffac4ff4ef8fc",
     "source": "OpenAI ImageGen original for quartz_block_top, palette and edge finishing for 64x64 output",
     "source_sha256": "9dadeb25df83d0d1a382518782a6ced6d4f3c4a6b9160799086c22d42a39f04e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/red_mushroom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "30738425d10f503f8a27c02c920e4b32ed91d785eec5ed58c6fa5acbfac65dc1",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "3e836e5602c78d9feaddab00e978649f40bd58a164fc5c4c3527035e82c1c77e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/red_mushroom_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "acb54b191ed32bd22ec0950050b7487eda8ce71c9e76f44e6ead67dad62081a7",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "078c420314f3bd846934d543fba123b3bccbab4470eddf8dfc3a4df26604c00b",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/red_sand.png": {
@@ -1427,6 +1668,30 @@
     "sha256": "ba1146359bf800e6876c88fbfff8d3536999d6cfd9d150a19327fb4b510a6d9e",
     "source": "OpenAI ImageGen original for stripped_birch_log_top, palette and edge finishing for 64x64 output",
     "source_sha256": "7196da961f5808d4ab2275ba7f848ebb94fccd0824be382a885087a37ed01f07",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_dark_oak_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "b984bd2302cd526ba90d020bfbd09d220b265208c6a1e4eff517d7642da361b2",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "982cae7aca89a51196beec52d424b7128724f409e45a9954e85953705c3af83b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_dark_oak_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cd4f65f9af30bcbc43f721cf7b4229a34d965c50266e4adfe29dd2821788d584",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "96380e51b193c84032ed95e9bc3b1e04dcd2cb29f370580f889c8f1f0ba7c53c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/stripped_jungle_log.png": {

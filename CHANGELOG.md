@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0-dev
+
+- Added dark oak timber, planks, saplings, and fuller canopy art with inset foliage.
+- Added red and brown mushrooms, giant caps, stem and interior textures, plus mycelium and snowy soil sides.
+- Added deepslate bricks, cracked deepslate bricks, and deepslate tiles.
+- Added dark forest review views for mushrooms, leaf interiors, undersides, and repeated surfaces.
+
 ## 0.5.0-dev
 
 - Added original acacia logs, planks, stripped timber and end grain, plus fuller acacia leaves with inset foliage.

@@ -93,6 +93,30 @@ class SolidFaceAuditTests(unittest.TestCase):
         with archive(definitions) as vanilla, archive(replacement) as pack:
             self.assertEqual(audit(vanilla, pack, ["wall_example"]), (2, 2, 1))
 
+    def test_rotated_mushroom_faces_cover_all_directions(self):
+        block = "assets/minecraft/"
+        cap_faces = [
+            {"model": "block/cap", **rotation}
+            for rotation in ({}, {"y": 90}, {"y": 180}, {"y": 270}, {"x": 90}, {"x": 270})
+        ]
+        choices = cap_faces + [{"model": "block/inside", "x": 90}]
+        definitions = {
+            block + "blockstates/mushroom_example.json": json_bytes({
+                "multipart": [{"apply": choice} for choice in choices],
+            }),
+        }
+        for model in ("cap", "inside"):
+            definitions[block + f"models/block/{model}.json"] = json_bytes({
+                "elements": [{"faces": {"north": {"texture": f"block/{model}"}}}],
+            })
+        cap = {block + "textures/block/cap.png": self.png(255)}
+        inside = {block + "textures/block/inside.png": self.png(255)}
+        with archive(definitions) as vanilla, archive(cap | inside) as pack:
+            self.assertEqual(audit(vanilla, pack, ["mushroom_example"]), (7, 2, 2))
+        with archive(definitions) as vanilla, archive(cap) as pack:
+            with self.assertRaisesRegex(ValueError, r"inside\.png falls back to vanilla \(mushroom_example down\)"):
+                audit(vanilla, pack, ["mushroom_example"])
+
 
 if __name__ == "__main__":
     unittest.main()
