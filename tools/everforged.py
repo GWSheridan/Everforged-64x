@@ -46,7 +46,7 @@ def fetch_client(path, config):
             with download.open("wb") as file:
                 shutil.copyfileobj(response, file)
         client_inventory(download, config)
-        download.replace(path)
+        publish_output(download, path)
     print(f"Verified Mojang client: {path}")
 
 
@@ -60,6 +60,21 @@ def verify_archive(path, expected):
         for name, data in expected.items():
             if archive.read(name) != data:
                 raise ValueError(f"{path}: ZIP payload differs for {name}")
+
+
+def publish_output(source, destination):
+    # Moving directly from TemporaryDirectory can retain directory-specific
+    # ACLs on Windows. A sibling file inherits the destination permissions.
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(dir=destination.parent, suffix=".part", delete=False) as handle:
+            temporary = Path(handle.name)
+            with source.open("rb") as contents:
+                shutil.copyfileobj(contents, handle)
+        return temporary.replace(destination)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
 
 
 def build_archives(output, packs, config, release):
@@ -83,11 +98,11 @@ def build_archives(output, packs, config, release):
                 checksum = hashlib.file_digest(handle, "sha256").hexdigest()
             checksums.append(f"{checksum}  {path.name}")
         for path in sorted(Path(staging).glob("*.zip")):
-            destination = path.replace(output / path.name)
+            destination = publish_output(path, output / path.name)
             print(destination)
         checksum_path = Path(staging) / "SHA256SUMS.txt"
         checksum_path.write_bytes(("\n".join(sorted(checksums)) + "\n").encode("utf-8"))
-        checksum_path.replace(output / checksum_path.name)
+        publish_output(checksum_path, output / checksum_path.name)
 
 
 def pack_status(edition, files, inventory, records, validation_passed):
