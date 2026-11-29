@@ -330,6 +330,116 @@
     "source": "OpenAI ImageGen original for andesite",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/bamboo_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "303351f5ec29581e1e7d9b39b43231b69f4255df27666d88c0d08e25c34b1986",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "1a9fcad2a121bbed7a5a752148464ee997153e22632bde1ee88a6810fac8e0a9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bamboo_block_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7bcdab1216964856a45071e94174e611e159ddd2765ce5b07be3efdda3e0faa6",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "e99aa286667e997d858ccc3c925e52cef20ce5238f46a8b71e63903e0b669f96",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bamboo_large_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "77a2d64e37dce956916af14a3b1787750ae3a803b7a767e3945c3bef640f8447",
+    "source": "Original OpenAI ImageGen botanical artwork retaining its natural color in the native 64px cutout layout",
+    "source_sha256": "53a9cee18aac4734517b20d4712cbe0ddb749af2a4c1a8cf162e71008fc4b262",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bamboo_mosaic.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "42f86112b35a6a72edc3d50e57791af61d2453f7bba1e0b366cff419950d499c",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d66431c90e1e51f4ae1ba41f463cdf167077918ad23b5dcd1e4c57e551854de1",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bamboo_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "cc082b350b0c2b345655d98362bb8eca83f552c10b2ce82336e885a830c38a9e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "df05d078bcfb684730f032da8e9d532f2851a5e434c093d3696f939375279a4c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bamboo_singleleaf.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a533be90b4370f7413b644a3081b017c0a3b3a27a34e28d553b6d02595405761",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "ad0358beefdce26bf244cc0103a063e4cb64097a040b783c7ccefd2d082e1d82",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bamboo_small_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "31dd40c5cff80e7db34ec5e873eae86ae2ff76fef86a39278b96146ed4dea278",
+    "source": "Original OpenAI ImageGen botanical artwork retaining its natural color in the native 64px cutout layout",
+    "source_sha256": "e1de432c80ad45ee84f064a488d7c64f2efd30620159651300a0099a6953dff7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bamboo_stage0.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1de57dca2964258e9cb0a7908cd1054da8e5ed9202f4928ffe4783fc349ccf72",
+    "source": "Original OpenAI ImageGen botanical artwork retaining its natural color in the native 64px cutout layout",
+    "source_sha256": "efd8a41c085524e93e1fb69261c148a8dc64f573bd2f234811f6daf1de32b891",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bamboo_stalk.png": {
+    "automated_validation": "passed",
+    "cut_end_source_sha256": "f1283adb4418d1c420359566ddbc198503f71d4ba49131262a8605d03b4f0455",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a171f206c0d7bee2e58108889a35de61d54a189addf6a58bc3339273e1fe7748",
+    "source": "OpenAI ImageGen cane side and cut-end art fitted to the native live bamboo UV atlas",
+    "source_sha256": "62808d02e8aee4833081961a3e5fcd3733adf442189be94e5b50ad98924401a8",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/basalt_side.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -1825,6 +1935,42 @@
     "source_sha256": "c02d781aee82030643166dab629274957e1d157eef4a5187879c3678472fdb65",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/scaffolding_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ca799b0c9f11381fefb59f55ddfda5bac3b1e1ec5615665d889a4e815c4f3523",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "336fee6032aaaabdd492d2908ca9762f8e3fced783003d1f02a3e113ec5eadcb",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/scaffolding_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0080799c52a0e8e92145abf97b915c106a7c9c539036e69b705bb5ff9a507e34",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "8273a8807f76ab932b768cd7053814a4459e5313baaa36491800d1e36f1d74e3",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/scaffolding_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "67bc40c7cadbf49e326dc2f8199e4c63d54e9f476c26aee351c0a45b43ca0f72",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "6953777b829c1ea7227c44284ed106f856af5304865c6fc44cfbff6512571ea5",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/short_grass.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
@@ -1978,6 +2124,30 @@
     "sha256": "6385b1c5b2ee344c191bcc63a577528db5bee9b273ecaeb3cc63e53b21a239e3",
     "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
     "source_sha256": "700ca657b7325b03e199fe935d5a921add7dcb15406558c06af4082607e983ab",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_bamboo_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7a6deb85dd4a4310929ff81f3bf91329c5eac5868a0808ccae67790c8dabb216",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "30b2b007c4af905dfd2f18d86e4633728efb8f296df8b9256c19aec32cb13474",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_bamboo_block_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1c94bb2d91c75bc6c3d428349bee8b59e0862d8b5faccbf0a543ed6ca32b0c6f",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "3e88540565628995ac613892070960768d15bf2b33f1ffe29c1c3c1e4e7db3f2",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/stripped_birch_log.png": {
@@ -2226,6 +2396,18 @@
     "sha256": "ae98cdb68bae88463f8d457d27b3a7fd5d99c0b50f2feae79b692c8adabe17ad",
     "source": "OpenAI ImageGen apple item sprite",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/bamboo.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.9.0-dev, native Fancy graphics growth states, shoot and pot, held bamboo, supported and cantilevered scaffolding, solid faces and repeated floors and walls",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ee414bd310ca81ebff301030e0e700bd6319cce4189131748a904feb30bde494",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "c3fc6d2d2fe56747a77096e357503179abea8ad0816352b4e6235010a67a1136",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/coal.png": {
     "automated_validation": "passed",

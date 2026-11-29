@@ -39,6 +39,8 @@ From the deepslate tile detail, run `/function everforged:phase_2_mangrove` to p
 
 From the mangrove joins, run `/function everforged:phase_2_cherry` to place the cherry gallery. Use `phase_2_cherry_garden` and `phase_2_cherry_petal_detail` to inspect petal densities and rotations. Use `phase_2_cherry_faces`, `phase_2_cherry_canopy`, and `phase_2_cherry_joins` to check exposed faces, blossom interiors, and adjoining floors and walls.
 
+From the cherry joins, run `/function everforged:phase_2_bamboo` to place the bamboo gallery. Use `phase_2_bamboo_garden` and `phase_2_bamboo_leaf_detail` to inspect shoots and stalk growth. Use `phase_2_bamboo_scaffolding` and `phase_2_bamboo_scaffolding_under` to inspect the deck and braces, then use `phase_2_bamboo_faces` and `phase_2_bamboo_joins` to check exposed faces and adjoining floors and walls.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

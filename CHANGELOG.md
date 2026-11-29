@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.0-dev
+
+- Added fresh and stripped bamboo blocks, cut ends, planks, and mosaic.
+- Added bamboo shoots, stalks, young and mature leaves, potted bamboo leaves, and a held bamboo sprite.
+- Added scaffolding artwork for the woven deck, side rails, and underside braces.
+- Added bamboo showcase views for growth stages, above and below scaffolding, solid faces, and adjoining floors and walls.
+
 ## 0.8.0-dev
 
 - Added cherry logs, stripped wood, planks, and fuller blossom faces with inset foliage.

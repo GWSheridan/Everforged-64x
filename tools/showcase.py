@@ -65,6 +65,12 @@ CHERRY_GALLERY = (
     ("cherry_wood", "stripped_cherry_wood", "cherry_slab[type=top]", "cherry_fence",
      "pink_terracotta", "white_terracotta"),
 )
+BAMBOO_GALLERY = (
+    ("bamboo_block", "bamboo_block[axis=z]", "stripped_bamboo_block", "stripped_bamboo_block[axis=z]",
+     "bamboo_planks", "bamboo_stairs[facing=north]"),
+    ("bamboo_block[axis=x]", "stripped_bamboo_block[axis=x]", "bamboo_slab[type=top]",
+     "bamboo_mosaic", "bamboo_mosaic_slab[type=top]", "bamboo_mosaic_stairs[facing=north]"),
+)
 
 
 def wall_panel(block, x, first_y, z):
@@ -508,6 +514,91 @@ def cherry_joins():
     return commands
 
 
+def bamboo_gallery():
+    commands = [
+        "gamemode creative @s",
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -12 201 644 12 201 668 minecraft:smooth_stone",
+        "fill -10 202 665 10 208 665 minecraft:gray_concrete",
+    ]
+    for row, group in enumerate(BAMBOO_GALLERY):
+        for column, block in enumerate(group):
+            commands.append(wall_panel(block, -8 + 3 * column, 206 - row * 3, 664))
+    commands.append("tp @s 0.5 202 650.5 facing 0.5 204 664")
+    return commands
+
+
+def bamboo_garden():
+    commands = [
+        "fill -12 201 671 12 201 700 minecraft:grass_block",
+        "fillbiome -16 196 671 16 214 700 minecraft:bamboo_jungle",
+        "fill -1 207 674 1 207 675 minecraft:barrier",
+        "setblock -4 202 681 minecraft:bamboo_sapling",
+        "setblock 0 202 681 minecraft:bamboo_sapling",
+        "setblock 4 202 681 minecraft:potted_bamboo",
+    ]
+    for stage in (0, 1):
+        z = 686 + 6 * stage
+        for age in (0, 1):
+            for column, leaves in enumerate(("none", "small", "large")):
+                x = -8 + 3 * (3 * age + column)
+                commands.extend([
+                    f"fill {x} 202 {z} {x} 203 {z} minecraft:bamboo[age={age},leaves=none,stage=0]",
+                    f"setblock {x} 204 {z} minecraft:bamboo[age={age},leaves={leaves},stage={stage}]",
+                ])
+    commands.append("tp @s 0.5 208 674.5 facing 0.5 203 688")
+    return commands
+
+
+def bamboo_scaffolding():
+    commands = [
+        "fill -12 201 703 12 201 731 minecraft:smooth_stone",
+        "fill -4 202 723 -4 206 723 minecraft:scaffolding[distance=0]",
+        "fill 4 202 723 4 206 723 minecraft:scaffolding[distance=0]",
+    ]
+    for x in range(-4, 5):
+        for z in range(721, 726):
+            distance = 4 - abs(x) + abs(z - 723)
+            if distance:
+                commands.append(f"setblock {x} 206 {z} minecraft:scaffolding[distance={distance},bottom=true]")
+    commands.extend([
+        "fill -1 210 714 1 210 715 minecraft:barrier",
+        "tp @s 0.5 211 714.5 facing 0.5 206.7 722.5",
+    ])
+    return commands
+
+
+def bamboo_faces():
+    return [
+        "fill -12 201 734 12 201 747 minecraft:smooth_stone",
+        "setblock -5 206 745 minecraft:bamboo_block[axis=x]",
+        "setblock -2 206 745 minecraft:stripped_bamboo_block[axis=z]",
+        "setblock 1 206 745 minecraft:bamboo_mosaic",
+        "setblock 4 206 745 minecraft:bamboo_mosaic_stairs[facing=south,half=top]",
+        "tp @s 0.5 202 739 facing 0.5 205.5 745",
+    ]
+
+
+def bamboo_joins():
+    commands = [
+        "fill -15 201 750 15 201 777 minecraft:smooth_stone",
+        "fill -1 210 753 1 210 754 minecraft:barrier",
+    ]
+    for column, block in enumerate(("bamboo_mosaic", "bamboo_planks", "bamboo_block")):
+        x = -13 + 9 * column
+        floor = f"{block}[axis=z]" if block == "bamboo_block" else block
+        commands.extend([
+            f"fill {x} 201 759 {x + 7} 201 771 minecraft:{floor}",
+            f"fill {x} 202 771 {x + 7} 207 771 minecraft:{block}",
+        ])
+    commands.append("tp @s 0.5 211 753.5 facing 0.5 203 767")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -627,6 +718,17 @@ def main():
         "phase_2_cherry_joins": cherry_joins(),
     }
     for name, commands in cherry_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    bamboo_views = {
+        "phase_2_bamboo": bamboo_gallery(),
+        "phase_2_bamboo_garden": bamboo_garden(),
+        "phase_2_bamboo_leaf_detail": ["tp @s 0.5 202 677.5 facing 0.5 202.1 686"],
+        "phase_2_bamboo_scaffolding": bamboo_scaffolding(),
+        "phase_2_bamboo_scaffolding_under": ["tp @s 0.5 202 715.5 facing 0.5 205.6 723"],
+        "phase_2_bamboo_faces": bamboo_faces(),
+        "phase_2_bamboo_joins": bamboo_joins(),
+    }
+    for name, commands in bamboo_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     print(output)
 
