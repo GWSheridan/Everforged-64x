@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0-dev
+
+- Added original acacia logs, planks, stripped timber and end grain, plus fuller acacia leaves with inset foliage.
+- Added an acacia sapling, short grass, aligned tall-grass halves and a dead bush.
+- Added red sandstone, cut red sandstone, mud, packed mud and mud bricks for the savanna building palette.
+- Added showcase views for savanna plants, leafy interiors, solid undersides and adjoining building surfaces.
+
 ## 0.4.0-dev
 
 - Added original jungle bark, planks, stripped timber, end grain, sapling and layered jungle foliage.

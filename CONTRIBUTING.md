@@ -31,6 +31,8 @@ The functions place the panels at fixed coordinates. Use a disposable world so t
 
 From the canopy detail platform, run `/function everforged:phase_2_jungle` to place the jungle gallery. Its `phase_2_jungle_garden`, `phase_2_jungle_faces`, `phase_2_jungle_canopy` and `phase_2_jungle_cocoa_detail` functions position the camera for each review. Run `/function everforged:phase_2_continuity` from the cocoa view to place the grass and masonry swatches.
 
+From the continuity review, run `/function everforged:phase_2_acacia` to place the savanna gallery. Use `phase_2_acacia_plants` and `phase_2_acacia_faces` for the planting and underside views, then use `phase_2_acacia_canopy` and `phase_2_acacia_joins` to compare adjoining leaf blocks and building surfaces.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

@@ -35,6 +35,14 @@ JUNGLE_GALLERY = (
     ("cobblestone", "mossy_cobblestone", "mossy_cobblestone_slab[type=top]",
      "mossy_cobblestone_stairs[facing=north]", "stone_bricks", "cracked_stone_bricks"),
 )
+ACACIA_GALLERY = (
+    ("acacia_log", "acacia_log[axis=z]", "stripped_acacia_log", "stripped_acacia_log[axis=z]",
+     "acacia_planks", "acacia_stairs[facing=north]"),
+    ("red_sandstone", "cut_red_sandstone", "smooth_red_sandstone",
+     "red_sandstone_stairs[facing=north]", "cut_red_sandstone_slab[type=top]", "red_sandstone_wall"),
+    ("mud", "packed_mud", "mud_bricks", "mud_brick_stairs[facing=north]",
+     "mud_brick_slab[type=top]", "mud_brick_wall"),
+)
 
 
 def wall_panel(block, x, first_y, z):
@@ -169,6 +177,60 @@ def continuity_floor():
     ]
 
 
+def acacia_gallery():
+    commands = [
+        "gamemode creative @s",
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -12 201 194 12 201 215 minecraft:smooth_stone",
+        "fill -10 202 213 10 210 213 minecraft:polished_blackstone",
+        "fill -10 201 216 10 201 231 minecraft:grass_block",
+        "fillbiome -12 197 216 12 212 231 minecraft:savanna",
+        "fill 4 200 226 6 200 228 minecraft:smooth_stone",
+        "fill 4 201 226 6 201 228 minecraft:red_sand",
+        "setblock -6 202 227 minecraft:acacia_sapling",
+        "setblock -2 202 227 minecraft:short_grass",
+        "setblock 1 202 227 minecraft:tall_grass[half=lower]",
+        "setblock 1 203 227 minecraft:tall_grass[half=upper]",
+        "setblock 5 202 227 minecraft:dead_bush",
+        "fill -10 201 232 10 201 237 minecraft:smooth_stone",
+        "setblock -5 206 237 minecraft:acacia_log[axis=x]",
+        "setblock -2 206 237 minecraft:stripped_acacia_log[axis=z]",
+        "setblock 1 206 237 minecraft:red_sandstone",
+        "setblock 4 206 237 minecraft:mud_bricks",
+    ]
+    for row, group in enumerate(ACACIA_GALLERY):
+        for column, block in enumerate(group):
+            commands.append(wall_panel(block, -8 + 3 * column, 208 - row * 3, 212))
+    commands.append("tp @s 0.5 202 198.5 facing 0.5 204 212")
+    return commands
+
+
+def acacia_canopy():
+    return [
+        "fill -10 201 238 10 201 252 minecraft:grass_block",
+        "fillbiome -12 197 238 12 212 252 minecraft:savanna",
+        "fill -6 202 249 -1 204 251 minecraft:acacia_leaves[persistent=true]",
+        "fill -5 205 249 -2 205 251 minecraft:acacia_leaves[persistent=true]",
+        "setblock 4 203 248 minecraft:acacia_leaves[persistent=true]",
+        "tp @s 0.5 202 240 facing 0.5 202.6 249",
+    ]
+
+
+def acacia_joins():
+    return [
+        "fill -13 201 254 13 201 275 minecraft:smooth_stone",
+        "fill -12 201 263 -5 201 273 minecraft:red_sandstone",
+        "fill -3 201 263 3 201 273 minecraft:packed_mud",
+        "fill 5 201 263 12 201 273 minecraft:mud_bricks",
+        "fill -1 206 257 1 206 258 minecraft:smooth_stone",
+        "tp @s 0.5 207 257.5 facing 0.5 201 271",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -247,6 +309,15 @@ def main():
     function.with_name("phase_2_continuity.mcfunction").write_text(
         "\n".join(continuity_floor()) + "\n", encoding="utf-8"
     )
+    acacia_views = {
+        "phase_2_acacia": acacia_gallery(),
+        "phase_2_acacia_plants": ["tp @s -0.5 202 219 facing -0.5 201.8 227"],
+        "phase_2_acacia_faces": ["tp @s 0.5 202 232.5 facing 0.5 205.0 237"],
+        "phase_2_acacia_canopy": acacia_canopy(),
+        "phase_2_acacia_joins": acacia_joins(),
+    }
+    for name, commands in acacia_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     print(output)
 
 

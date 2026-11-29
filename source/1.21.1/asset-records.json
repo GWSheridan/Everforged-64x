@@ -15,6 +15,18 @@
     "source": "Everforged native cube variant model",
     "stage": "model_complete"
   },
+  "assets/everforged/textures/block/acacia_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "934ab8a47e6adcd1f100bc43dd63ad3418e2b129b7ed90d08d900e641b58938e",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "52c2b37ca14ec600d10e4bf600818b99ce9e646ac0331aafd74fe0236b7c3457",
+    "stage": "in_game_tested"
+  },
   "assets/everforged/textures/block/birch_leaves_interior.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -108,6 +120,16 @@
     "source": "Everforged weighted vanilla blockstate variant",
     "stage": "model_complete"
   },
+  "assets/minecraft/models/block/acacia_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "820a49ee155639b88ab0fc7e67231f9785c25f66c1bcbb75d60ac5fe28657dc8",
+    "source": "Everforged leaf cube with original acacia art on its outer faces and inset foliage planes",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/models/block/birch_leaves.json": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -159,6 +181,67 @@
     "sha256": "0debdcfb69cbc7e6f2317882d07fbc6608cac648fb853dc587ecd12f75d4a1f1",
     "source": "Everforged LabPBR 1.3 declaration",
     "stage": "material_maps_complete"
+  },
+  "assets/minecraft/textures/block/acacia_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ac10f88b0f3ae833404920a89bd331bf2bb87218ad38c65390e46396f15ec928",
+    "source": "OpenAI ImageGen acacia compound foliage painted through all four borders and fitted for the shared cutout model",
+    "source_sha256": "1b1e9677b7f0b662f337fd6a85b0779562c6abb9ec6de9cda68b3eaa502718a5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/acacia_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "12d5eacc3f62827c627067e30a6b3b0e9d9d30c09bb9ec5f0454586147a1fd5f",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "8aab3ed13a10812dbe967cbeac30051478fe6f31da20db574289af0ca295dfb7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/acacia_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "93eecffc264cf3f26bfefdc6eb883e33a57b77917693c37a7b44018e8418dff6",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "54453712ff83635fb199c4ddfd34ee4faa86cbef2e95be097c8785a3bd5ee000",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/acacia_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "40065f54ed5343c3c5d23e149a9c273a8a908a411ead49740298c1749d511174",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "1e0a9d51f16231504bd9f33a8f9c20f7b1e57005b682ece5e185a5d9c4d72b08",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/acacia_sapling.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "11772d82e78be66b80ec99cd5ff48ca7a3dae64804f372dfc73b696c1e3c3ce7",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "ca906f7b6d2f86135cbd4bafe5e1cc50ed99118a00962e99af09ccb55709448b",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/andesite.png": {
     "automated_validation": "passed",
@@ -405,6 +488,19 @@
     "source_sha256": "361aef273a753540a7c68dbb4b37f7a9c816f3d4c537933635454fe056cc076e",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/cut_red_sandstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "ed38b28a9f769780d100556a7f7e1aad547e6a900f6dc45ad004e787a183d61d",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "712c0afaa1bede090b9ab540435a526996a5781afc5480820ca45abba7bc9c8c",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/cut_sandstone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -415,6 +511,18 @@
     "sha256": "ba03924b5d5bac68e4902b761949708bcb75ec5e91d8e0d167d165f26f21f3a9",
     "source": "OpenAI ImageGen original for cut_sandstone, palette and edge finishing for 64x64 output",
     "source_sha256": "185808ec02d97a0884687fa5698daff3a932470f0c6f4681f4f3b593bd20569b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_bush.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ac3ec69972b8655a7a4fe878b49d94915cf54e2f63ffbd147049fd036875abf0",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "9127a7b444ebb041f80682e4f54c438206611edc30d39c100c3f323ad46ab77c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/deepslate.png": {
@@ -824,6 +932,31 @@
     "source_sha256": "e01da3191782fc30918764f0d5775a99d5ef913b386d55a780e7a02c5eee6ec6",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/mud.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "36fc862ff76a0227bafb0d27d416883b6d720e7afa446b39c2de8d7eced17f7d",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "428ec008b4c24ac757f46f8ac4d800ab51b89ec24d773f6b9bd482420768ee82",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mud_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "3a210168a34e538364c4d72b8c77e2af63cf2f21308c8a33e74a2549c05100f2",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "c6a0b6eb7bf9ab0f6fd09613ffde409f92a5d758f4ba50205e4fb2c3b6a13bb8",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/netherrack.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -901,6 +1034,18 @@
     "sha256": "5c7aaf919ff6854350a80b8a4638f27eef7abdef20e173109d0e38eb9a803f07",
     "source": "OpenAI ImageGen original for oxeye_daisy, bottom-aligned stem and preserved ImageGen alpha",
     "source_sha256": "0f65e25626fd92e09bf8701ba432257bb2a68f0dd3e6b42dcdc385d848a75b2f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/packed_mud.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "0d1a0dd2003d73a555c807646a1687883cc2ab9917e4ffae15d7dba505f92303",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "e8ca7ab87ae0dbd35dc7ca7585fe458a3d20224eb1e79ecf35f6c8d9fd0fa924",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/polished_andesite.png": {
@@ -1011,6 +1156,42 @@
     "source_sha256": "fdc3c5bc4945f3a9db617f75c3c7dec13f811f3a408573005fc60a45c17c9c78",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/red_sandstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "3c577111fcff00d03a8bd7e738635aee53b39cf872b03e3c27ecacbc530f6d6a",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "841f49d2adfc365a1b4ac25c8ca375645c9276245196f8e66e21c48e1d141dbf",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/red_sandstone_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "d7fd743b1f914cc72c941346f0c33fb0ca9a60b59701bfbf9c7617cf1b7e2086",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "994144391932de83c4ceae269d1b136d54f92bbcf3cd7db155f2c9d51305ecd2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/red_sandstone_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "673326769bfb9cc357684c07a8d69e8e3963e3c31f3df9fce7206ddbd26f24ba",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "449e636a8df730599e9ea631e1a125f33dd57156b2a088183a654273e5d0bfed",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/redstone_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -1067,6 +1248,18 @@
     "sha256": "eed7fd61520e8933b5ddb2bf67788db5431444b052f5b1e4bbceacd300679e2c",
     "source": "OpenAI ImageGen original for sandstone_top, palette and edge finishing for 64x64 output",
     "source_sha256": "c02d781aee82030643166dab629274957e1d157eef4a5187879c3678472fdb65",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/short_grass.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0aee5539bcf1bbc38c816813a3904d6fb7060c725af650e659cfdd0d042e41de",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "95eac4c930548d778012dbba0dab055063770b1f003e0de45fa8a688741be7b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/smooth_stone.png": {
@@ -1188,6 +1381,30 @@
     "source_sha256": "980c8324ce92dc8f6d2d4c0840c8c681191a01dd96268155da0068a5fde62eec",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/stripped_acacia_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "e09440233619a8b68bffa9e3f8e1fc3c5a71b58de4ae2f41bb34cd4bd1f54be9",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "1a8587a7ee9c1642b64f9833db28d312b828d890edbf33f7af4e3463f3641059",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_acacia_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6385b1c5b2ee344c191bcc63a577528db5bee9b273ecaeb3cc63e53b21a239e3",
+    "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
+    "source_sha256": "700ca657b7325b03e199fe935d5a921add7dcb15406558c06af4082607e983ab",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/stripped_birch_log.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -1258,6 +1475,30 @@
     "sha256": "3fac9d8154d106ab205aa45a28f989ef9acd60352650af02239b03b2ef231c4c",
     "source": "OpenAI ImageGen original for stripped_spruce_log_top, finished for a 64x64 tile",
     "source_sha256": "403e5f47fbc028e47fb5e864018c7ebf52efc35dcce52d2640c0bc0338003348",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tall_grass_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f6328e31a77524d74ee493c1343ca41bf3f8b0eff8848ad644a65c19251e377b",
+    "source": "Original OpenAI ImageGen two-block grass sprite split at the aligned Minecraft center join",
+    "source_sha256": "d8b19ad4322fbd8b46cf4f0330d678f47cba9b927c628f841b4e0274240565e6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tall_grass_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1804c2b4fe270067842ea5f3a7b718f718aeaaabecfad703e1d6579bb000bb3c",
+    "source": "Original OpenAI ImageGen two-block grass sprite split at the aligned Minecraft center join",
+    "source_sha256": "d8b19ad4322fbd8b46cf4f0330d678f47cba9b927c628f841b4e0274240565e6",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/tuff.png": {
