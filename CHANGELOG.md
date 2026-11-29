@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0-dev
+
+- Added original jungle bark, planks, stripped timber, end grain, sapling and layered jungle foliage.
+- Added climbing vines and all three cocoa stages on their original 1.21.1 model layouts.
+- Added mossy cobblestone and cracked stone bricks based on the existing Everforged masonry.
+- Removed the grass-top border bands and aligned the texture coordinates for rotated grass, dirt and sand variants.
+- Added jungle, cocoa, underside and adjacent-surface views to the showcase and enabled solid-face auditing for multipart walls.
+
 ## 0.3.0-dev
 
 - Added 21 original 64×64 birch, woodland plant, sandstone, smooth and polished stone, and quartz textures.

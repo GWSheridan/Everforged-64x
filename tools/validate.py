@@ -269,8 +269,11 @@ def validate_pack(files, config, edition, inventory, records, release=False):
                 raise ValueError("image is blank or a flat placeholder colour")
             texture_hashes[pixel_hash(rgba)].append(path)
             if record.get("seamless"):
+                axes = record.get("seam_axes", "xy")
+                if axes not in {"x", "y", "xy"}:
+                    raise ValueError("seam_axes must be x, y, or xy")
                 for axis, (edge, inside) in zip(("X", "Y"), seam_scores(rgba.crop((0, 0, *frame_size)))):
-                    if edge > max(7, 2.25 * inside):
+                    if axis.lower() in axes and edge > max(7, 2.25 * inside):
                         warnings.append(f"{path}: possible {axis} seam ({edge:.1f} edge vs {inside:.1f} interior)")
         except (KeyError, ValueError, TypeError, OSError) as error:
             errors.append(f"{path}: {error}")

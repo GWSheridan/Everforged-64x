@@ -27,6 +27,18 @@
     "source_sha256": "b62f2738a0caedc94cf73f22c5bf58f5497f6b2f1540840f4747f8bfe6d93f14",
     "stage": "in_game_tested"
   },
+  "assets/everforged/textures/block/jungle_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3c414af8d51d811310d0df97c3dace784e7bc71755fb864b9eea7104da4a666f",
+    "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
+    "source_sha256": "2d69765df0dd5513d9f52cf7d54a01ef9eba8edbd67a2e00a8f4aaf0130980a0",
+    "stage": "in_game_tested"
+  },
   "assets/everforged/textures/block/oak_leaves_interior.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -58,6 +70,38 @@
     "source": "OpenAI ImageGen original for stone_flecked",
     "stage": "automated_validation_passed"
   },
+  "assets/minecraft/blockstates/dirt.json": {
+    "automated_validation": "passed",
+    "sha256": "7d5696237209489c65fd9f8e3dbae86e28b9227b42aec84ef2eb211fa2b9b052",
+    "source": "Everforged native texture coordinate lock for rotated terrain blockstates",
+    "stage": "model_complete"
+  },
+  "assets/minecraft/blockstates/grass_block.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "190e5ba0f12801240e52bf35e080388347308d5fea8f20d64327d626eae601d4",
+    "source": "Everforged native texture coordinate lock for rotated terrain blockstates",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/blockstates/red_sand.json": {
+    "automated_validation": "passed",
+    "sha256": "41b114b0a1a49bb54ed4ceaf546ef9571eab9a047be8be2c0fc76c8cc82fb272",
+    "source": "Everforged native texture coordinate lock for rotated terrain blockstates",
+    "stage": "model_complete"
+  },
+  "assets/minecraft/blockstates/sand.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "747e833671383ad43331393901f3eb2504ebe8e57e3d354e24c22cc78c24ffee",
+    "source": "Everforged native texture coordinate lock for rotated terrain blockstates",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/blockstates/stone.json": {
     "automated_validation": "passed",
     "sha256": "e1e42d5c2768c440561741aaf584e05d4ed25f33d8193bc63e11f88b8a71d96d",
@@ -79,6 +123,16 @@
     "sha256": "999c15f31500600baa6b8f5cf7e4a205d112ee6ef28b34a22698d18ae1ad61f3",
     "source": "Everforged hand-authored recessed relief geometry",
     "stage": "model_complete"
+  },
+  "assets/minecraft/models/block/jungle_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "23ed566999a0a017179dbd1ca7be20968ff94a5c7dbd78b395755b179546b1f7",
+    "source": "Everforged shared leaf cube with original jungle outer and inset foliage textures",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/models/block/oak_leaves.json": {
     "automated_validation": "passed",
@@ -276,6 +330,54 @@
     "source": "OpenAI ImageGen original for cobblestone",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/cocoa_stage0.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6e2d59210b8fa4c7577be29554dd1bdfae0a9220d3c8a851f183046d8a4d964c",
+    "source": "OpenAI ImageGen pod rind, cap and stem assembled to the Minecraft 1.21.1 cocoa model UVs",
+    "source_components_sha256": {
+      "cocoa_caps": "47fae7790e4e6e48d26d5b6757d22033dbdafff518ff29c2d460f991a43df250",
+      "cocoa_stem": "c3eefb78f5ed9d9c5098e8c4db15ac4a5440d44bce65fad3659b97ff90b66153"
+    },
+    "source_sha256": "3dd828b65ef0b47fb944981b89e64de32f7724941df05af8f43493ea5e3eacc3",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cocoa_stage1.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2d9a44694fb06547fa21452a66aad3a82e756c7b6989a61f900ca16e796e939b",
+    "source": "OpenAI ImageGen pod rind, cap and stem assembled to the Minecraft 1.21.1 cocoa model UVs",
+    "source_components_sha256": {
+      "cocoa_caps": "47fae7790e4e6e48d26d5b6757d22033dbdafff518ff29c2d460f991a43df250",
+      "cocoa_stem": "c3eefb78f5ed9d9c5098e8c4db15ac4a5440d44bce65fad3659b97ff90b66153"
+    },
+    "source_sha256": "60a91b7c7fb2c1203b2553643e96bd0f1d034a24a41fd970daf9a91a2391deca",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cocoa_stage2.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6a973306ae5030098232f526e4faa6d2c31cb762dd1427bb3b0418e27a4510d0",
+    "source": "OpenAI ImageGen pod rind, cap and stem assembled to the Minecraft 1.21.1 cocoa model UVs",
+    "source_components_sha256": {
+      "cocoa_caps": "47fae7790e4e6e48d26d5b6757d22033dbdafff518ff29c2d460f991a43df250",
+      "cocoa_stem": "c3eefb78f5ed9d9c5098e8c4db15ac4a5440d44bce65fad3659b97ff90b66153"
+    },
+    "source_sha256": "e27966b667cf4121f2efeaf2ab9e49e448e25e894df0bbabf3f8019f236e5e9c",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/copper_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -285,6 +387,22 @@
     "seamless": true,
     "sha256": "e2482e2bdb5be735dc020ea6f142cedb4cde96c6c4aa0a87e5a305ef28f76bde",
     "source": "OpenAI ImageGen original copper inclusions on Everforged stone artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cracked_stone_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "119772fc850eececa4f4ed2d33c51a061651813a43984506f397ab80604ab7c8",
+    "source": "OpenAI ImageGen weathering details composited onto the existing Everforged stone substrate",
+    "source_components_sha256": {
+      "crack_veins": "46c80cc42b0055233f3594b84eef3c657166efdcd9cad121382521518cd7ea5e",
+      "stone_bricks_base": "ca36dc960663dbf7e699a272670e34081688206f017a0940c263998ef783c2e5"
+    },
+    "source_sha256": "361aef273a753540a7c68dbb4b37f7a9c816f3d4c537933635454fe056cc076e",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/cut_sandstone.png": {
@@ -518,13 +636,14 @@
   },
   "assets/minecraft/textures/block/grass_block_top.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": true,
-    "sha256": "6ff73511ae20130fa21d34bc2d8b243fb1ec33fe6f6e730bbd279f0f279ff41d",
-    "source": "OpenAI ImageGen biome-tinted grass canopy",
+    "sha256": "af6d48882e306e0b4fc255f34dffd0297df84173630027674683ee74eb7da7f3",
+    "source": "OpenAI ImageGen original grass canopy with periodic wrap correction",
+    "source_sha256": "6f956840fe0d0fa4ae450cf0d6eb0de1aef0018dbec97f9d2b9d479fbc22b86c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/gravel.png": {
@@ -547,6 +666,67 @@
     "seamless": true,
     "sha256": "93c01aeef2d3e21e2b3b84e63ca92da1d75690a1b5c2c4e8c8c9ca2000649b13",
     "source": "OpenAI ImageGen original iron inclusions on Everforged stone artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/jungle_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a8c9bf008c63fee654f235a34aaef5519768a76a0da6245f56d0c75ecdead1ad",
+    "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
+    "source_sha256": "ddda7cc58a337854b2bcab9abf8243121cf195c245a412452e4c0d69172864d8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/jungle_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "2ffcf75dab4d2edb28678feb84661636e3a313394c4e498ad18710d696732e89",
+    "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
+    "source_sha256": "8969349e280b6e86d779442d028089178b04ddc05a1d0a8fb35a0961ccffdc77",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/jungle_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "023b3f6a82b109d27cae85248082a2f4ad4eb0c5ed65bf517bc3b07b5e98589e",
+    "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
+    "source_sha256": "720563058432f9d2d82bd183d3a569eb61aaa2ef7636e8603f3495504c553134",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/jungle_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "ffb3163e1b1de0ea9fa9791484a6e79d4cd5e4a3c54a36454b3474cad579b50e",
+    "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
+    "source_sha256": "b291eebb168f8c2880260f074f157b795a3d680088c6507add46e3cb3951aaa0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/jungle_sapling.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bfce6f23f27eaf9ca9729efdab18bd6ef9cfa1646ab83083c4749de1558e029a",
+    "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
+    "source_sha256": "6df434ab2f22f11a4b35a875b3d853035bff43b67dc010f938c6879cf1830286",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/lapis_ore.png": {
@@ -615,6 +795,22 @@
     "sha256": "c03341d44048675d374859fededf785d594953702e7c82ba06f670ddd85d7c43",
     "source": "Everforged magma animation",
     "stage": "animation_complete"
+  },
+  "assets/minecraft/textures/block/mossy_cobblestone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "bdaf758216bac4d8e4b395588dc710141c12e66d7425c55ec7181188a07353fb",
+    "source": "OpenAI ImageGen weathering details composited onto the existing Everforged stone substrate",
+    "source_components_sha256": {
+      "cobblestone_base": "7cc4e22cdbb2d68bae5249830a540ee212d86d7c7f0b3f8ea2e2f40899894d8f",
+      "moss_patch": "bdabfe697a3e0bd46230d837f22424275cc13e02c0e8e6c1c441de906c20bc96"
+    },
+    "source_sha256": "b25da8b98fcafb4f7d4aca4af9b8545135569161fe141b5086fcc68817e0092e",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/mossy_stone_bricks.png": {
     "automated_validation": "passed",
@@ -1016,6 +1212,30 @@
     "source_sha256": "7196da961f5808d4ab2275ba7f848ebb94fccd0824be382a885087a37ed01f07",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/stripped_jungle_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "84df97da236277dc30ef48d4211ec596323e9b51ef308a1f66eebd99ce97fc53",
+    "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
+    "source_sha256": "a8a7f14fbcac4aa6579f383de293962fdcb9099ec91798471ccb615b7b9549cf",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_jungle_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "32d71b2a06af603280095f7067660fd2cd4fcd1dea97587709d1937fb965f236",
+    "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
+    "source_sha256": "15f38ca0d444f9a795864712e28522aa4f4ede10d054e105bf7ca3dc8adefaf3",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/stripped_spruce_log.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
@@ -1062,6 +1282,18 @@
     "sha256": "b9da9eda10ac86bc1ef671062938e72ec2a13fee24da9cae7ecd4071b08fa1ae",
     "source": "OpenAI ImageGen original with palette grading and reduced baked color bands",
     "source_sha256": "65a6296ecb38f3cdcba488f9ebdf1deb4e13edda0f4e1e949e2543e62bb1929f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vine.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "26b12c3be58ea5244213d973ae13c0c78693b1aa0d5e2231c3c1d266f7e3d1cb",
+    "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
+    "source_sha256": "344a9824b67534ee156ea4eda7c48e8c1023dcb0e4b7b4bd222e4b7edf098578",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/apple.png": {

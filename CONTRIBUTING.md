@@ -29,6 +29,8 @@ python tools/showcase.py "path/to/QA World/datapacks/everforged"
 
 The functions place the panels at fixed coordinates. Use a disposable world so the structures and test settings are isolated. Run `/function everforged:phase_2` from the first review room to place the Phase 2 masonry and spruce displays. Then run `/function everforged:phase_2_grove` to inspect the plants. From that grove, `/function everforged:phase_2_birch` places the birch and masonry gallery. Use `/function everforged:phase_2_birch_grove` and `/function everforged:phase_2_birch_faces` to inspect plant cutouts and elevated block undersides. From the underside view, run `/function everforged:phase_2_canopies` to compare neighboring birch, spruce and oak leaf blocks, then `/function everforged:phase_2_canopy_detail` to inspect each interior.
 
+From the canopy detail platform, run `/function everforged:phase_2_jungle` to place the jungle gallery. Its `phase_2_jungle_garden`, `phase_2_jungle_faces`, `phase_2_jungle_canopy` and `phase_2_jungle_cocoa_detail` functions position the camera for each review. Run `/function everforged:phase_2_continuity` from the cocoa view to place the grass and masonry swatches.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

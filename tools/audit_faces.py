@@ -50,8 +50,9 @@ def face_textures(read_asset, model_id):
                 aliases.add(alias)
                 value = texture_keys[alias]
             faces.append((direction, resource_name(value, "textures", ".png")))
-    if {direction for direction, _ in faces} != FACE_NAMES:
-        raise ValueError("solid model is missing an exposed face direction")
+    directions = {direction for direction, _ in faces}
+    if not directions or directions - FACE_NAMES:
+        raise ValueError("solid model has missing or invalid face definitions")
     return faces
 
 
@@ -70,14 +71,22 @@ def audit(client, archive, blocks):
         if not choices:
             raise ValueError(f"{block}: no blockstate model choices")
         variant_count += len(choices)
+        multipart = "multipart" in state
+        all_directions = set()
         for model in dict.fromkeys(choices):
             if model not in models:
                 try:
                     models[model] = face_textures(read_asset, model)
                 except (KeyError, ValueError) as error:
                     raise ValueError(f"{block}, {model}: {error}") from error
+            directions = {direction for direction, _ in models[model]}
+            if not multipart and directions != FACE_NAMES:
+                raise ValueError(f"{block}, {model}: missing an exposed face direction")
+            all_directions.update(directions)
             for direction, texture in models[model]:
                 textures[texture].add(f"{block} {direction}")
+        if multipart and all_directions != FACE_NAMES:
+            raise ValueError(f"{block}: multipart model set is missing an exposed face direction")
 
     problems = []
     for texture, uses in sorted(textures.items()):

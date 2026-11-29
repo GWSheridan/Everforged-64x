@@ -75,6 +75,24 @@ class SolidFaceAuditTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "example_side.png must cover"):
             self.audit_block(254)
 
+    def test_multipart_can_cover_directions_across_components(self):
+        block = "assets/minecraft/"
+        cap = {"up", "down"}
+        definitions = {
+            block + "blockstates/wall_example.json": json_bytes({
+                "multipart": [{"apply": {"model": "block/cap"}}, {"apply": {"model": "block/side"}}],
+            }),
+        }
+        for name, directions in (("cap", cap), ("side", FACE_NAMES - cap)):
+            definitions[block + f"models/block/{name}.json"] = json_bytes({
+                "elements": [{"faces": {
+                    direction: {"texture": "block/wall_example"} for direction in directions
+                }}],
+            })
+        replacement = {block + "textures/block/wall_example.png": self.png(255)}
+        with archive(definitions) as vanilla, archive(replacement) as pack:
+            self.assertEqual(audit(vanilla, pack, ["wall_example"]), (2, 2, 1))
+
 
 if __name__ == "__main__":
     unittest.main()

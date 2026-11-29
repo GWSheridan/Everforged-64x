@@ -29,6 +29,12 @@ BIRCH_GALLERY = (
     ("birch_leaves[persistent=true]", "sandstone_stairs[facing=north]", "cut_sandstone_slab[type=top]",
      "smooth_stone_slab[type=bottom]", "quartz_block", "smooth_quartz"),
 )
+JUNGLE_GALLERY = (
+    ("jungle_log", "jungle_log[axis=z]", "stripped_jungle_log", "stripped_jungle_log[axis=z]",
+     "jungle_planks", "jungle_stairs[facing=north]"),
+    ("cobblestone", "mossy_cobblestone", "mossy_cobblestone_slab[type=top]",
+     "mossy_cobblestone_stairs[facing=north]", "stone_bricks", "cracked_stone_bricks"),
+)
 
 
 def wall_panel(block, x, first_y, z):
@@ -111,6 +117,58 @@ def canopy_comparison():
     return commands
 
 
+def jungle_gallery():
+    commands = [
+        "gamemode creative @s",
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -12 201 108 12 201 133 minecraft:smooth_stone",
+        "fill -10 202 128 10 209 128 minecraft:polished_blackstone",
+        "fill -10 201 134 10 201 164 minecraft:grass_block",
+    ]
+    for row, group in enumerate(JUNGLE_GALLERY):
+        for column, block in enumerate(group):
+            commands.append(wall_panel(block, -8 + 3 * column, 206 - row * 3, 127))
+    commands.extend([
+        "fill -6 202 123 -4 202 123 minecraft:mossy_cobblestone_wall",
+        "fill -7 202 145 -1 205 145 minecraft:jungle_log",
+        "setblock -6 204 144 minecraft:cocoa[age=0,facing=south]",
+        "setblock -4 204 144 minecraft:cocoa[age=1,facing=south]",
+        "setblock -2 204 144 minecraft:cocoa[age=2,facing=south]",
+        "fill 1 202 145 6 206 145 minecraft:cracked_stone_bricks",
+        "fill 2 203 144 3 205 144 minecraft:vine[south=true]",
+        "fill 4 203 144 4 204 144 minecraft:vine[south=true]",
+        "setblock 2 202 143 minecraft:jungle_sapling",
+        "setblock -5 206 154 minecraft:jungle_log[axis=x]",
+        "setblock -2 206 154 minecraft:stripped_jungle_log[axis=z]",
+        "setblock 1 206 154 minecraft:mossy_cobblestone",
+        "setblock 4 206 154 minecraft:cracked_stone_bricks",
+        "fill -6 202 161 -1 204 163 minecraft:jungle_leaves[persistent=true]",
+        "fill -5 205 161 -2 205 162 minecraft:jungle_leaves[persistent=true]",
+        "setblock 4 203 161 minecraft:jungle_leaves[persistent=true]",
+        "tp @s 0.5 202 116 facing 0.5 203.2 127",
+    ])
+    return commands
+
+
+def continuity_floor():
+    return [
+        "fill -13 201 166 13 201 190 minecraft:smooth_stone",
+        "fill -6 201 176 5 201 187 minecraft:grass_block",
+        "fill -12 201 176 -8 201 181 minecraft:stone",
+        "fill -12 201 183 -8 201 188 minecraft:tuff",
+        "fill 7 200 176 12 200 181 minecraft:smooth_stone",
+        "fill 7 201 176 12 201 181 minecraft:sand",
+        "fill 7 201 183 12 201 188 minecraft:cracked_stone_bricks",
+        "fillbiome -16 193 168 16 212 197 minecraft:plains",
+        "fill -1 206 169 1 206 170 minecraft:smooth_stone",
+        "tp @s 0.5 207 170 facing 0.5 201 182",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -174,6 +232,20 @@ def main():
     )
     function.with_name("phase_2_canopy_detail.mcfunction").write_text(
         "tp @s 0.5 202 99.4 facing 0.5 202 104\n", encoding="utf-8"
+    )
+    function.with_name("phase_2_jungle.mcfunction").write_text(
+        "\n".join(jungle_gallery()) + "\n", encoding="utf-8"
+    )
+    jungle_views = {
+        "garden": "tp @s -0.5 202 136.5 facing -0.5 202.6 144",
+        "faces": "tp @s 0.5 202 147 facing 0.5 206 154",
+        "canopy": "tp @s 0.5 202 151 facing -0.5 202.6 161",
+        "cocoa_detail": "tp @s -4.5 202 140 facing -4 202.4 144",
+    }
+    for name, command in jungle_views.items():
+        function.with_name(f"phase_2_jungle_{name}.mcfunction").write_text(command + "\n", encoding="utf-8")
+    function.with_name("phase_2_continuity.mcfunction").write_text(
+        "\n".join(continuity_floor()) + "\n", encoding="utf-8"
     )
     print(output)
 
