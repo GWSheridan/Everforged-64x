@@ -63,6 +63,18 @@
     "source_sha256": "2d69765df0dd5513d9f52cf7d54a01ef9eba8edbd67a2e00a8f4aaf0130980a0",
     "stage": "in_game_tested"
   },
+  "assets/everforged/textures/block/mangrove_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "903c8ad2d7c63043eeca8afbf1695e649a9025bc51f59963546c32b83281c0f3",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "fb68b1a9accf9166d41028c290845fdeb87c75d272d901e789603f0b465a413d",
+    "stage": "in_game_tested"
+  },
   "assets/everforged/textures/block/oak_leaves_interior.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -186,6 +198,16 @@
     ],
     "sha256": "23ed566999a0a017179dbd1ca7be20968ff94a5c7dbd78b395755b179546b1f7",
     "source": "Everforged shared leaf cube with original jungle outer and inset foliage textures",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/models/block/mangrove_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "ebaeb45a88f35ffe5a6c8015d69d69ff3316051f2bb9e996cf00370a1f142d74",
+    "source": "Everforged full outer faces and three double-sided tinted inset foliage planes",
     "stage": "in_game_tested"
   },
   "assets/minecraft/models/block/oak_leaves.json": {
@@ -1028,6 +1050,18 @@
     "source_sha256": "b49f88ae3843442d8fcc54b8874f31b5e647c8d139f845103155e80a06a408a4",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/lily_pad.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bb9639e9462bfc64044f47c69f12ad8df2333f85f49abb19743972183206d3f5",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "350e37e93905b8ce17e2c33d66f3d66824e3aab9d27fd33eb4699077469890c8",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/magma.png": {
     "animation": "complete",
     "automated_validation": "passed",
@@ -1071,6 +1105,115 @@
     "sha256": "c03341d44048675d374859fededf785d594953702e7c82ba06f670ddd85d7c43",
     "source": "Everforged magma animation",
     "stage": "animation_complete"
+  },
+  "assets/minecraft/textures/block/mangrove_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5b609c19090c6b22d989112332f5207bc3e8a101fe179c442ffea6f70619bd95",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "77307f60d2762221c6c611168d65e420631c92bc1056cef22120d6cc6e41f48b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mangrove_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "37fb95b17c6d81f65306511c5b90eda4d11258aa41b50a716bac279dadb8db77",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "523ad19cc8a0b2162c3408146f2a3eec0a052bc291c2ab28027e9bece9faf4b0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mangrove_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d76f36f7487d85d9c2e759cd807b4d61606cfa985b0d36584fd793c21cc89d6a",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d93354b3d39520401ba6ecebec4a22a39eded8e43cfe42f84b1882485d11c54f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mangrove_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "92d11c212a1736cac37beca62fa5ed8b9e0fb26450d774c68e788210063ecb5b",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "889abee0b723b2a4d079118f1b3492ea1bc962abe152799744e01697079b592c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mangrove_propagule.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "02938eb1febd5fb139d12e9deeb19c8554cb04ed8a1949c0beacc55812d4927a",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d5df4a9c22c91b2998f95ce2bdf80be4dd9eddbb024d8163a6437a6025e16eb0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mangrove_propagule_hanging.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ce15151f43e3d3e337fce8aa0139fce8f45001778b75e38fcd74e96b681e1767",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "505e9c6bee20607f921a0076bead437aea13db8a8efcb8d12292c0be82643603",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mangrove_roots_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "695a9a38267593c3350579f1c2dfed990c0671c241ebf7f60fd584edad246cfc",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "72e0e8651b3d76dcafc922af8aec44af65d51a63b9f3b6a6c86a7e05c5911054",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/mangrove_roots_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e1c846b30c1cbba92ea5efb617edfb67a0968581161b10e880a91e0960f21613",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "8525cff0a5f9eec9ba474fc4ca578606abaf6d5daec8aba5a9e13d0213d14f44",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/moss_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ca33980a4cfeb4dbe38b1064c6100b0b55a0b727d43fcbbf860617d85e9ebcae",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "2f854fbbde966a0814a16ff521b510bf4b5364ce2b568e8dbe4caaefe4ffdc3e",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/mossy_cobblestone.png": {
     "automated_validation": "passed",
@@ -1123,6 +1266,30 @@
     "sha256": "3a210168a34e538364c4d72b8c77e2af63cf2f21308c8a33e74a2549c05100f2",
     "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
     "source_sha256": "c6a0b6eb7bf9ab0f6fd09613ffde409f92a5d758f4ba50205e4fb2c3b6a13bb8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/muddy_mangrove_roots_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "65f3438f44188e47d2603145acad162b0a0823c87672665c58712eb274342030",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "2f79946484f436788b45536e6dce78e519d81efb58f28544b03f3a3ab3c3054b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/muddy_mangrove_roots_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "d059e0ff0e7a227f8e5a493fc9482402edaa6193b794493fa7490e194bc8dcfe",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "1fc33d54fe93d66109290aa9eeea87e79263ad7313b9f0e611c8fb09f0febbff",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/mushroom_block_inside.png": {
@@ -1241,6 +1408,30 @@
     "source": "OpenAI ImageGen original for obsidian",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/ochre_froglight_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "d9bcf20d9ccd33781be895214cdd12301a912c1b39e38b83cf0a403739471733",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "f312ce1b819a1267bd565e0136d80830669b2c849b989164126d35121f7d37cf",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/ochre_froglight_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "bfdfdc5c12bf49b14bfa561a16f8aad115a7b0a54551e850c3f1b4d6e6bf8586",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "96f8f2f49336d087bae9548bfc3137124c226aec1bc7ae26dacdb959439f890e",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/oxeye_daisy.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -1263,6 +1454,30 @@
     "sha256": "0d1a0dd2003d73a555c807646a1687883cc2ab9917e4ffae15d7dba505f92303",
     "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
     "source_sha256": "e8ca7ab87ae0dbd35dc7ca7585fe458a3d20224eb1e79ecf35f6c8d9fd0fa924",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pearlescent_froglight_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "faf30574946aba9fe08d0691fbca6a88cbc2a91e6817584cf04ddeb7a6e5b5d7",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "f57e2cbb046156e2d0cd35d9f600f003567e35fd61f491ca80d8c88e8586af1a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pearlescent_froglight_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "af1612fc003006e585ae0c9016628ada438191e2d4cbe5e8bb94f37ddac2076c",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "3b73205cd4d03b94ad5bc57691d0e9d27f8154a35b2c5b51d2e30373eb6f7520",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/polished_andesite.png": {
@@ -1718,6 +1933,30 @@
     "source_sha256": "15f38ca0d444f9a795864712e28522aa4f4ede10d054e105bf7ca3dc8adefaf3",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/stripped_mangrove_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7c1fd63f7bc152d0191310da78aaef4656d86b432ba5879b1fec11b2e782a7e0",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "8110f5fa0c9f2164d9f4392173c8e7da6f4ae87df6bc31ed8ecc049145a2c701",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_mangrove_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "caa383bda4a7a154fd5d079412f6bd88cf21033f55eeca39d539b294460bb77a",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "78781040c45fe65def82483b1ea1acc80790edeeefcecda813d9ed70caa8473b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/stripped_spruce_log.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
@@ -1790,6 +2029,30 @@
     "source_sha256": "65a6296ecb38f3cdcba488f9ebdf1deb4e13edda0f4e1e949e2543e62bb1929f",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/verdant_froglight_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "6c6f3f66df4b19030611ca7ac040cb145bf408ee1e37028d0ee4c173b9bd00d2",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d1acdbfbff172e48b2762a1de3af46258d2257de8a4939d56be99bda8196daa2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/verdant_froglight_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5a7002b3ceb73fab63c4700821ec429b582f3ea18e6ec37fd23fc284cc52bab3",
+    "source": "Original OpenAI ImageGen verdant froglight end face with even grain and seamless 64px finishing",
+    "source_sha256": "4e081873c556339e7795392127814f58c6fd6b768bb17af314bd71c31f6a64d1",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/vine.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
@@ -1836,6 +2099,18 @@
     "sha256": "78721bfb72304785df99ab5ae8fc1276ee17925403d1276d337a48583f3bc8b6",
     "source": "OpenAI ImageGen original for iron_ingot",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/mangrove_propagule.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "fb32ef3ad0523a3f5be3720ca7c49a9cbba3ed2d78fbf2126a97154dc9c1a4e7",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "df10e0491c666309f8e14bb663d25efec786df2c0d9efd4e5ed5d2772b786e39",
+    "stage": "in_game_tested"
   },
   "icons/pbr.png": {
     "automated_validation": "passed",

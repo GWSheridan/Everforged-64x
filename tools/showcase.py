@@ -51,6 +51,14 @@ DARK_OAK_GALLERY = (
     ("deepslate_bricks", "cracked_deepslate_bricks", "deepslate_tiles",
      "deepslate_tile_stairs[facing=north]", "deepslate_brick_slab[type=top]", "deepslate_tile_wall"),
 )
+MANGROVE_GALLERY = (
+    ("mangrove_log", "mangrove_log[axis=z]", "stripped_mangrove_log", "stripped_mangrove_log[axis=z]",
+     "mangrove_planks", "mangrove_stairs[facing=north]"),
+    ("mangrove_wood", "stripped_mangrove_wood", "muddy_mangrove_roots", "muddy_mangrove_roots[axis=z]",
+     "moss_block", "moss_carpet"),
+    ("ochre_froglight", "ochre_froglight[axis=z]", "verdant_froglight", "verdant_froglight[axis=z]",
+     "pearlescent_froglight", "pearlescent_froglight[axis=z]"),
+)
 
 
 def wall_panel(block, x, first_y, z):
@@ -316,6 +324,104 @@ def dark_oak_joins():
     return commands
 
 
+def mangrove_gallery():
+    commands = [
+        "gamemode creative @s",
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -12 201 400 12 201 422 minecraft:smooth_stone",
+        "fill -10 202 418 10 210 418 minecraft:gray_concrete",
+    ]
+    for row, group in enumerate(MANGROVE_GALLERY):
+        for column, block in enumerate(group):
+            if block == "moss_carpet":
+                commands.append("fill 7 204 417 8 204 417 minecraft:moss_block")
+                commands.append("fill 7 205 417 8 205 417 minecraft:moss_carpet")
+            else:
+                commands.append(wall_panel(block, -8 + 3 * column, 208 - row * 3, 417))
+    commands.append("tp @s 0.5 202 403.5 facing 0.5 205 417")
+    return commands
+
+
+def mangrove_grove():
+    commands = [
+        "fillbiome -16 196 423 16 214 450 minecraft:mangrove_swamp",
+        "fill -12 199 424 12 201 450 minecraft:mud",
+        "fill -10 200 432 10 201 448 minecraft:water",
+        "fill -8 200 440 -5 201 442 minecraft:muddy_mangrove_roots",
+        "fill -7 202 441 -6 203 441 minecraft:mangrove_roots",
+        "fill -7 200 439 -6 201 439 minecraft:mangrove_roots[waterlogged=true]",
+        "setblock -5 202 439 minecraft:mangrove_roots",
+        "setblock -7 204 441 minecraft:mangrove_log",
+        "fill -9 205 440 -5 206 442 minecraft:mangrove_leaves[persistent=true]",
+        "setblock -2 202 434 minecraft:lily_pad",
+        "setblock 2 202 435 minecraft:lily_pad",
+        "setblock 6 202 442 minecraft:lily_pad",
+        "setblock -2 201 445 minecraft:moss_block",
+        "setblock -2 202 445 minecraft:mangrove_propagule[hanging=false]",
+        "setblock 2 200 445 minecraft:mud",
+        "setblock 2 201 445 minecraft:mangrove_propagule[hanging=false,waterlogged=true]",
+    ]
+    for age in range(5):
+        x = -4 + age * 2
+        commands.extend([
+            f"setblock {x} 206 446 minecraft:mangrove_leaves[persistent=true]",
+            f"setblock {x} 205 446 minecraft:mangrove_propagule[age={age},hanging=true]",
+        ])
+    commands.append("tp @s 0.5 202 426.5 facing 0.5 203.5 442")
+    return commands
+
+
+def mangrove_propagule_detail():
+    return [
+        "fill -2 202 438 2 202 439 minecraft:barrier",
+        "tp @s 0.5 203 439.5 facing 0.5 203.8 446",
+    ]
+
+
+def mangrove_faces():
+    return [
+        "fill -12 201 452 12 201 465 minecraft:smooth_stone",
+        "setblock -6 206 463 minecraft:mangrove_log[axis=x]",
+        "setblock -3 206 463 minecraft:stripped_mangrove_log[axis=z]",
+        "setblock 0 206 463 minecraft:muddy_mangrove_roots[axis=x]",
+        "setblock 3 206 463 minecraft:mangrove_roots",
+        "setblock 6 206 463 minecraft:pearlescent_froglight[axis=z]",
+        "tp @s 0.5 202 455.5 facing 0.5 205.5 463",
+    ]
+
+
+def mangrove_canopy():
+    return [
+        "fill -12 201 467 12 201 488 minecraft:moss_block",
+        "fillbiome -16 196 467 16 214 488 minecraft:mangrove_swamp",
+        "fill -5 202 483 -5 204 483 minecraft:mangrove_log",
+        "fill -7 204 480 -2 206 483 minecraft:mangrove_leaves[persistent=true]",
+        "fill -6 207 480 -3 207 482 minecraft:mangrove_leaves[persistent=true]",
+        "setblock 4 204 479 minecraft:mangrove_leaves[persistent=true]",
+        "tp @s 0.5 203 472.5 facing -0.5 204.4 481",
+    ]
+
+
+def mangrove_joins():
+    commands = [
+        "fill -15 201 490 15 201 515 minecraft:smooth_stone",
+        "fill -1 210 492 1 210 493 minecraft:barrier",
+    ]
+    for row, group in enumerate((
+        ("mangrove_planks", "moss_block", "muddy_mangrove_roots"),
+        ("ochre_froglight", "verdant_froglight", "pearlescent_froglight"),
+    )):
+        for column, block in enumerate(group):
+            x, z = -13 + 9 * column, 498 + 8 * row
+            commands.append(f"fill {x} 201 {z} {x + 7} 201 {z + 6} minecraft:{block}")
+    commands.append("tp @s 0.5 211 492.5 facing 0.5 201 505")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -415,6 +521,16 @@ def main():
         ],
     }
     for name, commands in dark_oak_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    mangrove_views = {
+        "phase_2_mangrove": mangrove_gallery(),
+        "phase_2_mangrove_grove": mangrove_grove(),
+        "phase_2_mangrove_propagules": mangrove_propagule_detail(),
+        "phase_2_mangrove_faces": mangrove_faces(),
+        "phase_2_mangrove_canopy": mangrove_canopy(),
+        "phase_2_mangrove_joins": mangrove_joins(),
+    }
+    for name, commands in mangrove_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     print(output)
 

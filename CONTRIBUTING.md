@@ -35,6 +35,8 @@ From the continuity review, run `/function everforged:phase_2_acacia` to place t
 
 From the savanna joins, run `/function everforged:phase_2_dark_oak` to place the dark forest gallery. Use `phase_2_dark_oak_mushrooms` and `phase_2_dark_oak_faces` to inspect both mushroom sizes and the exposed faces, then use `phase_2_dark_oak_canopy` and `phase_2_dark_oak_joins` to inspect foliage depth and adjoining materials. Use `phase_2_dark_oak_tile_detail` for a close view of the tile joints.
 
+From the deepslate tile detail, run `/function everforged:phase_2_mangrove` to place the mangrove gallery. Use `phase_2_mangrove_grove` for the pool and `phase_2_mangrove_propagules` for all five hanging growth stages and the planted forms. Then use `phase_2_mangrove_faces`, `phase_2_mangrove_canopy`, and `phase_2_mangrove_joins` to inspect exposed faces, inset foliage, and adjoining surfaces.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.0-dev
+
+- Added mangrove logs, stripped wood, planks, and fuller leaves with inset foliage.
+- Added exposed and muddy mangrove roots, planted and hanging propagules, a propagule item sprite, and lily pads.
+- Added moss and all three froglight colors, with distinct side and end textures.
+- Added swamp showcase views for waterlogged roots, propagule growth stages, foliage depth, solid faces, and adjoining surfaces.
+
 ## 0.6.0-dev
 
 - Added dark oak timber, planks, saplings, and fuller canopy art with inset foliage.
