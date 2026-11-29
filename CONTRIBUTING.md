@@ -27,4 +27,4 @@ To make the review room, create a disposable Creative world with commands enable
 python tools/showcase.py "path/to/QA World/datapacks/everforged"
 ```
 
-The function places the panels at fixed coordinates. Use a disposable world so the structure and test settings are isolated.
+The functions place the panels at fixed coordinates. Use a disposable world so the structures and test settings are isolated. Run `/function everforged:phase_2` from the first review room to place the Phase 2 masonry and spruce displays. Then run `/function everforged:phase_2_grove` to inspect the plants.

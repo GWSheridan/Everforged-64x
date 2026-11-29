@@ -16,10 +16,44 @@ GROUPS = (
     ("grass_block", "netherrack", "basalt", "obsidian", "end_stone", "magma_block"),
 )
 ORES = ("coal", "iron", "copper", "gold", "redstone", "lapis", "diamond", "emerald")
+PHASE_TWO = (
+    ("tuff", "polished_tuff", "tuff_bricks", "calcite", "clay", "snow_block"),
+    ("stone_bricks", "mossy_stone_bricks", "bricks", "spruce_planks", "spruce_log", "stripped_spruce_log"),
+    ("coarse_dirt", "red_sand", "spruce_log[axis=z]", "stripped_spruce_log[axis=z]",
+     "spruce_leaves[persistent=true]", "spruce_planks"),
+)
 
 
 def wall_panel(block, x, first_y, z):
     return f"fill {x} {first_y} {z} {x + 1} {first_y + 1} {z} minecraft:{block}"
+
+
+def phase_two_gallery():
+    commands = [
+        "gamemode creative @s",
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -12 202 8 12 210 37 minecraft:air",
+        "fill -12 201 8 12 201 28 minecraft:smooth_stone",
+        "fill -10 202 25 10 209 25 minecraft:polished_blackstone",
+        "fill -8 201 29 8 201 37 minecraft:grass_block",
+    ]
+    for row, group in enumerate(PHASE_TWO):
+        for column, block in enumerate(group):
+            commands.append(wall_panel(block, -8 + column * 3, 208 - row * 3, 24))
+    commands.extend([
+        "fill -6 202 35 -6 204 35 minecraft:spruce_log",
+        "fill -7 205 34 -5 205 36 minecraft:spruce_leaves[persistent=true]",
+        "fill 5 202 35 7 202 35 minecraft:stripped_spruce_log[axis=z]",
+        "setblock -3 202 34 minecraft:spruce_sapling",
+        "setblock 0 202 34 minecraft:fern",
+        "setblock 3 202 34 minecraft:poppy",
+        "tp @s 0.5 204 12 facing 0.5 205.5 24",
+    ])
+    return commands
 
 
 def main():
@@ -65,6 +99,12 @@ def main():
         "tp @s 0.5 204 4.7 facing 0.5 205.5 -6",
     ])
     function.write_text("\n".join(commands) + "\n", encoding="utf-8")
+    function.with_name("phase_2.mcfunction").write_text(
+        "\n".join(phase_two_gallery()) + "\n", encoding="utf-8"
+    )
+    function.with_name("phase_2_grove.mcfunction").write_text(
+        "tp @s 0.5 202.2 29 facing 0.5 202.8 35\n", encoding="utf-8"
+    )
     print(output)
 
 

@@ -234,7 +234,8 @@ def main():
         return 1
     if args.command == "build":
         mode = "release" if args.release else "preview"
-        build_archives(args.output or ROOT / "build" / mode / args.target, packs, config, args.release)
+        destination = ROOT / "build" / mode / args.target / config["project_version"]
+        build_archives(args.output or destination, packs, config, args.release)
     if args.command == "contact":
         for edition in editions:
             output = args.output or ROOT / "build" / "review"

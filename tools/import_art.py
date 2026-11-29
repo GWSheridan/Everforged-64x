@@ -32,14 +32,20 @@ def convert(source, kind, axes=""):
         raise ValueError(f"{source} must be cropped to a square before importing")
     rgba = image.convert("RGBA")
     alpha = rgba.getchannel("A")
-    if kind == "sprite":
-        box = alpha.point(lambda value: 255 if value >= 64 else 0).getbbox()
+    if kind in ("sprite", "plant"):
+        threshold = 96 if kind == "plant" else 64
+        box = alpha.point(lambda value: 255 if value >= threshold else 0).getbbox()
         if box is None or alpha.getextrema()[0] == 255:
             raise ValueError(f"{source} needs a visible subject and real transparency")
         bounded = rgba.crop(box)
-        bounded.thumbnail((54, 54), Image.Resampling.LANCZOS)
+        if kind == "plant":
+            bounded.putalpha(bounded.getchannel("A").point(lambda value: value if value >= 40 else 0))
+            bounded.thumbnail((56, 60), Image.Resampling.LANCZOS)
+        else:
+            bounded.thumbnail((54, 54), Image.Resampling.LANCZOS)
         canvas = Image.new("RGBA", (64, 64))
-        canvas.paste(bounded, ((64 - bounded.width) // 2, (64 - bounded.height) // 2))
+        top = 64 - bounded.height if kind == "plant" else (64 - bounded.height) // 2
+        canvas.paste(bounded, ((64 - bounded.width) // 2, top))
         return canvas
     if kind == "cutout":
         if alpha.getextrema() != (0, 255):
@@ -59,7 +65,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("destination", type=Path)
-    parser.add_argument("--kind", choices=("tile", "sprite", "cutout", "icon"), default="tile")
+    parser.add_argument("--kind", choices=("tile", "sprite", "plant", "cutout", "icon"), default="tile")
     parser.add_argument("--stitch", choices=("", "x", "y", "xy"), default="")
     args = parser.parse_args()
     if args.destination.exists():

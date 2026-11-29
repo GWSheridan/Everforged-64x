@@ -2,7 +2,7 @@
 
 ![Everforged 64x concept illustration](docs/media/everforged-banner.webp)
 
-Everforged is an original 64× Minecraft Java Edition resource pack in development. The first target is 1.21.1, resource pack format 34. The preview covers parts of the terrain, ore, timber and item families. See [Compatibility](docs/compatibility.md) for the tested scope.
+Everforged is an original 64× Minecraft Java Edition resource pack in development. The first target is 1.21.1, resource pack format 34. The preview covers parts of the terrain, ore, timber, vegetation, masonry and item families. See [Compatibility](docs/compatibility.md) for the tested scope.
 
 ## Editions
 
@@ -35,6 +35,6 @@ python tools/everforged.py status
 python tools/everforged.py contact --edition standard
 ```
 
-The inventory command verifies the installed client JAR against Mojang's published digest. Alternatively, `python tools/everforged.py fetch-client` fetches that exact JAR into the local build directory. The ZIPs and SHA-256 manifest are written under `build/preview/1.21.1/`. Source layers are version-specific and composed into standalone editions. `build --release` checks for full inventory coverage and current asset approval.
+The inventory command verifies the installed client JAR against Mojang's published digest. Alternatively, `python tools/everforged.py fetch-client` fetches that exact JAR into the local build directory. The ZIPs and SHA-256 manifest are written to a project-version subdirectory under `build/preview/1.21.1/`. Source layers are version-specific and composed into standalone editions. `build --release` checks for full inventory coverage and current asset approval.
 
 See [the contribution guide](CONTRIBUTING.md) for asset registration and the in-game review room. For bugs, include the edition, archive version, Minecraft and loader versions, steps, and the relevant screenshot or log. Remove credentials and account details from logs.

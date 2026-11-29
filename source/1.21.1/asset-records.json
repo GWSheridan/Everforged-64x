@@ -59,6 +59,30 @@
     "source": "OpenAI ImageGen original for basalt_top",
     "stage": "automated_validation_passed"
   },
+  "assets/minecraft/textures/block/bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f06a020c746b48253c80a4f7512bcbc08c1b8da6c0c5de4070d8561f99c2afe5",
+    "source": "OpenAI ImageGen original for bricks, finished for a 64x64 tile",
+    "source_sha256": "98ef7eb7b9bd3a21939bd0649e99cb4ead152d42e20b1d2d93bd6e159b2759ae",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/calcite.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "a772b70321a90ef895744c0056bb9bb166f2c138ed1a243dca78ce60b520a74a",
+    "source": "OpenAI ImageGen original for calcite, finished for a 64x64 tile",
+    "source_sha256": "a9572967fbb1aabc09120b7adda3f3146d86554660d8e473871f4532dfd9965e",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/chiseled_stone_bricks.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -70,6 +94,18 @@
     "source": "OpenAI ImageGen original for chiseled_stone_bricks",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/clay.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "12866f741168e5683b5cbe95fe8d4ff8373e7b2f6a421b39f11d9dd93c7a832d",
+    "source": "OpenAI ImageGen original for clay, finished for a 64x64 tile",
+    "source_sha256": "ea44608a1c8fa904a7824445dbde22e91f69c7507f0374e745e62c1d2277026b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/coal_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -79,6 +115,18 @@
     "seamless": true,
     "sha256": "6d1f07ef3a82fac6ca01c4fd27a1bef3d3073fcdcf55bda06ea34e7a15dee89d",
     "source": "OpenAI ImageGen original coal inclusions on Everforged stone artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/coarse_dirt.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "744a6598f6fdd7d684dadee6df3fd58ab8365a4dd209351bd44c262ba12bb437",
+    "source": "OpenAI ImageGen original for coarse_dirt, finished for a 64x64 tile",
+    "source_sha256": "4722f040f9460a5fef1585180d4bdb8486004d1230dccd524ee2e8be716d8eb5",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/cobblestone.png": {
@@ -264,6 +312,18 @@
     "source": "OpenAI ImageGen original for end_stone",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/fern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bb3c4a32ef2029f60f2b4ce83b6be6249940ef7c50061b38d039f3cde1ed976d",
+    "source": "OpenAI ImageGen fern with bottom-aligned stem and a brighter neutral tint base, refined after daylight review",
+    "source_sha256": "1709d8864f429cc3e61cefdbd90417a5bde84d13d82ee8f0df5ce07da06d1f3b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/gold_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -396,6 +456,18 @@
     "source": "Everforged magma animation",
     "stage": "animation_complete"
   },
+  "assets/minecraft/textures/block/mossy_stone_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9094f874b9c84e6a0ef19d38ace35435f7d9130d8e98b4f5cf74996dd33ad773",
+    "source": "OpenAI ImageGen moss pigment composited over the Everforged stone brick bond",
+    "source_sha256": "e01da3191782fc30918764f0d5775a99d5ef913b386d55a780e7a02c5eee6ec6",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/netherrack.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -458,6 +530,42 @@
     "source": "OpenAI ImageGen original for obsidian",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/polished_tuff.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5bebf36f914e7362552fee6d810fb31f3a75b5147ec4edea5792f1a8a2bcdea7",
+    "source": "OpenAI ImageGen original for polished_tuff, finished for a 64x64 tile",
+    "source_sha256": "821c4f257b5fe4a6bb9f8d35a80f9bec6495b9c350578eabd79831d8744d8dc1",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/poppy.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5cf65331981c15e864adc77ad7d0dc85b869b515d0f830832635183c884e9d33",
+    "source": "OpenAI ImageGen poppy with bottom-aligned stem",
+    "source_sha256": "b162d6fb5ca6b6d9775cfeb7c3cb5869e20521b2df2d9c658bc685f32d6fb9f2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/red_sand.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "cbe6f37d0f9d0d771099403a96d1777841ea94811c428ee09c51f173add94157",
+    "source": "OpenAI ImageGen original for red_sand, finished for a 64x64 tile",
+    "source_sha256": "fdc3c5bc4945f3a9db617f75c3c7dec13f811f3a408573005fc60a45c17c9c78",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/redstone_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -480,6 +588,78 @@
     "source": "OpenAI ImageGen original for sand",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/snow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5f632cff312196c2546739d697719016050e06b242a6f697b6b85b444588bd52",
+    "source": "OpenAI ImageGen original for snow, finished for a 64x64 tile",
+    "source_sha256": "9f37f62645ff6bfaf7011e57817001ebbfd76142440da05ef97ca1f2dd1634ac",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/spruce_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "404bb6f837c93287d8a07c38fe10b8a1654dab85913bb6ef01261ac6bf0cdad4",
+    "source": "OpenAI ImageGen second generation with neutral grayscale and actual canopy holes",
+    "source_sha256": "a8b81119c771ecd69f2b3f75665f7fbd61425687729349943fe6172ff50fd26b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/spruce_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f1a736b49a44d1d7d1899f965c07de92eb630c2afcc6df101c10fcaec03dec26",
+    "source": "OpenAI ImageGen original for spruce_log, finished for a 64x64 tile",
+    "source_sha256": "eb2db73cd578214dc1cea3a6306d51d394c04c9c928c2e4882607f466ebb8cb7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/spruce_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "fa402d1a0d7cfa14e6b6f4a53fbc8647cc03d6ce0359059b00c137ed5f13115e",
+    "source": "OpenAI ImageGen original for spruce_log_top, finished for a 64x64 tile",
+    "source_sha256": "1871566711b896bbe6e7a7156dcc1b075dc5d5e5ee3a231b70e4c1fd27d91351",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/spruce_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5377ad5dc259d8720a01bb386da41e14a721940cde5039f23130b3a17f75ccd5",
+    "source": "OpenAI ImageGen original for spruce_planks, finished for a 64x64 tile",
+    "source_sha256": "0c1bda4f4e4d9cf7939bafa379754a4bfaa1598dfe1426ddd2cdf0440d8f9a41",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/spruce_sapling.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "aa025ca468460ff572c9f330b4a9e33d38948b8933ce5ee4a654b3c7a4a410fe",
+    "source": "OpenAI ImageGen spruce sapling with bottom-aligned stem",
+    "source_sha256": "89166223a2febe442a1122c3556ccbd692f0f790debc251da1a4e1d2b2b7c30a",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/stone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -489,6 +669,66 @@
     "seamless": true,
     "sha256": "2c859de104fc67aeca9eeedf4ff7830c006b14554373434ffd5cbeb8afbd0804",
     "source": "OpenAI ImageGen original for stone",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stone_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ca36dc960663dbf7e699a272670e34081688206f017a0940c263998ef783c2e5",
+    "source": "OpenAI ImageGen original for stone_bricks, finished for a 64x64 tile",
+    "source_sha256": "980c8324ce92dc8f6d2d4c0840c8c681191a01dd96268155da0068a5fde62eec",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_spruce_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "47c205eadfe192d80c5bcb8cfb8dda19f8a593c149caf01d1f92f59170b62a35",
+    "source": "OpenAI ImageGen original for stripped_spruce_log, finished for a 64x64 tile",
+    "source_sha256": "eb197e458bc3b72e71d6c548a68c057e698713751845b0a35f1ba8675dae1287",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_spruce_log_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3fac9d8154d106ab205aa45a28f989ef9acd60352650af02239b03b2ef231c4c",
+    "source": "OpenAI ImageGen original for stripped_spruce_log_top, finished for a 64x64 tile",
+    "source_sha256": "403e5f47fbc028e47fb5e864018c7ebf52efc35dcce52d2640c0bc0338003348",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tuff.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ed364d5daee79a57ae49c61220d63a90d2229f0f416eefcdf168817f00c00f30",
+    "source": "OpenAI ImageGen original for tuff, finished for a 64x64 tile",
+    "source_sha256": "588e71c96c74fe2dd8ddc0af0c5c4bd85dafcd0b3e8b774c983f776e7c9ab343",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tuff_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "b9da9eda10ac86bc1ef671062938e72ec2a13fee24da9cae7ecd4071b08fa1ae",
+    "source": "OpenAI ImageGen original with palette grading and reduced baked color bands",
+    "source_sha256": "65a6296ecb38f3cdcba488f9ebdf1deb4e13edda0f4e1e949e2543e62bb1929f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/apple.png": {

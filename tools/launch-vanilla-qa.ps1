@@ -13,7 +13,7 @@ $target = Get-Content -Raw -LiteralPath "$project\targets\1.21.1.json" | Convert
 $version = $target.minecraft_version
 $game = Join-Path $project ("build\qa\client-" + $Edition.ToLowerInvariant())
 $archiveName = "Everforged-64x-$Edition-$version-$($target.project_version)-preview.zip"
-$archive = Join-Path $project "build\preview\$version\$archiveName"
+$archive = Join-Path $project "build\preview\$version\$($target.project_version)\$archiveName"
 if (!(Test-Path -LiteralPath $archive -PathType Leaf)) {
     throw "Build the preview edition before launching."
 }
