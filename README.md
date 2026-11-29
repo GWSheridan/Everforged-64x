@@ -1,5 +1,7 @@
 # Everforged 64x
 
+![Everforged 64x concept illustration](docs/media/everforged-banner.webp)
+
 Everforged is an original 64× Minecraft Java Edition resource pack in development. The first target is 1.21.1, resource pack format 34. The preview covers parts of the terrain, ore, timber and item families. See [Compatibility](docs/compatibility.md) for the tested scope.
 
 ## Editions
