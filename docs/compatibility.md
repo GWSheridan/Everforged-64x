@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | The 0.1.0-dev Standard, PBR and Ultimate ZIPs each loaded as the selected pack and reached render-thread GUI atlas initialization. Visual inspection in a world is pending. |
+| Vanilla 1.21.1, shaders disabled | All three 0.1.0-dev ZIPs loaded as the selected pack and reached render-thread GUI atlas initialization. Standard also received an in-world daylight review of the initial terrain and ore displays. PBR and Ultimate visual reviews are pending. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

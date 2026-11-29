@@ -120,6 +120,7 @@ def pack_status(edition, files, inventory, records, validation_passed):
     }
     in_game = sum(
         path in files and records.get(path, {}).get("stage") in ("in_game_tested", "approved_for_release")
+        and edition in records[path].get("in_game_verified_editions", [])
         and records[path].get("sha256") == hashlib.sha256(files[path]).hexdigest()
         for path in inventory["textures"]
     )
