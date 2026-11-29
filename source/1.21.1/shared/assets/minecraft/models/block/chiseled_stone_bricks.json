@@ -1,0 +1,355 @@
+{
+  "elements": [
+    {
+      "faces": {
+        "down": {
+          "cullface": "down",
+          "texture": "#surface"
+        },
+        "east": {
+          "cullface": "east",
+          "texture": "#surface"
+        },
+        "north": {
+          "cullface": "north",
+          "texture": "#surface"
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#surface"
+        },
+        "west": {
+          "cullface": "west",
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "cullface": "east",
+          "texture": "#surface"
+        },
+        "north": {
+          "cullface": "north",
+          "texture": "#surface"
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#surface"
+        },
+        "up": {
+          "cullface": "up",
+          "texture": "#surface"
+        },
+        "west": {
+          "cullface": "west",
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        0,
+        15,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "cullface": "east",
+          "texture": "#surface"
+        },
+        "north": {
+          "cullface": "north",
+          "texture": "#surface"
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#surface"
+        },
+        "west": {
+          "cullface": "west",
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        1,
+        1,
+        1
+      ],
+      "to": [
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#surface"
+        },
+        "north": {
+          "cullface": "north",
+          "texture": "#surface"
+        },
+        "south": {
+          "texture": "#surface"
+        },
+        "west": {
+          "cullface": "west",
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        0,
+        1,
+        0
+      ],
+      "to": [
+        1,
+        15,
+        1
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "texture": "#surface"
+        },
+        "north": {
+          "texture": "#surface"
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#surface"
+        },
+        "west": {
+          "cullface": "west",
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        0,
+        1,
+        15
+      ],
+      "to": [
+        1,
+        15,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "cullface": "east",
+          "texture": "#surface"
+        },
+        "north": {
+          "cullface": "north",
+          "texture": "#surface"
+        },
+        "south": {
+          "texture": "#surface"
+        },
+        "west": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        15,
+        1,
+        0
+      ],
+      "to": [
+        16,
+        15,
+        1
+      ]
+    },
+    {
+      "faces": {
+        "east": {
+          "cullface": "east",
+          "texture": "#surface"
+        },
+        "north": {
+          "texture": "#surface"
+        },
+        "south": {
+          "cullface": "south",
+          "texture": "#surface"
+        },
+        "west": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        15,
+        1,
+        15
+      ],
+      "to": [
+        16,
+        15,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "up": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        1,
+        1,
+        0
+      ],
+      "to": [
+        15,
+        1,
+        1
+      ]
+    },
+    {
+      "faces": {
+        "up": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        1,
+        1,
+        15
+      ],
+      "to": [
+        15,
+        1,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "up": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        0,
+        1,
+        1
+      ],
+      "to": [
+        1,
+        1,
+        15
+      ]
+    },
+    {
+      "faces": {
+        "up": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        15,
+        1,
+        1
+      ],
+      "to": [
+        16,
+        1,
+        15
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        1,
+        15,
+        0
+      ],
+      "to": [
+        15,
+        15,
+        1
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        1,
+        15,
+        15
+      ],
+      "to": [
+        15,
+        15,
+        16
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        0,
+        15,
+        1
+      ],
+      "to": [
+        1,
+        15,
+        15
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "texture": "#surface"
+        }
+      },
+      "from": [
+        15,
+        15,
+        1
+      ],
+      "to": [
+        16,
+        15,
+        15
+      ]
+    }
+  ],
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#surface",
+    "surface": "minecraft:block/chiseled_stone_bricks"
+  }
+}

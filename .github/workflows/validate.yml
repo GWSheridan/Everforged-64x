@@ -1,0 +1,24 @@
+name: Validate and build previews
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - run: python tools/everforged.py fetch-client
+      - run: python tools/everforged.py inventory --client build/client/1.21.1.jar
+      - run: python tools/everforged.py validate
+      - run: python tools/everforged.py build

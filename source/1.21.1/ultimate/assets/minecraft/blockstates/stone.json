@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/stone",
+        "weight": 5
+      },
+      {
+        "model": "everforged:block/stone_flecked",
+        "weight": 1
+      }
+    ]
+  }
+}

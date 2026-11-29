@@ -1,0 +1,398 @@
+{
+  "assets/everforged/models/block/stone_flecked.json": {
+    "automated_validation": "passed",
+    "sha256": "6ecd1b11797b4a15f8e99be2f680b6884e55ef3a87f422ed81decf3d34c67aa7",
+    "source": "Everforged native cube variant model",
+    "stage": "model_complete"
+  },
+  "assets/everforged/textures/block/stone_flecked.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "a25ea61fa6eca581ed00785c204a50a5272fc83011a1f8c97f4e74794c56e3d1",
+    "source": "OpenAI ImageGen original for stone_flecked",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/blockstates/stone.json": {
+    "automated_validation": "passed",
+    "sha256": "e1e42d5c2768c440561741aaf584e05d4ed25f33d8193bc63e11f88b8a71d96d",
+    "source": "Everforged weighted vanilla blockstate variant",
+    "stage": "model_complete"
+  },
+  "assets/minecraft/models/block/chiseled_stone_bricks.json": {
+    "automated_validation": "passed",
+    "sha256": "999c15f31500600baa6b8f5cf7e4a205d112ee6ef28b34a22698d18ae1ad61f3",
+    "source": "Everforged hand-authored recessed relief geometry",
+    "stage": "model_complete"
+  },
+  "assets/minecraft/optifine/texture.properties": {
+    "automated_validation": "passed",
+    "sha256": "0debdcfb69cbc7e6f2317882d07fbc6608cac648fb853dc587ecd12f75d4a1f1",
+    "source": "Everforged LabPBR 1.3 declaration",
+    "stage": "material_maps_complete"
+  },
+  "assets/minecraft/textures/block/andesite.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "09a24479d040898234d1683720eed81ed1d0cb32fd69e0ccf2942d68fa59cf7c",
+    "source": "OpenAI ImageGen original for andesite",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/basalt_side.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "e14ec005813271272561ff4cf5d744b0917faaa0a5869b7cb1170e662ea7898b",
+    "source": "OpenAI ImageGen original for basalt_side",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/basalt_top.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "ca6b60defb4525131fc892d300bd48f24d81ba065c116c4a970e1234b76e2a44",
+    "source": "OpenAI ImageGen original for basalt_top",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/chiseled_stone_bricks.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "70beacf421581a0d5719b50ecdb87bec488899e5e3c0cbe5a3ff9fe9a66cf0a5",
+    "source": "OpenAI ImageGen original for chiseled_stone_bricks",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/coal_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "6d1f07ef3a82fac6ca01c4fd27a1bef3d3073fcdcf55bda06ea34e7a15dee89d",
+    "source": "OpenAI ImageGen original coal inclusions on Everforged stone artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/cobblestone.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "7cc4e22cdbb2d68bae5249830a540ee212d86d7c7f0b3f8ea2e2f40899894d8f",
+    "source": "OpenAI ImageGen original for cobblestone",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/copper_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "e2482e2bdb5be735dc020ea6f142cedb4cde96c6c4aa0a87e5a305ef28f76bde",
+    "source": "OpenAI ImageGen original copper inclusions on Everforged stone artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "c4861f6cc98f77ad4bbbbe1ce0a35d6593f34d7e69be47e2a242d049248c0090",
+    "source": "OpenAI ImageGen original for deepslate",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate_coal_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "ebe728562fc6bc0fd7959d4f41af3759b460fc9edcee1eef0bd8b386c203223a",
+    "source": "OpenAI ImageGen original coal inclusions on Everforged deepslate artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate_copper_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "0a5e68e844dbf65af025cfdbb5e9261ceb48bc691457847754933d87e83ac111",
+    "source": "OpenAI ImageGen original copper inclusions on Everforged deepslate artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate_diamond_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "20e5b73e9b4daba536a54699db6fb52fa12112938675760c0db4e1c6f0d442b2",
+    "source": "OpenAI ImageGen original diamond inclusions on Everforged deepslate artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate_emerald_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "087c389b30aabbbf41c72e76ca2cbaea2eff5b433973eae443683434d2d4b817",
+    "source": "OpenAI ImageGen original emerald inclusions on Everforged deepslate artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate_gold_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "06aa40685518077639db130e22f43aa7bd3c7abc494d88cd5cf483ce443278c0",
+    "source": "OpenAI ImageGen original gold inclusions on Everforged deepslate artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate_iron_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "2f248c4f2fccd724fea4c34cdbcec82ec9071c0bc2ebc0745fe2296824ced4b8",
+    "source": "OpenAI ImageGen original iron inclusions on Everforged deepslate artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate_lapis_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "88f2ca8d109727056b166a74ed254def9e7a192ccf9464bc17d0fb115ff5204f",
+    "source": "OpenAI ImageGen original lapis inclusions on Everforged deepslate artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate_redstone_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "99c43d4a4f7f6b9f5abc2b02b18263e09917405112624e072d345a26027d8644",
+    "source": "OpenAI ImageGen original redstone inclusions on Everforged deepslate artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/deepslate_top.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "25cfe1f070ed290cd444ef0aaf18eda3c36c090ff122b4f4d6bc7948b17dad9f",
+    "source": "OpenAI ImageGen original for deepslate_top",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/diamond_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "43bb0e03de0c57b32507ed32f6988c4825666c5a9b0867a5998cf4664b5fba00",
+    "source": "OpenAI ImageGen original diamond inclusions on Everforged stone artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/diorite.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "902d2ae9604d31385aca8c1f801c55ee21ea0c1ef3c44f6088a5a57585b2a488",
+    "source": "OpenAI ImageGen original for diorite",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/dirt.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "098bce42a9e9b34b8abdeb5098fd342897b2fbe242f356580108188d60ad5127",
+    "source": "OpenAI ImageGen original for dirt with final palette grading",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/emerald_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "fd0bd53fcbfeaf7d1ddb478024f9c2c0dff6df220f573579939cf6ca99226bcb",
+    "source": "OpenAI ImageGen original emerald inclusions on Everforged stone artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/end_stone.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "b14ace333d0baa792832ceb1b636f2d53ff4bcc15696c41b4247c05b3a6f1e68",
+    "source": "OpenAI ImageGen original for end_stone",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/gold_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "0d71eb15641d7ab2f23a8922e313f7587fbcc7026a3f5a788c1f643a23fba108",
+    "source": "OpenAI ImageGen original gold inclusions on Everforged stone artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/granite.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "2d3e6e43b2aa1ed55aef2f63c150acf9ec4467d84dc7e338c2799284ca1f3f74",
+    "source": "OpenAI ImageGen original for granite",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/grass_block_side.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "1dab1ea04b173e2e5c0a4f184ed0828129972e6a7242427954cfd6e6aaab44b9",
+    "source": "Original Everforged soil with ImageGen grass fringe",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/grass_block_side_overlay.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "3513d253fc29114380e640628dd26b6cec0229990409d3a936e45c86c0cc8ab8",
+    "source": "OpenAI ImageGen biome-tinted grass fringe",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/grass_block_top.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "6ff73511ae20130fa21d34bc2d8b243fb1ec33fe6f6e730bbd279f0f279ff41d",
+    "source": "OpenAI ImageGen biome-tinted grass canopy",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/gravel.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "f4d95fba524c89d8d534f0c31f21cf7edd4a2291f643e536ee927a3d16fbf870",
+    "source": "OpenAI ImageGen original for gravel",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/iron_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "93c01aeef2d3e21e2b3b84e63ca92da1d75690a1b5c2c4e8c8c9ca2000649b13",
+    "source": "OpenAI ImageGen original iron inclusions on Everforged stone artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/lapis_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "1dd484d9063edb50861746a400b238bb6a14e766c7ea9b657183243469a18aad",
+    "source": "OpenAI ImageGen original lapis inclusions on Everforged stone artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/magma.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "5cc83fdb45b81a5986002ec57e26ae4e65fc7219ec4f5a63d5a2b6664862c5b4",
+    "source": "OpenAI ImageGen magma albedo with authored lava mask and periodic pulse",
+    "stage": "animation_complete"
+  },
+  "assets/minecraft/textures/block/magma.png.mcmeta": {
+    "automated_validation": "passed",
+    "sha256": "c03341d44048675d374859fededf785d594953702e7c82ba06f670ddd85d7c43",
+    "source": "Everforged magma animation",
+    "stage": "animation_complete"
+  },
+  "assets/minecraft/textures/block/magma_n.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "0320adf78ea60624ae38942f7511c245584b9109417c4ec5dd47e5c014f5373c",
+    "source": "OpenAI ImageGen magma albedo with authored lava mask and periodic pulse",
+    "stage": "material_maps_complete"
+  },
+  "assets/minecraft/textures/block/magma_n.png.mcmeta": {
+    "automated_validation": "passed",
+    "sha256": "c03341d44048675d374859fededf785d594953702e7c82ba06f670ddd85d7c43",
+    "source": "Everforged magma animation",
+    "stage": "animation_complete"
+  },
+  "assets/minecraft/textures/block/magma_s.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "e32435df9b31fd25916009b768e89784023429089b2359ece9558f0ad2ec1882",
+    "source": "OpenAI ImageGen magma albedo with authored lava mask and periodic pulse",
+    "stage": "material_maps_complete"
+  },
+  "assets/minecraft/textures/block/magma_s.png.mcmeta": {
+    "automated_validation": "passed",
+    "sha256": "c03341d44048675d374859fededf785d594953702e7c82ba06f670ddd85d7c43",
+    "source": "Everforged magma animation",
+    "stage": "animation_complete"
+  },
+  "assets/minecraft/textures/block/netherrack.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "9fc918942ce08da1b51a8ff87f06c8b5ecf7d3d452ebcda8af93bdb705f08ee4",
+    "source": "OpenAI ImageGen original for netherrack",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/oak_leaves.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "5280fc14c86f8fbb98275c54ddbba76fefb82b29e9f34e1d846212b69d49f89a",
+    "source": "OpenAI ImageGen biome-tinted oak leaf canopy",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/oak_log.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "4c447367f5b18b72b36df17bbe7fd9535c5037543be6e0df25801721f2e59bfe",
+    "source": "OpenAI ImageGen original for oak_log",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/oak_log_top.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "6759ead6cf8b3084034ab82f3b8a828e714087a7781aa2dd98df3374d09055ba",
+    "source": "OpenAI ImageGen original for oak_log_top with final palette grading",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/oak_planks.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "71e7e902504061b0f3de38dac1233cf088c28864370b4f5606465eeba3bab428",
+    "source": "OpenAI ImageGen original for oak_planks with final palette grading",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/obsidian.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "820e46d5ef45b4bba4dba4451a6892ff1c1af8be1691ce9e3ba8549f4527d4d6",
+    "source": "OpenAI ImageGen original for obsidian",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/redstone_ore.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "d465ea80179937f4ea3242ad48c710fda4159f3b60b781a1c482c86023b6299c",
+    "source": "OpenAI ImageGen original redstone inclusions on Everforged stone artwork",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/sand.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "3b7008046eef4f095bfa1b8a0d7b443c0fa29bab9e392a80b350d0916cdb751d",
+    "source": "OpenAI ImageGen original for sand",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/stone.png": {
+    "automated_validation": "passed",
+    "seamless": true,
+    "sha256": "2c859de104fc67aeca9eeedf4ff7830c006b14554373434ffd5cbeb8afbd0804",
+    "source": "OpenAI ImageGen original for stone",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/apple.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "ae98cdb68bae88463f8d457d27b3a7fd5d99c0b50f2feae79b692c8adabe17ad",
+    "source": "OpenAI ImageGen apple item sprite",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/coal.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "750f29baa6a7e3e1f5db5b0c9f40b71b29c1f72bebd8925bbc40f23e265144e5",
+    "source": "OpenAI ImageGen original for coal",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/diamond.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "cd72ae5c1dfef4c67999feccf6428be8f5dfc61da0fdf8ec7a91896470dd9727",
+    "source": "OpenAI ImageGen original for diamond",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/gold_ingot.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "d4bd96c6bb9fffabab7b74669622b328e93df2e61e18cbacf6aa28a5f593c754",
+    "source": "OpenAI ImageGen original for gold_ingot",
+    "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/iron_ingot.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "78721bfb72304785df99ab5ae8fc1276ee17925403d1276d337a48583f3bc8b6",
+    "source": "OpenAI ImageGen original for iron_ingot",
+    "stage": "automated_validation_passed"
+  },
+  "icons/pbr.png": {
+    "automated_validation": "passed",
+    "sha256": "31476c74fc55863bda8dfaece3f71ca08da7d6a8b13f57be7713ae02a5b24952",
+    "source": "OpenAI ImageGen pbr anvil branding",
+    "stage": "automated_validation_passed"
+  },
+  "icons/standard.png": {
+    "automated_validation": "passed",
+    "sha256": "6dae50de071826b6ebf1499729635bbdde4e029586c0c0cf7e43b7614acc2584",
+    "source": "OpenAI ImageGen standard anvil branding",
+    "stage": "automated_validation_passed"
+  },
+  "icons/ultimate.png": {
+    "automated_validation": "passed",
+    "sha256": "b3991ebceadc0dc1006bac1e9d99ed02f0b1f97d0826b5c2a927cc2b3cd0d853",
+    "source": "OpenAI ImageGen ultimate anvil branding",
+    "stage": "automated_validation_passed"
+  }
+}

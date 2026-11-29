@@ -1,0 +1,10 @@
+/build/
+/.local/
+/.venv/
+__pycache__/
+*.py[cod]
+*.jar
+*.log
+*.zip
+.env
+.env.*
