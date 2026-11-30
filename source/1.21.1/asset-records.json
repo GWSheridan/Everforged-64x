@@ -675,6 +675,18 @@
     "source_sha256": "873e82ece92411766c55827b3c0174c7dd34c21dd429db1165f20f6eef031e3b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/chiseled_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2ecd88ed5410170cf1ae6996eed07a84b5cb8b41e2a7d1782faa8b5b78f27695",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "2470c3fbf24af8ad9d5f225382c5723c0883e5194f59ab7241e88159ab3ac660",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/chiseled_nether_bricks.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
@@ -924,6 +936,30 @@
     "source_sha256": "217f96eb2338bb77ec5a5f7431a47fbda0eb4e666e007379ccb4d7ab7f04544d",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/copper_door_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6b0afeeb80e05388f6ac213b950176a3e91baf288a0a94597695578db0c9ead2",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "e493beb94d5f75e2f6411e2233834301556a3c58b9b124e7a53909ef09163893",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/copper_door_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "57a636eff41f4210aac4e02ca5e2992e78aa070f7cc56a25e47c23736f88011d",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "0d108fead0c56a8cce1e08ef7a98e1add3d66d483d89938fe43d9acb8e2c8278",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/copper_grate.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
@@ -945,6 +981,18 @@
     "seamless": true,
     "sha256": "e2482e2bdb5be735dc020ea6f142cedb4cde96c6c4aa0a87e5a305ef28f76bde",
     "source": "OpenAI ImageGen original copper inclusions on Everforged stone artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/copper_trapdoor.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f474fc83d1941c4f6546b8d0aa989331c4ec30358476ea2963c02a3c1998d0c7",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "c522deb094362e8975c744cedebbb52cbea5503e232f78d7ac9aae5f4933cb2a",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/cracked_deepslate_bricks.png": {
@@ -1416,6 +1464,18 @@
     "source_sha256": "70e49ed9851db50d46d958a325d29b0b1bc065031e7276d10521cd1660f22616",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/exposed_chiseled_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "eaec06bdd8fb375752451e0e7d9e524e2a83d2560ba1346c79176db4b5693af3",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "cababfd1c68e22abb2a9e9792407429eb66dbb65c9d4052eb1e7ea904f9adbf5",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/exposed_copper.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
@@ -1428,6 +1488,30 @@
     "source_sha256": "2130093b66f3fce2089e5990083b08aac71b0b2149d4d34b8b0ee77f7981809e",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/exposed_copper_door_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bb9245d1216dbfd6d2defc8f44c384c9112612b379131fe1e192a8024614d06e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "ed77da7ccbf5231a2347d6b01e7df6015940a8cda51d481453d8601f7b053a70",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/exposed_copper_door_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0002354123e2f02cff9805a82907d8ae0047a5670e22305f3460b4f07e6e62ce",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "39653178657974eabbe83fb10fcff70d804dc8d956c77398d6504ddd4e5b44ea",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/exposed_copper_grate.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
@@ -1438,6 +1522,18 @@
     "sha256": "e7c2e3bbe9c9b0267ad19d692ffbc4a66f4a801bb6fcc2c26d705c3eeaba6cf2",
     "source": "Original OpenAI ImageGen metal art mapped to a shared 4-by-4 transparent grate",
     "source_sha256": "750735e6fdebc5cc343bd3a39a814b4c5b2daed6a0efd68ff2565c5be474d861",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/exposed_copper_trapdoor.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "991601fba169efe70ebb3af06401ce0a78dc922e68890be419dd8a8cd17137b0",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "1b8cc09e3bad3555f46cc4f29bfbbc564e45016b370218115d9a922745e0119c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/exposed_cut_copper.png": {
@@ -2153,6 +2249,18 @@
     "source_sha256": "0f65e25626fd92e09bf8701ba432257bb2a68f0dd3e6b42dcdc385d848a75b2f",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/oxidized_chiseled_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4e8dd31acb9b67c0c8488f39e913263e17d2d6fde1181d18b8bfdb76873d8e8d",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "35231c3fa14eba98768e36d508d3c2ceeb02e8c54659a5adb98bcea6849dff59",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/oxidized_copper.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
@@ -2165,6 +2273,30 @@
     "source_sha256": "f3cac0755fc58a7cf2d3a079383920085799ffdd063222f9640dd01565244c01",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/oxidized_copper_door_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3277def188ec6f44e75cd065bd8e3ec0a56b1b966e140be8e222ff6de18587e1",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "5824c64346f6e17b482f86a7ab4e928b742a1515ad499f72102f9d8432bf4626",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/oxidized_copper_door_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4e1ee5b711825078dd0fa7bfadeef93b3f7c8d972785f0d39dfce517e44dfdc3",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "278db8a97bb886e99868852d9af51057846647ab2abe4916568538866f31303a",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/oxidized_copper_grate.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
@@ -2175,6 +2307,18 @@
     "sha256": "980a2526ce7b46e342ff59879e491083b9fa88842309fb26159ebccd3dde40a2",
     "source": "Original OpenAI ImageGen metal art mapped to a shared 4-by-4 transparent grate",
     "source_sha256": "f7b4b037f193aa92e13cdf70976e7929c3b11c6aa9c82ce11742d639aee9ee53",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/oxidized_copper_trapdoor.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b6f62e28095189dcb5fe4a738ff1d382472c950ca5b4e5c6cb77e5dac59e389e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "33e2cb6206419cfd7f930e4b5e7c18bf48cda6a8f90c92b7a38e699f8721bb95",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/oxidized_cut_copper.png": {
@@ -3290,6 +3434,18 @@
     "source_sha256": "da2f35a50d51b6631e8164707dad0ab18cc7f5c5d164b19aada70199b858bc90",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/weathered_chiseled_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "79edea32dbdf99e2452ac970287e6475a6439f2b0b8a98d716d7c1f6a61b9b74",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "e27d1530a05b8028a72aad5ead1fc31f59f7fbeb2f5175269ca1bbc462b5cd30",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/weathered_copper.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
@@ -3302,6 +3458,30 @@
     "source_sha256": "d6cf71ed32e3a69676ca6b85f834940a6bc377b0d6d23eb9c361cbe7eedf0d05",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/weathered_copper_door_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2f72fda0c791369ffd1f98680170cd35d74cb833bef5f876ae49250c713b0fad",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "10e5876102f73eb6b0dce36cd7666400f1bc5e8cea17df25e09b0720770ba9fd",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weathered_copper_door_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "465b95b6b0f2dd3b1b38395537b437fdb8f5c5e1ae8ada8ccae14a8d0e34dab4",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "42d3b747aa434c19092727472374e00347c47a14a8e42d1bbf56f32d98994e81",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/weathered_copper_grate.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
@@ -3312,6 +3492,18 @@
     "sha256": "dbf25c9608f7b067fb6d6e61a360e130cdfe83a440f064982fce326f567a5dc2",
     "source": "Original OpenAI ImageGen metal art mapped to a shared 4-by-4 transparent grate",
     "source_sha256": "ddb92a0baf7d9bb3e5a83c2c194bf5037c920f5159a2b494ce7a6b7c287d776a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weathered_copper_trapdoor.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "31876bbbc3c9c80949650f21a0e95f83ff1d6906467fb5af09f30035b50e6a2a",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "ce488452902e8311dacf9c8f9788f77f09b1d749915c4b41e7484af3d741a6df",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/weathered_cut_copper.png": {
@@ -3400,12 +3592,36 @@
     "source": "OpenAI ImageGen original for coal",
     "stage": "automated_validation_passed"
   },
+  "assets/minecraft/textures/item/copper_door.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "16524c855d6a1df1c73f110eded0cb5913f20b8e7c47e0e4db5e70d101bc4d58",
+    "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
+    "source_sha256": "b92e32b5813f19e9188e65e11215996d15da8ca84958a8e3790f476031baf130",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/diamond.png": {
     "automated_validation": "passed",
     "seamless": false,
     "sha256": "cd72ae5c1dfef4c67999feccf6428be8f5dfc61da0fdf8ec7a91896470dd9727",
     "source": "OpenAI ImageGen original for diamond",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/exposed_copper_door.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "184bb3466bacdc28d552c829d764434629a6d55247497ee4af6ca19ffedaf8e6",
+    "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
+    "source_sha256": "ed23497c8560cc7a3d5371abbe9c1d6eef7058d3e0c49307f13463e36628d9f4",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/gold_ingot.png": {
     "automated_validation": "passed",
@@ -3445,6 +3661,18 @@
     "source_sha256": "8da3237d00d8a7a7c64807ca53ad6e802421118f699a68368a7f88edd6d95bee",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/oxidized_copper_door.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "dc1e01eb31f90bd297d62581194167a66e8a1871bc1dfc515c7a03e7062372c9",
+    "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
+    "source_sha256": "957e8f0dd23be66c074395bfe3b49052d448431e252f3ecd2f78e052814cfda0",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/pink_petals.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
@@ -3467,6 +3695,18 @@
     "sha256": "85d2beabd6c6bcedba840e01f96b19466e3d8810c8018efa9176cd8274084d2e",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "217ad3f1e2b2d59b693c5850941e72c46719ed04363ecb9148ffa7a89e0f84f4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/weathered_copper_door.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "673ef3f77aa89a4c891b7674aa4801fd521cb43d24b20f2aa7997a8d1f9c577b",
+    "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
+    "source_sha256": "eb4db1438c6d6384e2557dd920ce90a97d4badf99f6d53e9623def2fb43670ec",
     "stage": "in_game_tested"
   },
   "icons/pbr.png": {

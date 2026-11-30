@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.15.0-dev
+
+- Added chiseled copper, copper doors and copper trapdoors in all four oxidation stages for both waxed and unwaxed blocks.
+- Aligned door jambs between upper and lower panels and kept windows and trapdoor apertures transparent.
+- Added matching inventory sprites for the four doors.
+- Added showcase views for hinge rotations, adjoining door halves, trapdoor floors, powered hardware, and exposed chiseled copper faces.
+
 ## 0.14.0-dev
 
 - Added plain and cut copper across four stages of oxidation, shared by the waxed blocks.

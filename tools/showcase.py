@@ -91,6 +91,7 @@ COPPER_FINISHES = (
     ("weathered_copper", "weathered_cut_copper", "weathered_copper_grate"),
     ("oxidized_copper", "oxidized_cut_copper", "oxidized_copper_grate"),
 )
+COPPER_PREFIXES = ("", "exposed_", "weathered_", "oxidized_")
 
 
 def wall_panel(block, x, first_y, z):
@@ -1048,6 +1049,102 @@ def trial_grates():
     return commands
 
 
+def copper_door_pair(block, x, z, facing, hinge, opened):
+    properties = f"facing={facing},hinge={hinge},open={str(opened).lower()},powered=false"
+    return [
+        f"setblock {x} 202 {z} minecraft:{block}[half=lower,{properties}]",
+        f"setblock {x} 203 {z} minecraft:{block}[half=upper,{properties}]",
+    ]
+
+
+def copper_door_gallery():
+    commands = [
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -14 201 984 14 201 1018 minecraft:polished_tuff",
+        "fill -12 202 1005 12 207 1005 minecraft:tuff_bricks",
+        "fill -11 202 1008 11 203 1008 minecraft:light_blue_concrete",
+    ]
+    for column, prefix in enumerate(COPPER_PREFIXES):
+        x = -9 + 5 * column
+        commands.extend([
+            f"fill {x} 202 1005 {x + 1} 203 1005 minecraft:air",
+            f"fill {x - 1} 202 1005 {x - 1} 207 1005 minecraft:{prefix}chiseled_copper",
+            f"fill {x} 204 1005 {x + 1} 204 1005 minecraft:{prefix}chiseled_copper",
+        ])
+        commands.extend(copper_door_pair(f"{prefix}copper_door", x, 1005, "north", "left", False))
+        commands.extend(copper_door_pair(f"waxed_{prefix}copper_door", x + 1, 1005, "north", "right", False))
+    commands.extend([
+        "tp @s 0.5 202 993.5 facing 0.5 203.8 1005",
+        "gamemode creative @s",
+    ])
+    return commands
+
+
+def copper_open_doors():
+    commands = [
+        "fill -14 201 1022 14 201 1054 minecraft:tuff_bricks",
+        "fill -12 202 1048 12 205 1048 minecraft:cyan_concrete",
+        "fill -12 202 1048 12 203 1048 minecraft:white_concrete",
+    ]
+    for column, (prefix, facing) in enumerate(zip(COPPER_PREFIXES, ("north", "east", "south", "west"))):
+        x = -9 + 5 * column
+        commands.extend(copper_door_pair(f"{prefix}copper_door", x, 1045, facing, "left", True))
+        commands.extend(copper_door_pair(f"waxed_{prefix}copper_door", x + 1, 1045, facing, "right", True))
+        commands.append(f"setblock {x + 1} 201 1045 minecraft:{prefix}chiseled_copper")
+    commands.append("tp @s 0.5 203 1035.5 facing 0.5 202.9 1045")
+    return commands
+
+
+def copper_trapdoors():
+    commands = [
+        "fill -14 201 1058 14 201 1096 minecraft:polished_tuff",
+        "fill -10 202 1081 10 208 1081 minecraft:light_blue_concrete",
+        "fill -10 202 1081 10 204 1081 minecraft:white_concrete",
+        "fill -1 212 1065 1 212 1067 minecraft:barrier",
+    ]
+    for column, (prefix, facing) in enumerate(zip(COPPER_PREFIXES, ("north", "east", "south", "west"))):
+        x = -9 + 5 * column
+        block = f"{prefix}copper_trapdoor"
+        commands.extend([
+            f"fill {x} 206 1071 {x + 2} 206 1077 minecraft:{block}[facing=north,half=bottom,open=false]",
+            f"setblock {x + 1} 206 1074 minecraft:waxed_{block}[facing=south,half=bottom,open=false]",
+            f"setblock {x} 203 1079 minecraft:{block}[facing={facing},half=bottom,open=true]",
+            f"setblock {x + 1} 203 1079 minecraft:waxed_{block}[facing={facing},half=top,open=true]",
+        ])
+    commands.append("tp @s 0.5 202 1067.5 facing 0.5 204.5 1078")
+    return commands
+
+
+def copper_powered_hardware():
+    commands = [
+        "fill -9 201 1098 9 201 1122 minecraft:tuff_bricks",
+        "setblock -3 202 1112 minecraft:air",
+        "setblock 4 202 1112 minecraft:air",
+    ]
+    commands.extend(copper_door_pair("waxed_weathered_copper_door", -4, 1112, "north", "left", False))
+    commands.extend([
+        "setblock 3 202 1112 minecraft:waxed_oxidized_copper_trapdoor[facing=north,half=bottom,open=false]",
+        "tp @s 0.5 202 1103.5 facing 0.5 203 1112",
+    ])
+    return commands
+
+
+def copper_chiseled_faces():
+    commands = [
+        "fill -12 201 1125 12 201 1151 minecraft:polished_tuff",
+        "fill -1 211 1132 1 211 1134 minecraft:barrier",
+    ]
+    for column, prefix in enumerate(COPPER_PREFIXES):
+        x = -6 + 4 * column
+        commands.append(f"setblock {x} 206 1141 minecraft:{prefix}chiseled_copper")
+    commands.append("tp @s 0.5 202 1133.5 facing 0.5 206 1141")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -1239,6 +1336,17 @@ def main():
             "tp @s 0.5 202 961.5 facing 0.5 204.8 952",
         ],
         "phase_2_trial_grates_under": ["tp @s 0.5 202 948.5 facing 0.5 207 943"],
+        "phase_2_copper_joinery_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 213 993.5",
+        ],
+        "phase_2_copper_doors": copper_door_gallery(),
+        "phase_2_copper_doors_open": copper_open_doors(),
+        "phase_2_copper_trapdoors": copper_trapdoors(),
+        "phase_2_copper_trapdoors_top": ["tp @s 0.5 213 1066.5 facing 0.5 206 1076"],
+        "phase_2_copper_powered": copper_powered_hardware(),
+        "phase_2_chiseled_copper": copper_chiseled_faces(),
+        "phase_2_chiseled_copper_top": ["tp @s 0.5 212 1133.5 facing 0.5 206.5 1141"],
     }
     for name, commands in trial_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")

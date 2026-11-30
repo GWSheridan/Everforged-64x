@@ -51,6 +51,8 @@ Run `/function everforged:phase_2_end_enter` to enter the End as a spectator whi
 
 Run `/function everforged:phase_2_trial_enter` to load the Trial Chambers review area, then use `phase_2_trial_chambers` to compare all four copper finishes and their waxed variants. Use `phase_2_trial_tuff_faces` and `phase_2_trial_tuff_tops` for carvings and exposed faces, and `phase_2_trial_copper_joins` and `phase_2_trial_cut_copper_joins` for large tiled surfaces. Use `phase_2_trial_grates`, `phase_2_trial_grates_back`, and `phase_2_trial_grates_under` to check openings from both sides and below.
 
+Run `/function everforged:phase_2_copper_joinery_enter` followed by `phase_2_copper_doors` to inspect adjoining door halves and paired hinges. Use `phase_2_copper_doors_open` for all facings, `phase_2_copper_trapdoors` and `phase_2_copper_trapdoors_top` for cutouts, and `phase_2_copper_powered` to set up the redstone samples. For chiseled faces use `phase_2_chiseled_copper` and `phase_2_chiseled_copper_top`.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console
