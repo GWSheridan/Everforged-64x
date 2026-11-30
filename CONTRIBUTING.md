@@ -77,6 +77,10 @@ Run `phase_3_crafter_workshop` to prepare the three automatic crafting routes. L
 
 Run `/function everforged:phase_3_barrels_enter`, then `phase_3_barrels` for open and closed barrel faces, or `phase_3_barrel_backs` for the undersides. Use `phase_3_automation_joins` to inspect adjoining barrel, crafter and hopper surfaces.
 
+Run `/function everforged:phase_3_workshop_enter`, then `phase_3_workshop` and `phase_3_workshop_tops` to inspect opposite faces. Use `phase_3_grindstone_mounts` and `phase_3_grindstone_undersides` for the three mount types, and `phase_3_stonecutter_facings` and `phase_3_stonecutter_undersides` for the saw and its base. Use `phase_3_workshop_joins` for adjoining smithing and stonecutting surfaces.
+
+Run `/function everforged:phase_3_workshop_use_enter` and `phase_3_workshop_use` to place the three stations for manual recipe testing.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

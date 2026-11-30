@@ -1817,6 +1817,68 @@ def automation_joins():
     ]
 
 
+
+WORKSHOP_FACINGS = ("north", "south", "east", "west")
+
+
+def workshop_gallery():
+    return [
+        "fill -16 201 2481 16 201 2517 minecraft:polished_andesite",
+        "setblock -5 206 2501 minecraft:smithing_table",
+        "setblock 0 206 2501 minecraft:smooth_stone",
+        "setblock 0 207 2501 minecraft:grindstone[face=floor,facing=north]",
+        "setblock 5 206 2501 minecraft:stonecutter[facing=north]",
+        "tp @s -4 202 2490.0 facing 0.5 205.8 2501",
+    ]
+
+
+def grindstone_mounts():
+    commands = [
+        "fill -16 201 2519 16 201 2563 minecraft:polished_andesite",
+        "fill -15 202 2535 15 207 2560 minecraft:air",
+    ]
+    rear = {"north": (0, 1), "south": (0, -1), "east": (-1, 0), "west": (1, 0)}
+    for x, facing in zip((-10, -4, 2, 8), WORKSHOP_FACINGS):
+        dx, dz = rear[facing]
+        commands.extend([
+            f"setblock {x} 202 2541 minecraft:smooth_stone",
+            f"setblock {x} 203 2541 minecraft:grindstone[face=floor,facing={facing}]",
+            f"setblock {x+dx} 205 {2549+dz} minecraft:smooth_stone",
+            f"setblock {x} 205 2549 minecraft:grindstone[face=wall,facing={facing}]",
+            f"setblock {x} 206 2557 minecraft:smooth_stone",
+            f"setblock {x} 205 2557 minecraft:grindstone[face=ceiling,facing={facing}]",
+        ])
+    commands.append("tp @s -0.5 207.8 2533 facing -0.5 204.8 2551")
+    return commands
+
+
+def stonecutter_gallery():
+    commands = ["fill -16 201 2565 16 201 2598 minecraft:polished_andesite"]
+    for x, facing in zip((-9, -3, 3, 9), WORKSHOP_FACINGS):
+        commands.append(f"setblock {x} 204 2585 minecraft:stonecutter[facing={facing}]")
+    commands.append("tp @s 0.5 206.4 2575 facing 0.5 204.9 2585.5")
+    return commands
+
+
+def workshop_join_gallery():
+    return [
+        "fill -16 201 2600 16 201 2631 minecraft:polished_andesite",
+        "fill -14 202 2607 -4 202 2626 minecraft:smithing_table",
+        "fill -14 203 2626 -4 209 2626 minecraft:smithing_table",
+        "fill 3 202 2607 14 202 2626 minecraft:stonecutter[facing=west]",
+        "tp @s 0.5 208.5 2607 facing 0.5 205.0 2624",
+    ]
+
+
+def workshop_interface_gallery():
+    return [
+        "fill -14 201 2635 14 201 2660 minecraft:polished_andesite",
+        "setblock -6 202 2649 minecraft:smithing_table",
+        "setblock 0 202 2649 minecraft:grindstone[face=floor,facing=north]",
+        "setblock 6 202 2649 minecraft:stonecutter[facing=north]",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2179,6 +2241,27 @@ def main():
         "phase_3_automation_joins": automation_joins(),
     }
     for name, commands in phase_3_automation_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_workshop_views = {
+        "phase_3_workshop_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 2490.0",
+        ],
+        "phase_3_workshop": workshop_gallery(),
+        "phase_3_workshop_tops": ["tp @s 4 210.2 2509.4 facing -0.5 206.2 2501.4"],
+        "phase_3_grindstone_mounts": grindstone_mounts(),
+        "phase_3_grindstone_undersides": ["tp @s -0.5 201.4 2564.2 facing -0.5 205.0 2550"],
+        "phase_3_stonecutter_facings": stonecutter_gallery(),
+        "phase_3_stonecutter_undersides": ["tp @s 0.5 201.1 2594.5 facing 0.5 204.0 2585"],
+        "phase_3_workshop_joins": workshop_join_gallery(),
+        "phase_3_workshop_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 2646",
+        ],
+        "phase_3_workshop_use": workshop_interface_gallery(),
+    }
+    for name, commands in phase_3_workshop_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {

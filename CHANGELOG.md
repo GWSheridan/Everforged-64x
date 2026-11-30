@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.23.0-dev
+
+- Added oak-and-iron smithing tables with a clean front perimeter and matching undersides.
+- Added grindstone treads, wheel faces and bearings for floor, wall and ceiling mounts.
+- Added stonecutter bases and three-frame saw animation.
+- Added showcase views for exposed faces, adjacent workstations and native recipe testing.
+
 ## 0.22.0-dev
 
 - Added forged hopper walls, a clear interior, an open iron rim and a matching inventory sprite.

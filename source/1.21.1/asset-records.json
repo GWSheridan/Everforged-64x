@@ -2438,6 +2438,42 @@
     "source": "OpenAI ImageGen original for gravel",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/grindstone_pivot.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d4252eb6cc9fccb9fdf434db8613ab13e54feb1f593e2acc8813dc2815047a46",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (grindstone_pivot)",
+    "source_sha256": "6aaedd6bde4a8308e01e02de5ca593058c31caabba81ba8f995e75df34d105c7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/grindstone_round.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "41fe6c8d8ae6accdb62ef63626c766854e0df3262d7f2f7e68f4ec4519461dcf",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (grindstone_round)",
+    "source_sha256": "8b811399b1c1b3f8f501aeebd9c051188a6a5930d265559ac56b98c0b253ecab",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/grindstone_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "aa692b32a556d51397518caf067e417351cfce9db1d8cc5dae1925ec23c47755",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (grindstone_side)",
+    "source_sha256": "90732c0cdc882119a0be0925c881f7e35871bbbb413435bf7fb9016b76806de0",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/hanging_roots.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -4174,6 +4210,56 @@
     "source_sha256": "1d34419786d7438eea1dfcb442a516f3d7bfd0ccc6b112e379d6bb055ed23f2c",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/smithing_table_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "599221feba3bf6603a5d0f160fa01fb71d1a074dfc3d245318fae2004dd6dbb3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (smithing_table_bottom)",
+    "source_sha256": "72bcd51793d115cee41e7b450f23c2afc9fb18148d6a1be6603fb1f7e72ce247",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smithing_table_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "3307a6424b9f5b5a076f07fb9176c3afbc8ed35958f1eb212fd893322d03bdb1",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (smithing_table_front) with a 9-pixel perimeter crop to remove the white source margin before fitting",
+    "source_sha256": "9fa4a261d0d646de235d47c428b627ecb16a61dcbcb8a4293c0bbb8ee4a4e74d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smithing_table_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "03235e6ffc46c342d3edcf5808068d72ae75e33772c5352979be87d3803c91e3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (smithing_table_side)",
+    "source_sha256": "8611064c7525cfdc93ee02a5e0c83f8954657f8f5f9bcd281084149333987c3b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smithing_table_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "31a25c3c7376c47786cf9d2803c7e7dcdf838e9c0a53d0d4adae0e9fe7a9a372",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (smithing_table_top)",
+    "source_sha256": "816cc3543ee68b8936c65cedc9c673645bf4df1bf6aeab0671dcd53e94618c76",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/smoker_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
@@ -4421,6 +4507,64 @@
     "sha256": "ca36dc960663dbf7e699a272670e34081688206f017a0940c263998ef783c2e5",
     "source": "OpenAI ImageGen original for stone_bricks, finished for a 64x64 tile",
     "source_sha256": "980c8324ce92dc8f6d2d4c0840c8c681191a01dd96268155da0068a5fde62eec",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stonecutter_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "82be2d3c91e99fc81f2a1210d07ea1adc86bc68431a9c5bc928868ba3f5a9896",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (stonecutter_bottom)",
+    "source_sha256": "e24b257e0164a9a341c47d1f8d985496ea8c01275fb3da48ff55d7084bc78e92",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stonecutter_saw.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ad82c7333e5ac044ca788f4628e8cb73d8d773b0806012284d2ce1026dec77bb",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (stonecutter_saw)",
+    "source_sha256": "7b3b3e098f8259b7bdf004a950ddba46de004f88904cedeb1e25cd277a72b1f8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stonecutter_saw.png.mcmeta": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "65d32cb1d20fa08aece410f949e5e207fd28dde49d5694908b9e7641d6832b7d",
+    "source": "Everforged stonecutter timing matching the native three-frame animation",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stonecutter_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9d8d1ad3cc294cda82e5b4b054d29855171e2b93027a64634ad0a9c584b1396d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (stonecutter_side)",
+    "source_sha256": "4254ede86e5b192a5a471f5bcf9ee967bf758019b677c281bca1796359c0fb1d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stonecutter_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "02fb4f5e07456c6bfca7c442d13d7a0a8c5d15ef7860865ebb1ce63d2f4a0cb1",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (stonecutter_top)",
+    "source_sha256": "a2e3ab91395d39ac45c4c9a0a0d59332b6675e17c59e4861796724bfaef88d96",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/stripped_acacia_log.png": {
