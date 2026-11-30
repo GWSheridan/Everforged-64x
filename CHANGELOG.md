@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.21.0-dev
+
+- Added round dispenser nozzles and rectangular dropper chutes for both horizontal and vertical outlets.
+- Added ordinary and sticky piston plates, exposed sockets, matching rod strips, and opaque backing faces.
+- Added showcase views for all six facings, chest transfers, water placement, piston movement, and repeated surfaces.
+
 ## 0.20.0-dev
 
 - Evened out the shading on furnace sides so dark bands no longer repeat across stacked rows.

@@ -1784,6 +1784,30 @@
     "source": "OpenAI ImageGen original for dirt with final palette grading",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/dispenser_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.21.0-dev, Fancy review of all dispenser, dropper and piston facings, opaque underside and repeated faces, native water placement and chest delivery in three directions, moving and fully extended piston heads, vertical piston movement, ordinary push and sticky pull behavior, and held models",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c3da348b347765e9c2566904d77cd93d16fa818a94ec56c4a4ef1dda826b4472",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (dispenser_front)",
+    "source_sha256": "55a0ff5bc6dcad6c456ed54efde8a82999fc54154b515871c11343961e013191",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dispenser_front_vertical.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.21.0-dev, Fancy review of all dispenser, dropper and piston facings, opaque underside and repeated faces, native water placement and chest delivery in three directions, moving and fully extended piston heads, vertical piston movement, ordinary push and sticky pull behavior, and held models",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5a8098cfb6641ab2c86e818db12e3254d6fafa4d21471f3d36409e54657ece0e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (dispenser_front_vertical)",
+    "source_sha256": "ff2c799c2f7c1c2395acb7589d2f8e215b68cd4b09f91730cf1e59d1095176fc",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/dripstone_block.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
@@ -1794,6 +1818,30 @@
     "sha256": "d8cf71e5bec09d0643bfac0dbe1a92f4ffc4d3c6df63c3fd84e550afdb3f2d0b",
     "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (dripstone_block)",
     "source_sha256": "efa78e2f2dacfa48c9f9c7010239e860ec92a4cf1b8dbad4b085ece9e6f6223c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dropper_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.21.0-dev, Fancy review of all dispenser, dropper and piston facings, opaque underside and repeated faces, native water placement and chest delivery in three directions, moving and fully extended piston heads, vertical piston movement, ordinary push and sticky pull behavior, and held models",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6bfa05c50d3cb11753ee9e97e4aaae51c65977f85a1177dce6b1d92ce5d26b39",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (dropper_front)",
+    "source_sha256": "005f408b232c9e7326db05891dcdc5e8ab9f1a5a9aaeb251565c6090d86c62c8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dropper_front_vertical.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.21.0-dev, Fancy review of all dispenser, dropper and piston facings, opaque underside and repeated faces, native water placement and chest delivery in three directions, moving and fully extended piston heads, vertical piston movement, ordinary push and sticky pull behavior, and held models",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "db1bf217b276f4a5e93d9a42f0beb993df96f49898755a6c670e62cc760cbf9b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (dropper_front_vertical)",
+    "source_sha256": "28efc821de5e0f2b881570ddf99711c5b0a924d111a56cace96052b7cbd7b6bf",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/emerald_ore.png": {
@@ -3057,6 +3105,67 @@
     "sha256": "b19aa501b8b632719b45285f6d4198c9e52f055b0872d66c22cbe959474f0ab4",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "646e1a57870019c13c24d4f6aa04fad78f02490a0f2aa6c409adb434f8830006",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/piston_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.21.0-dev, Fancy review of all dispenser, dropper and piston facings, opaque underside and repeated faces, native water placement and chest delivery in three directions, moving and fully extended piston heads, vertical piston movement, ordinary push and sticky pull behavior, and held models",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "79b15e4f18c9dbeec10cf12ff91c928388cf164830a4e434d461538e69fe6160",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (piston_bottom)",
+    "source_sha256": "462e08d8231b4b2dd62ebca232b1ccd8a318cdc9ac7e1b1195b865d16ce0b917",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/piston_inner.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.21.0-dev, Fancy review of all dispenser, dropper and piston facings, opaque underside and repeated faces, native water placement and chest delivery in three directions, moving and fully extended piston heads, vertical piston movement, ordinary push and sticky pull behavior, and held models",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8b41a96a574a7a8a546426df46ba7b5ffacd42e91ee1ed85bc89bd8b4ae0e50d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (piston_inner)",
+    "source_sha256": "bdcfe04be84a2d093debd3a13333e98390ff9ae1d8312437352453e71ee9b48f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/piston_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.21.0-dev, Fancy review of all dispenser, dropper and piston facings, opaque underside and repeated faces, native water placement and chest delivery in three directions, moving and fully extended piston heads, vertical piston movement, ordinary push and sticky pull behavior, and held models",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "be253e752f524609064ab9abbd858a65ba99fc889690738a357889dd853113d7",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (piston_side)",
+    "source_sha256": "1c76128fd2e25f623380b5a60ec32fcbb707a186d14b071b10b476959cbcae35",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/piston_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.21.0-dev, Fancy review of all dispenser, dropper and piston facings, opaque underside and repeated faces, native water placement and chest delivery in three directions, moving and fully extended piston heads, vertical piston movement, ordinary push and sticky pull behavior, and held models",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "da3b76ad8e23f6f20ce6f57a1672021effdcf3a02d96f9123faf5a0e70b4f047",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (piston_top)",
+    "source_sha256": "d0de71ddb2e85aefd9d36bca4bb9cf2c818dd7826af0d3a3908463ae8f396056",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/piston_top_sticky.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.21.0-dev, Fancy review of all dispenser, dropper and piston facings, opaque underside and repeated faces, native water placement and chest delivery in three directions, moving and fully extended piston heads, vertical piston movement, ordinary push and sticky pull behavior, and held models",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b243e7d91457e03d9ad0857af7ed85450c3b223671fe79c7d2e7df301dda071c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (piston_top, piston_top_sticky)",
+    "source_sha256": "73967137b6653d14513710d06e33b16046324d1d148fa234391f44a3ac958b9d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/pointed_dripstone_down_base.png": {

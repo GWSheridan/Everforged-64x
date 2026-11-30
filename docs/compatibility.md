@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.20.0-dev ZIPs loaded. Standard received an in-world Fancy review of the corrected stacked furnace sides, exposed blast furnace and smoker faces, animated fireboxes, repeater timing and side locks, both comparator modes, lit and unlit standing and wall torches, and both relay sprites. The blast furnace and smoker produced their intended outputs and the comparator circuits emitted strengths 15 and 1. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.21.0-dev ZIPs loaded. Standard received an in-world Fancy review of all dispenser, dropper and piston facings, repeated surfaces, opaque lower faces, moving and extended piston heads, and both held models. Minecraft verified dispenser water placement and dropper chest delivery horizontally and vertically, plus ordinary pushing and sticky pulling. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

@@ -67,6 +67,10 @@ Run `/function everforged:phase_3_furnace_variants_enter`, then `phase_3_furnace
 
 Run `/function everforged:phase_3_relay_enter`, then `phase_3_repeaters` to compare the four delay settings and both power states. Use `phase_3_repeater_locks` to activate both side-lock circuits. Use `phase_3_comparators` for compare and subtract, then `phase_3_redstone_torches` for lit and unlit standing and wall torches.
 
+Run `/function everforged:phase_3_machines_enter`, then `phase_3_machine_faces` for the dispenser and dropper facings and `phase_3_machine_undersides` to compare their lower faces. Use `phase_3_machine_delivery` to build the water placement and chest delivery fixtures.
+
+Run `/function everforged:phase_3_pistons_enter`, then `phase_3_pistons` to build the piston stations. Use `phase_3_pistons_extend` and `phase_3_pistons_retract` to compare pushing and pulling. Use `phase_3_piston_vertical` for the vertical mechanisms, `phase_3_piston_faces` for the base orientations, and `phase_3_mechanism_joins` for repeated surfaces.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

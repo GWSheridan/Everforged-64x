@@ -1631,6 +1631,94 @@ def redstone_torch_gallery():
     ]
 
 
+
+MECHANISM_FACINGS = ("north", "south", "east", "west", "up", "down")
+
+
+def machine_face_gallery():
+    commands = ["fill -17 201 2060 17 201 2106 minecraft:polished_andesite"]
+    for index, facing in enumerate(MECHANISM_FACINGS):
+        x = -13 + 5 * index
+        commands.extend([
+            f"setblock {x} 205 2086 minecraft:dispenser[facing={facing}]",
+            f"setblock {x} 205 2093 minecraft:dropper[facing={facing}]",
+        ])
+    commands.append("tp @s -0.5 208.5 2073 facing -0.5 205.0 2089")
+    return commands
+
+
+def machine_delivery_gallery():
+    commands = [
+        "fill -17 201 2112 17 201 2150 minecraft:polished_andesite",
+        "fill -16 202 2118 16 207 2143 minecraft:air",
+        "fill -15 202 2122 14 202 2139 minecraft:smooth_stone",
+    ]
+    dispensers = (
+        (-10, 203, 2126, "north", -10, 203, 2125),
+        (-10, 203, 2131, "up", -10, 204, 2131),
+        (-5, 205, 2133, "down", -5, 204, 2133),
+    )
+    for x, y, z, facing, tx, ty, tz in dispensers:
+        commands.append(f"setblock {x} {y} {z} minecraft:dispenser[facing={facing}]")
+        for dx, dy, dz in ((-1, 0, 0), (1, 0, 0), (0, 0, -1), (0, 0, 1), (0, -1, 0)):
+            border = tx + dx, ty + dy, tz + dz
+            if border != (x, y, z):
+                bx, by, bz = border
+                commands.append(f"setblock {bx} {by} {bz} minecraft:glass")
+        commands.append(f"item replace block {x} {y} {z} container.0 with minecraft:water_bucket")
+        commands.append(f"setblock {x-1} {y} {z} minecraft:redstone_block")
+    for x, y, z, facing, tx, ty, tz, cargo in (
+        (4, 203, 2126, "east", 5, 203, 2126, "amethyst_shard"),
+        (4, 203, 2131, "up", 4, 204, 2131, "water_bucket"),
+        (9, 205, 2133, "down", 9, 204, 2133, "iron_ingot"),
+    ):
+        commands.extend([
+            f"setblock {x} {y} {z} minecraft:dropper[facing={facing}]",
+            f"setblock {tx} {ty} {tz} minecraft:chest[facing=north]",
+            f"item replace block {x} {y} {z} container.0 with minecraft:{cargo}",
+            f"setblock {x-1} {y} {z} minecraft:redstone_block",
+        ])
+    commands.append("tp @s -0.3 209.8 2116.8 facing 0.0 203.8 2130")
+    return commands
+
+
+def piston_gallery():
+    commands = [
+        "fill -17 201 2156 17 201 2201 minecraft:polished_andesite",
+        "fill -16 202 2165 16 208 2198 minecraft:air",
+        "fill -15 202 2170 15 202 2188 minecraft:smooth_stone",
+        "setblock -6 203 2173 minecraft:piston[facing=north]",
+        "setblock 6 203 2173 minecraft:sticky_piston[facing=north]",
+        "setblock -6 203 2172 minecraft:cut_copper",
+        "setblock 6 203 2172 minecraft:cut_copper",
+        "setblock -10 203 2182 minecraft:sticky_piston[facing=up]",
+        "setblock 10 206 2182 minecraft:piston[facing=down]",
+        "setblock -10 204 2182 minecraft:amethyst_block",
+        "setblock 10 205 2182 minecraft:amethyst_block",
+    ]
+    for index, facing in enumerate(MECHANISM_FACINGS):
+        x = -13 + 5 * index
+        commands.extend([
+            f"setblock {x} 205 2190 minecraft:piston[facing={facing}]",
+            f"setblock {x} 205 2196 minecraft:sticky_piston[facing={facing}]",
+        ])
+    commands.append("tp @s 0.5 205 2164.5 facing 0.5 203.1 2174")
+    return commands
+
+
+def mechanism_joins():
+    return [
+        "fill -16 201 2205 16 201 2238 minecraft:polished_andesite",
+        "fill -14 202 2213 -5 202 2234 minecraft:dispenser[facing=east]",
+        "fill -14 203 2234 -5 209 2234 minecraft:dispenser[facing=east]",
+        "fill -3 202 2213 4 202 2234 minecraft:dropper[facing=east]",
+        "fill -3 203 2234 4 209 2234 minecraft:dropper[facing=east]",
+        "fill 6 202 2213 14 202 2234 minecraft:piston[facing=north]",
+        "fill 6 203 2234 14 209 2234 minecraft:piston[facing=south]",
+        "tp @s 0.5 207.1 2214.5 facing 0.5 204.5 2232",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -1928,6 +2016,38 @@ def main():
         "phase_3_redstone_torches": redstone_torch_gallery(),
     }
     for name, commands in phase_3_detail_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_mechanism_views = {
+        "phase_3_machines_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s -0.5 215 2078",
+        ],
+        "phase_3_machine_faces": machine_face_gallery(),
+        "phase_3_machine_undersides": ["tp @s -0.5 201.4 2106.3 facing -0.5 205.5 2090"],
+        "phase_3_machine_delivery": machine_delivery_gallery(),
+        "phase_3_pistons_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 2173",
+        ],
+        "phase_3_pistons": piston_gallery(),
+        "phase_3_pistons_extend": [
+            "setblock -6 203 2174 minecraft:redstone_block",
+            "setblock 6 203 2174 minecraft:redstone_block",
+            "setblock -11 203 2182 minecraft:redstone_block",
+            "setblock 11 206 2182 minecraft:redstone_block",
+        ],
+        "phase_3_pistons_retract": [
+            "setblock -6 203 2174 minecraft:air",
+            "setblock 6 203 2174 minecraft:air",
+            "setblock -11 203 2182 minecraft:air",
+            "setblock 11 206 2182 minecraft:air",
+        ],
+        "phase_3_piston_vertical": ["tp @s 0.5 207.8 2169.0 facing 0.5 204.8 2182.4"],
+        "phase_3_piston_faces": ["tp @s -0.5 209 2184 facing -0.5 205.4 2193"],
+        "phase_3_mechanism_joins": mechanism_joins(),
+    }
+    for name, commands in phase_3_mechanism_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
