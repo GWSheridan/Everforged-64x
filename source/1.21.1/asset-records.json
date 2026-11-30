@@ -772,6 +772,102 @@
     "source_sha256": "361aef273a753540a7c68dbb4b37f7a9c816f3d4c537933635454fe056cc076e",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/crimson_fungus.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bb93a23634ed4c228309f6e6a717d48a63b4393b976de7ce9def97245cfa368e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "2750dd3df9d4d3c31629dc68b70bec708f2a5d9a7ad61f37d92632f50144440e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crimson_nylium.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "6968f29496572e2e39fb02fc0db414f69d9b53da7b1f9fdaea1c4170d01d3189",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "fa38c990e17579983cea95658534c1cc370ce31283386caf5048f37d84e5bdf5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crimson_nylium_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "b1c443ffcc59019e9a02a386e76cc9285537c875b3f6e9bbe44f361447419743",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d93fa5f1378e46b5f34469b466455952f541b5e58bc6013ff0b6bf47be30676b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crimson_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "8480f4d0b409ad605c070c6f56f7cf88ab5bcf33a23809c73973589075a26d96",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "09195db30cdcb4a04e9d80eb6e06ef19af697761b0ee015823ab76b8fc5ca982",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crimson_roots.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6f5f611b06069238b924f59fabc061e0b0df936c62ad7f70cd290ce13a97c56e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "5a95137605324e0f14a5a3d1d10196303e0d52a171435cb60e0d367446e46d6f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crimson_stem.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "cbf60a4f3eff47e32e885367a22dd98e6e85cb1fa6b937dcc517c5747f53c846",
+    "source": "Original OpenAI ImageGen stem artwork with five seamless frames of restrained vein animation",
+    "source_sha256": "516c764c789518f53069d07255e81acb00757f2caa1b29207a2c7a8b55b47869",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crimson_stem.png.mcmeta": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "a1e81ad7f18bcff07c05550cbef39e51603c8985e5f97707f4629b726aa51e8a",
+    "source": "Everforged animation metadata preserving the native ten-tick interpolated frame timing",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crimson_stem_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "77aab41163a4bf0ee47195deba26426a58f029495fe877f8ed234490ee0d9398",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "9d33baaf23d4f70ba25853303adf05cb84e4ed6eaf35d73ee2bd2d67161808a7",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/cut_red_sandstone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
@@ -1534,6 +1630,30 @@
     "source_sha256": "fd4a6619a6870238b79b0b34ee0b6d44b52e0a34453cad3016cc5355b33f55b0",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/nether_sprouts.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0fc7553825db1a921efbfe1e6606597bacec7dcbfaa9e8c89cf1644efb69fe99",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "cecf7a8bb4141a4134ae885101b8a191984e9849d464f2de309f3a777713d4a2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/nether_wart_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f44e0f5ca7fab8d7063e5f2407b4761e8396a71e32ba400e2f7a398a34f3d01e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "f0808adebb47a9ec163b30163583f7859136419dd2363b2d1bd05206f8cf6454",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/netherrack.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -1983,6 +2103,18 @@
     "source_sha256": "95eac4c930548d778012dbba0dab055063770b1f003e0de45fa8a688741be7b4",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/shroomlight.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c77e8ec2ce133d8ee2a478b3af2abc33fc17e3ec7755e70580a24ef181eecaab",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "10b0382714320cfdfaf0fa26eae91b80547ba4e0341b1297c3fb9fa1d7af6ee0",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/smooth_stone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -2198,6 +2330,30 @@
     "source_sha256": "d9fbf44eb7f85d2a6edb9834e7699cf3a1a7c4a87055a35794d16c4b01169a51",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/stripped_crimson_stem.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ae998428859852f15988ab7db1a73f38845810d3a19b07341e38412decb5388d",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "3c6bda41fe06e54a3c8c0c747b40f496827fdb88aef34cd8b0d13f0bdcb0dc0f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_crimson_stem_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4e2cb367d9c9db008263d0b5579bf08e1c9ce1d0a2002a1f32c03ea0e0e1273e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "ca910b260ec83e732fc99536aa7e6720ab49aba26ff10f1eb4a52f870d39d5fb",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/stripped_dark_oak_log.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
@@ -2294,6 +2450,30 @@
     "source_sha256": "403e5f47fbc028e47fb5e864018c7ebf52efc35dcce52d2640c0bc0338003348",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/stripped_warped_stem.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9c91c0a05f8a318b4562a6459d2a123b692b05b54f55a23d603329a8267048dd",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "82874c2ad4af81fd72aab77121880431cdfc47275834b98f37a6c2fd9206e537",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/stripped_warped_stem_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4e2b01501dee17c506bf56a96add661f313317c3da79b009adabd6948c0a6325",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "8129bee3b224383abe5922334e29fa66361dabfdbcc41b93940759eadd093337",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/tall_grass_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
@@ -2378,6 +2558,114 @@
     "source_sha256": "344a9824b67534ee156ea4eda7c48e8c1023dcb0e4b7b4bd222e4b7edf098578",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/warped_fungus.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "215d5a4becd91eb2a4bd86c8287a95889f553f85ff98c4a1417b721ebfaa933a",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "46d87f806851d0a9a18d58e8c9f63015d4b92b08ab27f491ca3df3dd5344c09d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/warped_nylium.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "25c9a67cb92616a34a85a973f698e6420333fa2f0f8c3962e8661690a9ad2747",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "739932e4a269c83b0bc9d8b4268d81928c96a75b0772a63b2002959bcdbef253",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/warped_nylium_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "fa0157b4bf1321938deb711124da6c6fa83bef893b19c9cb1539a84869dc53e5",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "09bf00a6160c3f12ae6de7ef866736123c2e50124ee5069e4562c78f0cd49d3f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/warped_planks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "e332a329723fc5fb8c1b4e96d574254f779aedbbd4ed91d96ce5fe606f049460",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "947723817d2ebfc7ec991b0f9224cade54d60327fd355bb0862be26921bb8c6a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/warped_roots.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f08735ecb516ec19ad0af95c3456cdb153e9f617b942f082999ffebb23063da5",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "8c895a0641308d482852377c1f4494ec8546204c792d865a215e136f76d2b021",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/warped_stem.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "89d62684df01b309fc40b7a39abf1169b99c847b1a6e6f7e5c22e79a70bb35cb",
+    "source": "Original OpenAI ImageGen stem artwork with five seamless frames of restrained vein animation",
+    "source_sha256": "802cf313f75f4d373bca5d4ca16a6c92d340cf1f245cc6fb1b396a67cd5ad928",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/warped_stem.png.mcmeta": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "a1e81ad7f18bcff07c05550cbef39e51603c8985e5f97707f4629b726aa51e8a",
+    "source": "Everforged animation metadata preserving the native ten-tick interpolated frame timing",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/warped_stem_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bac0b312a7b87a8c3773227e54f486b30c6db970908d872afdc540ad2a7c73b4",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "0b232c7b1f5f5d6ef1391033cabefa4f3a6491807c0dee95461709030159fc1e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/warped_wart_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "6ca2078c52b7ca167ef6ad2cb2b48e7cc520a5f9932c2c2dc5fc79bb80434ea9",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "da2f35a50d51b6631e8164707dad0ab18cc7f5c5d164b19aada70199b858bc90",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/white_terracotta.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
@@ -2447,6 +2735,18 @@
     "sha256": "fb32ef3ad0523a3f5be3720ca7c49a9cbba3ed2d78fbf2126a97154dc9c1a4e7",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "df10e0491c666309f8e14bb663d25efec786df2c0d9efd4e5ed5d2772b786e39",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/nether_sprouts.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5aab464b39a622bc85c489e432c337606064c35de19f1e8b856045a7335a9b35",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "8da3237d00d8a7a7c64807ca53ad6e802421118f699a68368a7f88edd6d95bee",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/pink_petals.png": {

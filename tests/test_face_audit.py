@@ -26,7 +26,7 @@ def archive(entries):
 
 
 class SolidFaceAuditTests(unittest.TestCase):
-    def audit_block(self, packaged_alpha):
+    def audit_block(self, packaged_alpha, height=64, metadata=None):
         block = "assets/minecraft/"
         top = block + "textures/block/example_top.png"
         side = block + "textures/block/example_side.png"
@@ -52,14 +52,16 @@ class SolidFaceAuditTests(unittest.TestCase):
         }
         replacements = {top: self.png(255)}
         if packaged_alpha is not None:
-            replacements[side] = self.png(packaged_alpha)
+            replacements[side] = self.png(packaged_alpha, height)
+        if metadata is not None:
+            replacements[side + ".mcmeta"] = json_bytes(metadata)
         with archive(asset_definitions) as vanilla, archive(replacements) as pack:
             return audit(vanilla, pack, ["example"])
 
     @staticmethod
-    def png(alpha):
-        image = Image.new("RGBA", (64, 64), (30, 60, 90, 255))
-        image.putpixel((0, 0), (30, 60, 90, alpha))
+    def png(alpha, height=64):
+        image = Image.new("RGBA", (64, height), (30, 60, 90, 255))
+        image.putpixel((0, height - 1), (30, 60, 90, alpha))
         data = BytesIO()
         image.save(data, "PNG")
         return data.getvalue()
@@ -74,6 +76,16 @@ class SolidFaceAuditTests(unittest.TestCase):
     def test_one_transparent_pixel_fails(self):
         with self.assertRaisesRegex(ValueError, "example_side.png must cover"):
             self.audit_block(254)
+
+    def test_animated_solid_frames_require_valid_metadata_and_full_opacity(self):
+        metadata = {"animation": {"frametime": 10, "interpolate": True}}
+        self.assertEqual(self.audit_block(255, 320, metadata), (2, 1, 2))
+        with self.assertRaisesRegex(ValueError, "example_side.png must cover"):
+            self.audit_block(255, 320)
+        with self.assertRaisesRegex(ValueError, "example_side.png must cover"):
+            self.audit_block(254, 320, metadata)
+        with self.assertRaisesRegex(ValueError, "frame 5 is out of range"):
+            self.audit_block(255, 320, {"animation": {"frames": [5]}})
 
     def test_multipart_can_cover_directions_across_components(self):
         block = "assets/minecraft/"

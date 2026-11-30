@@ -71,6 +71,13 @@ BAMBOO_GALLERY = (
     ("bamboo_block[axis=x]", "stripped_bamboo_block[axis=x]", "bamboo_slab[type=top]",
      "bamboo_mosaic", "bamboo_mosaic_slab[type=top]", "bamboo_mosaic_stairs[facing=north]"),
 )
+NETHER_GALLERY = (
+    ("crimson_stem", "crimson_stem[axis=z]", "stripped_crimson_stem", "stripped_crimson_stem[axis=z]",
+     "crimson_planks", "crimson_stairs[facing=north]"),
+    ("warped_stem", "warped_stem[axis=z]", "stripped_warped_stem", "stripped_warped_stem[axis=z]",
+     "warped_planks", "warped_stairs[facing=north]"),
+    ("crimson_nylium", "warped_nylium", "nether_wart_block", "warped_wart_block", "shroomlight", "netherrack"),
+)
 
 
 def wall_panel(block, x, first_y, z):
@@ -599,6 +606,77 @@ def bamboo_joins():
     return commands
 
 
+def nether_gallery():
+    commands = [
+        "gamerule randomTickSpeed 0",
+        "fill -12 139 38 12 139 65 minecraft:smooth_stone",
+        "fill -10 140 59 10 148 59 minecraft:gray_concrete",
+        "fill -10 150 54 10 150 58 minecraft:light[level=15] replace minecraft:air",
+        "fill -10 143 54 10 143 54 minecraft:light[level=15] replace minecraft:air",
+    ]
+    for row, group in enumerate(NETHER_GALLERY):
+        for column, block in enumerate(group):
+            commands.append(wall_panel(block, -8 + 3 * column, 146 - row * 3, 58))
+    commands.append("tp @s 0.5 140 44.5 facing 0.5 143.5 58")
+    return commands
+
+
+def nether_forest(family, wart, start):
+    trunk_z = start + 15
+    commands = [
+        f"fillbiome -16 135 {start} 16 152 {start + 24} minecraft:{family}_forest",
+        f"fill -11 139 {start} 11 139 {start + 24} minecraft:{family}_nylium",
+        f"fill -6 140 {trunk_z} -6 145 {trunk_z} minecraft:{family}_stem",
+        f"fill 5 140 {trunk_z + 2} 5 144 {trunk_z + 2} minecraft:{family}_stem",
+        f"fill -10 145 {trunk_z - 2} -2 146 {trunk_z + 3} minecraft:{wart}",
+        f"fill -9 147 {trunk_z - 1} -3 147 {trunk_z + 2} minecraft:{wart}",
+        f"fill 2 144 {trunk_z} 8 145 {trunk_z + 4} minecraft:{wart}",
+        f"fill 3 146 {trunk_z + 1} 7 146 {trunk_z + 3} minecraft:{wart}",
+        f"setblock -4 145 {trunk_z - 2} minecraft:shroomlight",
+        f"setblock 4 144 {trunk_z} minecraft:shroomlight",
+        f"setblock 0 139 {start + 7} minecraft:shroomlight",
+        f"setblock -5 140 {start + 8} minecraft:{family}_roots",
+        f"setblock -3 140 {start + 8} minecraft:{family}_fungus",
+        f"setblock 3 140 {start + 9} minecraft:{family}_roots",
+        f"setblock 5 140 {start + 9} minecraft:{family}_fungus",
+    ]
+    if family == "warped":
+        commands.append(f"setblock 0 140 {start + 9} minecraft:nether_sprouts")
+    commands.append(f"tp @s 0.5 140 {start + 2.5} facing 0.5 142.1 {trunk_z}")
+    return commands
+
+
+def nether_faces():
+    commands = [
+        "fill -13 139 124 13 139 145 minecraft:smooth_stone",
+        "fill -12 143 135 12 143 135 minecraft:light[level=15] replace minecraft:air",
+        "fill -12 148 139 12 148 139 minecraft:light[level=15] replace minecraft:air",
+    ]
+    materials = ("crimson_stem[axis=x]", "stripped_crimson_stem[axis=z]",
+                 "warped_stem[axis=x]", "stripped_warped_stem[axis=z]", "crimson_nylium", "warped_nylium")
+    for column, block in enumerate(materials):
+        commands.append(f"setblock {-8 + 3 * column} 144 140 minecraft:{block}")
+    commands.append("tp @s 0.5 140 131.5 facing 0.5 143.7 140")
+    return commands
+
+
+def nether_joins():
+    commands = [
+        "fill -19 139 149 19 139 178 minecraft:smooth_stone",
+        "fill -1 148 152 1 148 153 minecraft:barrier",
+        "fill -17 147 158 17 147 175 minecraft:light[level=15] replace minecraft:air",
+        "fill -17 142 158 17 142 158 minecraft:light[level=15] replace minecraft:air",
+    ]
+    for column, block in enumerate(("crimson_planks", "crimson_nylium", "warped_nylium", "warped_planks")):
+        x = -17 + 9 * column
+        commands.extend([
+            f"fill {x} 139 160 {x + 7} 139 174 minecraft:{block}",
+            f"fill {x} 140 174 {x + 7} 145 174 minecraft:{block}",
+        ])
+    commands.append("tp @s 0.5 149 152.5 facing 0.5 141 169")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -729,6 +807,16 @@ def main():
         "phase_2_bamboo_joins": bamboo_joins(),
     }
     for name, commands in bamboo_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    nether_views = {
+        "phase_2_nether_enter": ["gamemode creative @s", "execute in minecraft:the_nether run tp @s 0.5 140 41.5"],
+        "phase_2_nether_gallery": nether_gallery(),
+        "phase_2_crimson_forest": nether_forest("crimson", "nether_wart_block", 68),
+        "phase_2_warped_forest": nether_forest("warped", "warped_wart_block", 96),
+        "phase_2_nether_faces": nether_faces(),
+        "phase_2_nether_joins": nether_joins(),
+    }
+    for name, commands in nether_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     print(output)
 

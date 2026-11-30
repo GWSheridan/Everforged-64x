@@ -41,6 +41,8 @@ From the mangrove joins, run `/function everforged:phase_2_cherry` to place the 
 
 From the cherry joins, run `/function everforged:phase_2_bamboo` to place the bamboo gallery. Use `phase_2_bamboo_garden` and `phase_2_bamboo_leaf_detail` to inspect shoots and stalk growth. Use `phase_2_bamboo_scaffolding` and `phase_2_bamboo_scaffolding_under` to inspect the deck and braces, then use `phase_2_bamboo_faces` and `phase_2_bamboo_joins` to check exposed faces and adjoining floors and walls.
 
+Run `/function everforged:phase_2_nether_enter` to enter the Nether review area. Once the surrounding chunks load, use `phase_2_nether_gallery` for the paired stem and building panels. Use `phase_2_crimson_forest` and `phase_2_warped_forest` to inspect both forest biomes by shroomlight, then `phase_2_nether_faces` and `phase_2_nether_joins` for the exposed faces and adjoining surfaces.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.0-dev
+
+- Added crimson and warped stems, stripped timber, cut ends, planks, and subtle live stem animation.
+- Added both nylium types, matching Nether roots and fungi, and Nether sprouts with a matching item sprite.
+- Added Nether and warped wart blocks and shroomlight textures.
+- Added Nether showcase views for both forest biomes, exposed solid faces, and adjoining floors and walls.
+
 ## 0.9.0-dev
 
 - Added fresh and stripped bamboo blocks, cut ends, planks, and mosaic.

@@ -8,7 +8,7 @@ from pathlib import Path
 from zipfile import BadZipFile, ZipFile
 
 from packlib import image_from, parse_json, resource_name
-from validate import FACE_NAMES
+from validate import FACE_NAMES, validate_animation
 
 
 def state_choices(state):
@@ -106,8 +106,19 @@ def audit(client, archive, blocks):
             problems.append(f"{texture} falls back to vanilla ({', '.join(sorted(uses))})")
             continue
         image = image_from(archive.read(texture)).convert("RGBA")
-        if image.size != (64, 64) or image.getchannel("A").getextrema() != (255, 255):
-            problems.append(f"{texture} must cover its full 64×64 tile with opaque pixels")
+        metadata_path = texture + ".mcmeta"
+        frame_size = image.size
+        if metadata_path in packaged:
+            try:
+                metadata = parse_json(archive.read(metadata_path))
+                if not isinstance(metadata, dict):
+                    raise ValueError("texture metadata must be an object")
+                frame_size = validate_animation(image.size, metadata)
+            except (KeyError, ValueError) as error:
+                problems.append(f"{metadata_path}: {error}")
+                continue
+        if frame_size != (64, 64) or image.getchannel("A").getextrema() != (255, 255):
+            problems.append(f"{texture} must cover every 64×64 frame with opaque pixels")
     if problems:
         raise ValueError("\n".join(problems))
     return variant_count, len(models), len(textures)
