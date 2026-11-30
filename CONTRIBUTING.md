@@ -43,6 +43,8 @@ From the cherry joins, run `/function everforged:phase_2_bamboo` to place the ba
 
 Run `/function everforged:phase_2_nether_enter` to enter the Nether review area. Once the surrounding chunks load, use `phase_2_nether_gallery` for the paired stem and building panels. Use `phase_2_crimson_forest` and `phase_2_warped_forest` to inspect both forest biomes by shroomlight, then `phase_2_nether_faces` and `phase_2_nether_joins` for the exposed faces and adjoining surfaces.
 
+Run `/function everforged:phase_2_deltas_enter` to reach the second Nether review area. After the chunks load, use `phase_2_nether_masonry` for the full material palette, then `phase_2_basalt_deltas` and `phase_2_soul_sand_valley` to review terrain and glowstone under Nether lighting. Use `phase_2_nether_masonry_faces` for exposed ends and undersides, then `phase_2_blackstone_joins` and `phase_2_fortress_joins` for matching floors and walls.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

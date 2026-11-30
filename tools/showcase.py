@@ -78,6 +78,13 @@ NETHER_GALLERY = (
      "warped_planks", "warped_stairs[facing=north]"),
     ("crimson_nylium", "warped_nylium", "nether_wart_block", "warped_wart_block", "shroomlight", "netherrack"),
 )
+NETHER_MASONRY_GALLERY = (
+    ("blackstone", "polished_blackstone", "gilded_blackstone", "chiseled_polished_blackstone",
+     "polished_blackstone_bricks", "cracked_polished_blackstone_bricks"),
+    ("nether_bricks", "cracked_nether_bricks", "chiseled_nether_bricks", "red_nether_bricks",
+     "blackstone_stairs[facing=north]", "nether_brick_wall"),
+    ("polished_basalt", "polished_basalt[axis=z]", "smooth_basalt", "soul_sand", "soul_soil", "glowstone"),
+)
 
 
 def wall_panel(block, x, first_y, z):
@@ -677,6 +684,104 @@ def nether_joins():
     return commands
 
 
+def nether_masonry_gallery():
+    commands = [
+        "fill -13 139 185 13 139 217 minecraft:smooth_stone",
+        "fill -10 140 207 10 148 207 minecraft:gray_concrete",
+        "fill -10 150 203 10 150 206 minecraft:light[level=15] replace minecraft:air",
+        "fill -10 143 202 10 143 202 minecraft:light[level=15] replace minecraft:air",
+    ]
+    for row, group in enumerate(NETHER_MASONRY_GALLERY):
+        for column, block in enumerate(group):
+            commands.append(wall_panel(block, -8 + 3 * column, 146 - row * 3, 206))
+    commands.append("tp @s 0.5 140 192.5 facing 0.5 143.5 206")
+    return commands
+
+
+def basalt_deltas():
+    return [
+        "fillbiome -16 132 224 16 154 253 minecraft:basalt_deltas",
+        "fill -12 139 224 12 139 251 minecraft:blackstone",
+        "fill -3 139 229 3 139 246 minecraft:smooth_basalt",
+        "fill -12 140 246 12 141 253 minecraft:blackstone",
+        "fill -9 140 238 -6 144 243 minecraft:basalt",
+        "fill -8 145 239 -7 147 242 minecraft:basalt",
+        "fill -3 140 243 -1 145 246 minecraft:polished_basalt",
+        "fill 2 140 241 6 141 245 minecraft:smooth_basalt",
+        "fill 3 142 242 5 143 244 minecraft:smooth_basalt",
+        "fill 8 140 235 8 142 242 minecraft:polished_basalt[axis=z]",
+        "fill -11 140 245 -9 140 247 minecraft:lava",
+        "fill 9 140 246 11 140 248 minecraft:lava",
+        "setblock 0 140 242 minecraft:gilded_blackstone",
+        "setblock -5 140 233 minecraft:glowstone",
+        "setblock 6 140 233 minecraft:glowstone",
+        "tp @s 0.5 140 228.5 facing 0.5 141.4 242",
+    ]
+
+
+def soul_sand_valley():
+    return [
+        "fillbiome -16 132 258 16 154 288 minecraft:soul_sand_valley",
+        "fill -12 139 258 12 139 285 minecraft:soul_soil",
+        "fill -6 139 262 4 139 283 minecraft:soul_sand",
+        "fill -12 140 281 12 141 285 minecraft:soul_soil",
+        "fill -9 140 270 -9 144 270 minecraft:basalt",
+        "fill -8 140 273 -8 143 273 minecraft:basalt",
+        "fill 6 140 278 10 140 281 minecraft:bone_block[axis=x]",
+        "fill 7 141 278 7 144 278 minecraft:bone_block",
+        "fill 9 141 281 9 144 281 minecraft:bone_block",
+        "setblock -4 140 269 minecraft:soul_fire",
+        "setblock 4 140 272 minecraft:soul_fire",
+        "setblock -5 140 276 minecraft:soul_fire",
+        "setblock 2 143 281 minecraft:glowstone",
+        "setblock 3 143 281 minecraft:glowstone",
+        "setblock 2 144 281 minecraft:glowstone",
+        "setblock 1 145 281 minecraft:blackstone",
+        "fill 2 145 281 4 145 281 minecraft:blackstone",
+        "setblock -8 139 265 minecraft:glowstone",
+        "setblock 7 139 265 minecraft:glowstone",
+        "tp @s 0.5 140 262.5 facing 0.5 141 276",
+    ]
+
+
+def nether_masonry_faces():
+    commands = [
+        "fill -13 139 293 13 139 315 minecraft:smooth_stone",
+        "fill -12 143 304 12 143 304 minecraft:light[level=15] replace minecraft:air",
+        "fill -12 148 309 12 148 309 minecraft:light[level=15] replace minecraft:air",
+    ]
+    materials = ("blackstone", "polished_basalt[axis=x]", "polished_basalt[axis=z]",
+                 "blackstone_slab[type=top]", "polished_blackstone_brick_stairs[facing=south]",
+                 "red_nether_brick_slab[type=top]", "glowstone")
+    for column, block in enumerate(materials):
+        commands.append(f"setblock {-9 + 3 * column} 144 309 minecraft:{block}")
+    commands.append("tp @s 0.5 140 300.5 facing 0.5 143.7 309")
+    return commands
+
+
+def nether_masonry_joins(start, materials, cracked_column):
+    commands = [
+        f"fill -19 139 {start} 19 139 {start + 29} minecraft:smooth_stone",
+        f"fill -1 148 {start + 3} 1 148 {start + 4} minecraft:barrier",
+        f"fill -17 147 {start + 9} 17 147 {start + 26} minecraft:light[level=15] replace minecraft:air",
+        f"fill -17 142 {start + 9} 17 142 {start + 9} minecraft:light[level=15] replace minecraft:air",
+    ]
+    for column, block in enumerate(materials):
+        x = -17 + 9 * column
+        floor = "polished_basalt[axis=z]" if block == "polished_basalt" else block
+        commands.extend([
+            f"fill {x} 139 {start + 11} {x + 7} 139 {start + 25} minecraft:{floor}",
+            f"fill {x} 140 {start + 25} {x + 7} 145 {start + 25} minecraft:{block}",
+        ])
+    # Place regular bricks among the cracked blocks to show the shared course alignment.
+    cracked_x = -17 + 9 * cracked_column
+    regular_bricks = materials[cracked_column - 1]
+    for offset, y in ((0, 142), (3, 144), (5, 141), (6, 143)):
+        commands.append(f"setblock {cracked_x + offset} {y} {start + 25} minecraft:{regular_bricks}")
+    commands.append(f"tp @s 0.5 149 {start + 3.5} facing 0.5 141 {start + 20}")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -815,6 +920,19 @@ def main():
         "phase_2_warped_forest": nether_forest("warped", "warped_wart_block", 96),
         "phase_2_nether_faces": nether_faces(),
         "phase_2_nether_joins": nether_joins(),
+        "phase_2_deltas_enter": ["gamemode creative @s", "execute in minecraft:the_nether run tp @s 0.5 140 192.5"],
+        "phase_2_nether_masonry": nether_masonry_gallery(),
+        "phase_2_basalt_deltas": basalt_deltas(),
+        "phase_2_soul_sand_valley": soul_sand_valley(),
+        "phase_2_nether_masonry_faces": nether_masonry_faces(),
+        "phase_2_blackstone_joins": nether_masonry_joins(
+            321, ("blackstone", "polished_blackstone", "polished_blackstone_bricks",
+                  "cracked_polished_blackstone_bricks"), cracked_column=3,
+        ),
+        "phase_2_fortress_joins": nether_masonry_joins(
+            355, ("polished_basalt", "nether_bricks", "cracked_nether_bricks", "red_nether_bricks"),
+            cracked_column=2,
+        ),
     }
     for name, commands in nether_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")

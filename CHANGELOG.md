@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.11.0-dev
+
+- Added polished basalt with separate sides and cut ends, smooth basalt, soul sand, and soul soil.
+- Added blackstone, polished and gilded blackstone, chiseled blackstone, and regular and cracked polished blackstone bricks.
+- Added regular, cracked, chiseled, and red Nether bricks, plus glowstone.
+- Matched mortar courses between regular and cracked masonry and balanced shading across repeating tiles.
+- Added Nether showcase views for the Basalt Deltas, Soul Sand Valley, exposed solid faces, and repeated masonry.
+
 ## 0.10.0-dev
 
 - Added crimson and warped stems, stripped timber, cut ends, planks, and subtle live stem animation.

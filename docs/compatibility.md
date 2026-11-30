@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.10.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review in both Nether forest biomes, including both animated stems, naturally lit shroomlight canopies, planted and held Nether sprouts, exposed solid faces, and repeated floors and walls. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.11.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review in the Basalt Deltas and Soul Sand Valley, including glowstone lighting, exposed solid faces, and repeated floors and walls with mixed regular and cracked bricks. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

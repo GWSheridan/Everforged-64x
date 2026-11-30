@@ -518,6 +518,30 @@
     "source_sha256": "3f4ce3dbdf2d2c8314a39415887fa53d842b4bf842c181568d614cf9f7760511",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/blackstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "cb5c0e19e46a8277081a08f753343b54715ffd91c0cbd8cc91f5174023882f31",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "c274e371734d9f492accfb49beb932c18b04c2e5f5741966f21ca7699dea4b63",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/blackstone_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "feb26c6422dfdb4c7bfd6f741d1b895c154e0aad0c9d7a71db5ad4b22b1f0759",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "8b54be8cd2d1fd10a7aefa68227bba1998154fa765c9b1963e8f6ec44f1695c6",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/bricks.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
@@ -625,6 +649,30 @@
     "sha256": "40232e2af16b6c0ee452adb817188d88f45cd27505cd07c4ccadedf51a4f3dbb",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "873e82ece92411766c55827b3c0174c7dd34c21dd429db1165f20f6eef031e3b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_nether_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9ff6bef35efb6af580cf34d569d42a89cfd7d1aa8b6bf2b2be293f1202fab340",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "c5fc4aec20a2b36c8e91e90b7ebeba8ecba01163464ece9731d0fa0570d3ab62",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_polished_blackstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ead59caf32f7cd624f44038e84e66a37cb04ee8009e0a59c8b35c00ceab8a12a",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "9c5929df73f5da439685bac201e06aea63f5a21fdf8a88f70fea9d017fdc8f56",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/chiseled_stone_bricks.png": {
@@ -754,6 +802,30 @@
     "sha256": "cbfbdbde29bbb9bae583f9897fe525541bc5409e6c4e27711b9faba3ddd6b544",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "bc8a664124b72db78d1d170b4e997c7a4ad06c792832fa0d2bebbeb93cd0bf93",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cracked_nether_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "a25cadcb3b98d6bd102fb6a63d24e3dd93bf8985f91f24337be6475a1be73358",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "ffedb931e33fc142878d620000f7e52816b198d8f2255a911a56958ad619c493",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cracked_polished_blackstone_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9791dd22fa5421f486bd9e30daae285b231cbb559b6f83f97b2c25af1c820ab0",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "73dc80623f101820521d28a5174c3ce6e6c2823deab5f48a6f52420d0e63d799",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/cracked_stone_bricks.png": {
@@ -1162,6 +1234,30 @@
     "sha256": "bb3c4a32ef2029f60f2b4ce83b6be6249940ef7c50061b38d039f3cde1ed976d",
     "source": "OpenAI ImageGen fern with bottom-aligned stem and a brighter neutral tint base, refined after daylight review",
     "source_sha256": "1709d8864f429cc3e61cefdbd90417a5bde84d13d82ee8f0df5ce07da06d1f3b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/gilded_blackstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "561c98281d2d7f66bd4ceda5d653de8021aa487b0067d05a8c3154b16a703cb3",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "2930a2aa1e72b3f5e4c4726c509077a8b270f201f0f4988a58184a2b6c2f928b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/glowstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "1bd9c6095a3a0fa061b70debaf3114df4ea9f4999db4abe6b38fca93663cd381",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "555c394892ed605308fc09cc3fdfdb74e7ac55888ae19f39460c3801d4ab4e4c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/gold_ore.png": {
@@ -1630,6 +1726,18 @@
     "source_sha256": "fd4a6619a6870238b79b0b34ee0b6d44b52e0a34453cad3016cc5355b33f55b0",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/nether_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c0d2038cc2601ffc1e0a600ed912e69abad88905cc03a95d910be59688fdcf34",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "6a990e7ae2b8c03af50fbfec00f4cbac3a4ca3eaa35bc0ad5632cbf2295af4c4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/nether_sprouts.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
@@ -1841,6 +1949,54 @@
     "source_sha256": "068d60ae2b3b056d0a82da08333bac2e034b0846fd9527307a87729d2a9a0af0",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/polished_basalt_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "8f30bd1a59717a51b1c8f816b5cd4738019a4e1796011cd8716db9e5c6f37cab",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "b68e4293e09dd20247fe38bc103d9ad76bcfba6982c416eb7ca2d033e68e37fc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/polished_basalt_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "fe3a23b22f59cc04e7c5e0319038b9dba33741884d839c359543a648a35896c2",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "1c49f8afe5b740acd3e83b157ac7be440777d683cd2a6ad2fc732e899a9bbec6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/polished_blackstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "8074512aaa6ef7d48885baa7378e1e12622f1c12c68d3664eafe094a1da01e1c",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "c7bf537bdbfe83d63857e2918337269dbfca498a6c22532340de5cbeeae77c4a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/polished_blackstone_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "cdc775737b42f46fd40752aa6411a8c72dc31d26b8fe93fbae30f82c5323faa7",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "257e7d9fdbb73c349ced8c82396115de8ea90941b53ce11f06293272eff7e6d8",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/polished_diorite.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -1947,6 +2103,18 @@
     "sha256": "acb54b191ed32bd22ec0950050b7487eda8ce71c9e76f44e6ead67dad62081a7",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "078c420314f3bd846934d543fba123b3bccbab4470eddf8dfc3a4df26604c00b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/red_nether_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ff2717802d1d9c3f5845ca13e613a5f3307422ef3088dd32a96b6c95be09483b",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "51a905839f9df60d800f9286c7ee5334a34586403317e834903837c81230d9d3",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/red_sand.png": {
@@ -2115,6 +2283,18 @@
     "source_sha256": "10b0382714320cfdfaf0fa26eae91b80547ba4e0341b1297c3fb9fa1d7af6ee0",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/smooth_basalt.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f5f99dc84b14d068dc98f39a0dad534bbcc85ddcee47a21791b599d2987dca10",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "0e2f98af0587624a6c81757de070b25dddc6cbb93c5e44fcee9f68ab4cb6db5e",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/smooth_stone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -2149,6 +2329,30 @@
     "sha256": "5f632cff312196c2546739d697719016050e06b242a6f697b6b85b444588bd52",
     "source": "OpenAI ImageGen original for snow, finished for a 64x64 tile",
     "source_sha256": "9f37f62645ff6bfaf7011e57817001ebbfd76142440da05ef97ca1f2dd1634ac",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/soul_sand.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f3d558ffe8d41b7002bd99cca3c079ed0ad623dee46c57b99e2c36a2e6501052",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "f67193df4487f2952ffdb578536f649951ad2e55fa8474a80110bf7868e22f86",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/soul_soil.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "eb527a6017cb070faffbd686345cf8cf8ac5192cea6a3b5d902b347d1aac63d4",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "c8f5cf5c5dc1220ac05bf673d844c4b52ed5cf273609baf16c30b8e469cd3a08",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/spruce_leaves.png": {
