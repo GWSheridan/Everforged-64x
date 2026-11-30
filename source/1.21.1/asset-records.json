@@ -319,6 +319,30 @@
     "source_sha256": "ca906f7b6d2f86135cbd4bafe5e1cc50ed99118a00962e99af09ccb55709448b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/ancient_debris_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5be58cf1997cc7238f77f051b771499ef54d19833f6f0c0d2483a069d0c7f472",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "4f5df7ea4c608778a73ea098e31ecd5f5e269aaf06ad7941d669b58ef1dcaf1b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/ancient_debris_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e4afe919d84c9ff4a858a920a71c22c0680812e8a6b724153ef0c4a0d97d2941",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "bcefa6d95dba022a54af24850c26bbb9f06e74fb6093e2bc1b81a57779c568d9",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/andesite.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -673,6 +697,30 @@
     "sha256": "ead59caf32f7cd624f44038e84e66a37cb04ee8009e0a59c8b35c00ceab8a12a",
     "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
     "source_sha256": "9c5929df73f5da439685bac201e06aea63f5a21fdf8a88f70fea9d017fdc8f56",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_quartz_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f22c4ee605d5a6dbc3a360030643113fe280d204fb303f58215503e36ea4d6a6",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "ac705f4d61db83a59253f045e33bf6b2136982547881cff28e5a72731b8da62a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_quartz_block_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cab7c8c144a463b8792aa185bee9f5d24ed3f2a0a7c1ac8c0e43f0473fc25d8e",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "c38e2e0989c0784213737ae54bb6ebd8cb2fca8fb309dde9160631a1662b6dd2",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/chiseled_stone_bricks.png": {
@@ -1738,6 +1786,30 @@
     "source_sha256": "6a990e7ae2b8c03af50fbfec00f4cbac3a4ca3eaa35bc0ad5632cbf2295af4c4",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/nether_gold_ore.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "77dd194def5902bea11125822f31fc4f332acfd22395ab49c5c2b0050e4788a3",
+    "source": "Original OpenAI ImageGen mineral inserts composited into Everforged netherrack",
+    "source_sha256": "b082646d7705f49223daa270bd566679dda6c18ade6b8fde847081efe82046bc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/nether_quartz_ore.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f8a64458cb25ff0927ce495b275670c5c23aa6341743d9c21ba573fa8754666a",
+    "source": "Original OpenAI ImageGen mineral inserts composited into Everforged netherrack",
+    "source_sha256": "8466391e0ab51df2e9db73976d0d3a650f7fd953103eff0eb8f6465b7ad94788",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/nether_sprouts.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
@@ -1760,6 +1832,42 @@
     "sha256": "f44e0f5ca7fab8d7063e5f2407b4761e8396a71e32ba400e2f7a398a34f3d01e",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "f0808adebb47a9ec163b30163583f7859136419dd2363b2d1bd05206f8cf6454",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/nether_wart_stage0.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "56ac4ca52f5bb14408016ee057f6d061dc68283500b816708120413ab920b5bb",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "494d6962e490a2df014bb03fa598eee6e00ae26a95fb9dd559ed09f4ecbe447c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/nether_wart_stage1.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "404fb00692e117ece4ddcf2e49fc251284cbbdad75f44661d530d7243fe7af92",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "8b35536a5ce138cdd564d83995b95f56d463df22159d26dfab678c079c7bae45",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/nether_wart_stage2.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b511cc31f9b4b2680868a7ecdbc20c4e5297cb59a4c3a19368abfedcbc6fc64c",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "3d40a905d2c68dde4f56017feefe80bd4c108be5c75542ebe5bf100ca3ad4d54",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/netherrack.png": {
@@ -2079,6 +2187,42 @@
     "sha256": "35622b86f53d8da8dc3e920cf233bb6f724face50e4adca8f43ffac4ff4ef8fc",
     "source": "OpenAI ImageGen original for quartz_block_top, palette and edge finishing for 64x64 output",
     "source_sha256": "9dadeb25df83d0d1a382518782a6ced6d4f3c4a6b9160799086c22d42a39f04e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/quartz_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c93dd6d77cc59ae89ab39db6fe8c4f7da7913cb899b7d39fd4cae596f5dd98dd",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "353b0c2432cc638ee368432197586108ccea209e8c82224f8fc64b1c0c55ffd1",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/quartz_pillar.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "08aea9e36e3701af06518aaeb5a34418f71bca31188e13b39a6fc47bfeee12a0",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "e43faa3bb3ef96809d240fd9ba515bb8734c42c84f634708e69ac3524dd4014b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/quartz_pillar_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d4396339f4e7bb38c2e72808b32682fbd193453b8ef84e8902f75b35e8e10188",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "35e6f33c852b3edce48fd34c6c1c930e184b4253508dc4f74c65f750cabd888b",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/red_mushroom.png": {
@@ -2726,6 +2870,30 @@
     "source_sha256": "65a6296ecb38f3cdcba488f9ebdf1deb4e13edda0f4e1e949e2543e62bb1929f",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/twisting_vines.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6f85406299338a488350bb85c6e90d9dfa09289fc2d3ba7b6fd8b4ffc7a21c2f",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "ccb0a37829513640ac26456505b8051faa20bb6e6f8d1d1bcabfa9df895e3478",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/twisting_vines_plant.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a6ebab765814faf3ef33cf1dc83a6ec0e3d4204aec6b0c6f94ea256651b23d97",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "3be05a02cfdcdc9ad0cfaf17cb027da89ef11bbf165a0f38ab58497b0dfaace1",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/verdant_froglight_side.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
@@ -2868,6 +3036,30 @@
     "sha256": "6ca2078c52b7ca167ef6ad2cb2b48e7cc520a5f9932c2c2dc5fc79bb80434ea9",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "da2f35a50d51b6631e8164707dad0ab18cc7f5c5d164b19aada70199b858bc90",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weeping_vines.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "84f5683274966869bec467c10c5d38067e1a628717bce2182a5fd1598710ff32",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "9f52186f1b657bb6f65cd078f31bea8da1cabd1c73d152f6c1eb98ebe8cb7b27",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weeping_vines_plant.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5f402cff9ded1b6a2a0e9f2739ffd980ecba7a10cc5e8c3bed3e7781964fa938",
+    "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
+    "source_sha256": "3cc66b36223a0255a1953bdfdc7b03dcb7c29ffd8fc0657e20c883121d39a1ae",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/white_terracotta.png": {

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.0-dev
+
+- Set Nether quartz and gold deposits into the existing Everforged netherrack and added distinct ancient debris sides and cut ends.
+- Added quartz bricks, chiseled quartz and fluted pillars with separate end faces.
+- Added all three Nether wart growth textures and matching body and tip artwork for weeping and twisting vines.
+- Added Nether showcase views for ore deposits, crop growth, vine attachments, and quartz tops, undersides, and adjoining surfaces.
+
 ## 0.11.0-dev
 
 - Added polished basalt with separate sides and cut ends, smooth basalt, soul sand, and soul soil.

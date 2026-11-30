@@ -782,6 +782,100 @@ def nether_masonry_joins(start, materials, cracked_column):
     return commands
 
 
+def nether_ores():
+    return [
+        "gamerule randomTickSpeed 0",
+        "fillbiome -16 132 392 16 154 434 minecraft:nether_wastes",
+        "fill -13 139 392 13 139 434 minecraft:netherrack",
+        "fill -12 140 415 12 148 419 minecraft:netherrack",
+        "fill -12 148 410 -8 148 422 minecraft:netherrack",
+        "fill 7 147 411 12 147 422 minecraft:netherrack",
+        "fill -10 140 413 -7 142 415 minecraft:netherrack",
+        "fill -8 142 414 -6 143 415 minecraft:nether_gold_ore",
+        "setblock -4 144 415 minecraft:nether_gold_ore",
+        "fill -2 142 415 0 144 415 minecraft:nether_quartz_ore",
+        "setblock 2 145 415 minecraft:nether_quartz_ore",
+        "fill 5 141 415 6 143 415 minecraft:ancient_debris",
+        "setblock 7 143 413 minecraft:ancient_debris",
+        "setblock -7 139 403 minecraft:glowstone",
+        "setblock 0 139 406 minecraft:glowstone",
+        "setblock 7 139 403 minecraft:glowstone",
+        "fill -9 146 411 9 146 412 minecraft:light[level=15] replace minecraft:air",
+        "tp @s 0.5 140.5 404.5 facing 0.5 143 415",
+    ]
+
+
+def nether_wart_rows():
+    commands = [
+        "fill -13 139 437 13 139 467 minecraft:polished_blackstone",
+        "fill -9 147 444 9 147 460 minecraft:light[level=15] replace minecraft:air",
+        "fill -9 144 443 9 144 443 minecraft:light[level=15] replace minecraft:air",
+        "fill -10 139 448 10 139 455 minecraft:soul_sand",
+    ]
+    for age in range(4):
+        x = -9 + 5 * age
+        commands.append(f"fill {x} 140 448 {x + 2} 140 455 minecraft:nether_wart[age={age}]")
+    commands.append("tp @s 0.5 141 441.5 facing 0.5 140.5 452")
+    return commands
+
+
+def nether_vines():
+    commands = [
+        "fill -12 139 470 12 139 503 minecraft:polished_blackstone",
+        "fill -9 140 487 9 148 488 minecraft:gray_concrete",
+        "fill -8 147 484 -1 147 486 minecraft:crimson_nylium",
+        "fill 2 139 483 8 139 486 minecraft:warped_nylium",
+        "fill -9 143 479 9 143 479 minecraft:light[level=15] replace minecraft:air",
+        "fill -9 150 480 9 150 486 minecraft:light[level=15] replace minecraft:air",
+    ]
+    for x, tip in ((-7, 142), (-4, 143), (-2, 140)):
+        commands.extend([
+            f"fill {x} 140 485 {x} 146 485 minecraft:air",
+            f"fill {x} {tip + 1} 485 {x} 146 485 minecraft:weeping_vines_plant",
+            f"setblock {x} {tip} 485 minecraft:weeping_vines[age=0]",
+        ])
+    for x, tip in ((3, 143), (5, 145), (7, 146)):
+        commands.extend([
+            f"fill {x} 140 485 {x} 172 485 minecraft:air",
+            f"fill {x} 140 485 {x} {tip - 1} 485 minecraft:twisting_vines_plant",
+            f"setblock {x} {tip} 485 minecraft:twisting_vines[age=0]",
+        ])
+    commands.append("tp @s 0.5 141 475.5 facing 0.5 143.5 485")
+    return commands
+
+
+def nether_quartz_faces():
+    commands = [
+        "fill -13 139 506 13 139 531 minecraft:polished_blackstone",
+        "fill -8 143 516 8 143 516 minecraft:light[level=15] replace minecraft:air",
+        "fill -8 148 519 8 148 519 minecraft:light[level=15] replace minecraft:air",
+    ]
+    materials = ("ancient_debris", "chiseled_quartz_block", "quartz_pillar[axis=x]",
+                 "quartz_pillar[axis=z]", "quartz_bricks")
+    for column, block in enumerate(materials):
+        commands.append(f"setblock {-6 + 3 * column} 144 520 minecraft:{block}")
+    commands.append("tp @s 0.5 140 513.5 facing 0.5 144 520")
+    return commands
+
+
+def nether_quartz_joins():
+    commands = [
+        "fill -19 139 535 19 139 562 minecraft:polished_blackstone",
+        "fill -1 147 539 1 147 540 minecraft:barrier",
+        "fill -17 149 544 17 149 556 minecraft:light[level=15] replace minecraft:air",
+        "fill -17 144 545 17 144 545 minecraft:light[level=15] replace minecraft:air",
+    ]
+    for column, block in enumerate(("quartz_block", "quartz_bricks", "quartz_pillar", "chiseled_quartz_block")):
+        x = -17 + 9 * column
+        floor = "quartz_pillar[axis=z]" if block == "quartz_pillar" else block
+        commands.extend([
+            f"fill {x} 139 546 {x + 7} 139 558 minecraft:{floor}",
+            f"fill {x} 140 558 {x + 7} 145 558 minecraft:{block}",
+        ])
+    commands.append("tp @s 0.5 148 539.5 facing 0.5 141 552")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -933,6 +1027,16 @@ def main():
             355, ("polished_basalt", "nether_bricks", "cracked_nether_bricks", "red_nether_bricks"),
             cracked_column=2,
         ),
+        "phase_2_nether_ores_enter": ["gamemode creative @s", "execute in minecraft:the_nether run tp @s 0.5 140 401.5"],
+        "phase_2_nether_ores": nether_ores(),
+        "phase_2_nether_wart": nether_wart_rows(),
+        "phase_2_nether_vines": nether_vines(),
+        "phase_2_nether_quartz_faces": nether_quartz_faces(),
+        "phase_2_nether_quartz_tops": [
+            "fill -1 149 512 1 149 514 minecraft:barrier",
+            "tp @s 0.5 150 513.5 facing 0.5 144.5 520",
+        ],
+        "phase_2_nether_quartz_joins": nether_quartz_joins(),
     }
     for name, commands in nether_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
