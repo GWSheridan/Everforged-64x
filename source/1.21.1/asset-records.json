@@ -6069,6 +6069,66 @@
     "source_sha256": "13730e9289497802874987ff3fa4704cbe57d1b41efb9d4a23cb70c2d2ede9b7",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/stone_axe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7a18b364f43f6ba1dddc15c664ae97d2c574c85e3bdf640a77981977a04a3137",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (stone_axe)",
+    "source_sha256": "6ceee1b13b088842a05ba4e9df4355b0412234962d3950010ba08fd5a1cfac68",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/stone_hoe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a2c18f850150a78f67380da5127a9e9eaf6b99a4af2203ac044812ebc9dd7580",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (stone_hoe)",
+    "source_sha256": "b8dc756c3d48bc04259b5279541fe8a39a165b02d0d6a32124292a036b47531a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/stone_pickaxe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "87bb69eeabe16e0ffa9dd3f0fc6310b29508406413da6d6eca83ac1117746c89",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (stone_pickaxe)",
+    "source_sha256": "c36c357ad9e7c6c832b40f26e24117f4d222eff97118fd5bf1155f2791190f22",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/stone_shovel.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0c3c968e5602b81674f8c1154f3ca78654830d1378af7f589a067f5ed03cf0f7",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (stone_shovel)",
+    "source_sha256": "a61e19ec05c68a7db902884855249025bc83595d9c122382d0f7e6c781f99b56",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/stone_sword.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5940aa0f1f00545128fcbca01b123a1fd95bc459e4359318434e68c3a897a90d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (stone_sword)",
+    "source_sha256": "a91d181acce34896bda8376380861611b33e7bb11377aa326cd039d52ca386f5",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/weathered_copper_door.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
@@ -6079,6 +6139,66 @@
     "sha256": "673ef3f77aa89a4c891b7674aa4801fd521cb43d24b20f2aa7997a8d1f9c577b",
     "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
     "source_sha256": "eb4db1438c6d6384e2557dd920ce90a97d4badf99f6d53e9623def2fb43670ec",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/wooden_axe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ec1e627dce355d1eceb362d0debddaafe0c9ec96b21c38b9425c6f10693cc1a9",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (wooden_axe)",
+    "source_sha256": "1787eef406e5fc1063158f92c1b260e3e9784e59a02635552d0d7627f12a0bee",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/wooden_hoe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c3a4beb0dce80f13f60b84cd98717ccec6fe1d78a4ada299c693e8e9d388a6bd",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (wooden_hoe)",
+    "source_sha256": "cac1360b8c3c51f31148172a00b76339e790eba4158b6893b3f985e19e0a60ba",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/wooden_pickaxe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8699d123c0e9faf64e2bce00e37087c229059ced311de20b8f1d18fc09adee22",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (wooden_pickaxe)",
+    "source_sha256": "1a578808eb1d0941525f99b7735a31a89c478078b3c885ac863d8f8b8f2b8a87",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/wooden_shovel.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9deb6cf02ceaf10e3cd7f5b139007dbe526abe8d830651b6e34be9233d369e20",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (wooden_shovel)",
+    "source_sha256": "560494c8375613c2929bcb5f60023e3f9cbf9a753c96bad1a9acc924c60c80e6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/wooden_sword.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "56d8a5d71d5265b2b26b3a425ebc718e9f1d5e1dfb3ff9a5648b9f69819ac057",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (wooden_sword)",
+    "source_sha256": "a38174eaa4f69b877e83e62e073377e351232134c99c7711f54316c66d05805a",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/particle/note.png": {

@@ -2103,7 +2103,7 @@ def music_disc_gallery() -> list[str]:
         "execute positioned 0.5 205 3252.25 run kill @e[type=minecraft:item_display,tag=EverforgedMusicDisc,distance=..12]",
     ]
     for x, disc in zip((-6, -3, 0, 3, 6), MUSIC_DISCS):
-        commands.append(music_display(f"music_disc_{disc}", "EverforgedMusicDisc", x + 0.5, 205, 3252.25, 2.3))
+        commands.append(showcase_item(f"music_disc_{disc}", "EverforgedMusicDisc", x + 0.5, 205, 3252.25, 2.3))
     return commands + ["tp @s 0.5 204.5 3244.2 facing 0.5 205 3252.25"]
 
 
@@ -2124,7 +2124,7 @@ def music_use() -> list[str]:
     ]
 
 
-def music_display(item: str, tag: str, x: float, y: float, z: float, scale: float) -> str:
+def showcase_item(item: str, tag: str, x: float, y: float, z: float, scale: float) -> str:
     return (
         f'summon minecraft:item_display {x} {y} {z} '
         f'{{Tags:["{tag}"],billboard:"center",item_display:"fixed",'
@@ -2142,7 +2142,7 @@ def record_gallery() -> list[str]:
     ]
     for index, item in enumerate(RECORD_ITEMS):
         row, column = divmod(index, 10)
-        commands.append(music_display(item, tag, 2 * column - 8.5, 206.45 - row * 2.5, 3330.25, 1.65))
+        commands.append(showcase_item(item, tag, 2 * column - 8.5, 206.45 - row * 2.5, 3330.25, 1.65))
     return commands + ["tp @s 0.5 203.55 3318.6 0 0"]
 
 
@@ -2163,6 +2163,47 @@ def record_collection_use() -> list[str]:
         "setblock 7 202 3370 minecraft:redstone_wire",
         "tp @s 0.5 207.2 3340 facing 0.5 202.5 3344.5",
     ]
+
+
+STARTER_MATERIALS = ("wooden", "stone")
+STARTER_TOOL_KINDS = ("pickaxe", "axe", "shovel", "hoe", "sword")
+STARTER_TOOLS = tuple(f"{material}_{kind}" for material in STARTER_MATERIALS for kind in STARTER_TOOL_KINDS)
+
+
+def starter_tool_gallery() -> list[str]:
+    tag = "EverforgedStarterTools"
+    commands = [
+        "fill -9 202 3420 10 207 3420 minecraft:smooth_stone",
+        f"execute positioned 0.5 204.4 3419.25 run kill @e[type=minecraft:item_display,tag={tag},distance=..10]",
+    ]
+    for index, item in enumerate(STARTER_TOOLS):
+        row, column = divmod(index, len(STARTER_TOOL_KINDS))
+        commands.append(showcase_item(item, tag, -6 + 3 * column + 0.5, 205.5 - row * 2.3, 3419.25, 2.05))
+    return commands + ["tp @s 0.5 202.74 3410.7 0 0"]
+
+
+def starter_tool_use() -> list[str]:
+    items = ",".join(
+        f'{{Slot:{slot}b,id:"minecraft:{item}",count:1}}'
+        for slot, item in enumerate(STARTER_TOOLS)
+    )
+    commands = [
+        "fill -13 201 3441 13 201 3496 minecraft:smooth_stone",
+        "setblock 0 202 3448 minecraft:air",
+        f"setblock 0 202 3448 minecraft:chest[facing=north]{{Items:[{items}]}}",
+        "setblock -8 202 3464 minecraft:crafting_table",
+        "execute positioned 10.5 202 3485.5 run kill @e[type=minecraft:husk,tag=EverforgedStarterToolTarget,distance=..8]",
+    ]
+    for row, (material, ore) in enumerate(zip(STARTER_MATERIALS, ("stone", "iron_ore"))):
+        z = 3480 + row * 10
+        for x, block in zip((-10, -5, 0, 5), (ore, "oak_log", "grass_block", "dirt")):
+            commands.append(f"setblock {x} 202 {z} minecraft:{block}")
+        commands.append(
+            f'summon minecraft:husk 10.5 202 {z + 0.5} '
+            f'{{Tags:["EverforgedStarterToolTarget","EverforgedStarterTool_{material}"],'
+            'NoAI:1b,Silent:1b,PersistenceRequired:1b,Health:20.0f}'
+        )
+    return commands + ["tp @s 0.5 208 3444 facing 0.5 202.5 3448.5"]
 
 
 def main():
@@ -2640,6 +2681,21 @@ def main():
         "phase_3_records_use": record_collection_use(),
     }
     for name, commands in phase_3_record_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_starter_tools_views = {
+        "phase_3_starter_tools_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3419.5",
+        ],
+        "phase_3_starter_tools_gallery": starter_tool_gallery(),
+        "phase_3_starter_tools_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3464",
+        ],
+        "phase_3_starter_tools_use": starter_tool_use(),
+    }
+    for name, commands in phase_3_starter_tools_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

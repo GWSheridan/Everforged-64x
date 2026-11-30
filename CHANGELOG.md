@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.29.0-dev
+
+- Added carved wooden and bound stone pickaxes, axes, shovels, hoes and swords.
+- Added showcase fixtures for inventory and held views, crafting both pickaxe tiers, and using the tools in-game.
+
 ## 0.28.0-dev
 
 - Completed the Minecraft 1.21.1 collection with 14 new discs, including broken Disc 11 and the two Creator variants.
