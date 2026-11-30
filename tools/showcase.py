@@ -2070,6 +2070,11 @@ def library_use() -> list[str]:
 
 
 MUSIC_DISCS = ("13", "cat", "blocks", "chirp", "far")
+ADDITIONAL_MUSIC_DISCS = (
+    "mall", "mellohi", "stal", "strad", "ward", "11", "wait", "pigstep",
+    "otherside", "5", "relic", "creator", "creator_music_box", "precipice",
+)
+RECORD_ITEMS = tuple(f"music_disc_{disc}" for disc in MUSIC_DISCS + ADDITIONAL_MUSIC_DISCS) + ("disc_fragment_5",)
 
 
 def music_faces() -> list[str]:
@@ -2098,13 +2103,7 @@ def music_disc_gallery() -> list[str]:
         "execute positioned 0.5 205 3252.25 run kill @e[type=minecraft:item_display,tag=EverforgedMusicDisc,distance=..12]",
     ]
     for x, disc in zip((-6, -3, 0, 3, 6), MUSIC_DISCS):
-        commands.append(
-            f'summon minecraft:item_display {x + 0.5} 205 3252.25 '
-            f'{{Tags:["EverforgedMusicDisc"],billboard:"center",item_display:"fixed",'
-            f'item:{{id:"minecraft:music_disc_{disc}",count:1}},'
-            'transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],'
-            'scale:[2.3f,2.3f,2.3f],right_rotation:[0f,0f,0f,1f]}}'
-        )
+        commands.append(music_display(f"music_disc_{disc}", "EverforgedMusicDisc", x + 0.5, 205, 3252.25, 2.3))
     return commands + ["tp @s 0.5 204.5 3244.2 facing 0.5 205 3252.25"]
 
 
@@ -2122,6 +2121,47 @@ def music_use() -> list[str]:
         "setblock 6 202 3272 minecraft:redstone_wire",
         "setblock 7 202 3270 minecraft:redstone_wire",
         "tp @s 0.5 208.2 3264 facing 0.5 202.5 3270.5",
+    ]
+
+
+def music_display(item: str, tag: str, x: float, y: float, z: float, scale: float) -> str:
+    return (
+        f'summon minecraft:item_display {x} {y} {z} '
+        f'{{Tags:["{tag}"],billboard:"center",item_display:"fixed",'
+        f'item:{{id:"minecraft:{item}",count:1}},'
+        'transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],'
+        f'scale:[{scale}f,{scale}f,{scale}f],right_rotation:[0f,0f,0f,1f]}}}}'
+    )
+
+
+def record_gallery() -> list[str]:
+    tag = "EverforgedRecordCollection"
+    commands = [
+        "fill -11 202 3331 12 208 3331 minecraft:smooth_stone",
+        f"execute positioned 0.5 205 3330.25 run kill @e[type=minecraft:item_display,tag={tag},distance=..12]",
+    ]
+    for index, item in enumerate(RECORD_ITEMS):
+        row, column = divmod(index, 10)
+        commands.append(music_display(item, tag, 2 * column - 8.5, 206.45 - row * 2.5, 3330.25, 1.65))
+    return commands + ["tp @s 0.5 203.55 3318.6 0 0"]
+
+
+def record_collection_use() -> list[str]:
+    items = ",".join(
+        f'{{Slot:{slot}b,id:"minecraft:{item}",count:1}}'
+        for slot, item in enumerate(RECORD_ITEMS)
+    )
+    return [
+        "fill -12 201 3338 12 201 3377 minecraft:smooth_stone",
+        "setblock 0 202 3344 minecraft:air",
+        f"setblock 0 202 3344 minecraft:chest[facing=north]{{Items:[{items}]}}",
+        "setblock -5 202 3370 minecraft:crafting_table",
+        "setblock 6 202 3370 minecraft:air",
+        "setblock 6 202 3370 minecraft:jukebox",
+        "setblock 6 202 3371 minecraft:comparator[facing=north]",
+        "setblock 6 202 3372 minecraft:redstone_wire",
+        "setblock 7 202 3370 minecraft:redstone_wire",
+        "tp @s 0.5 207.2 3340 facing 0.5 202.5 3344.5",
     ]
 
 
@@ -2585,6 +2625,21 @@ def main():
         "phase_3_music_use": music_use(),
     }
     for name, commands in phase_3_music_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_record_views = {
+        "phase_3_records_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3331",
+        ],
+        "phase_3_record_gallery": record_gallery(),
+        "phase_3_records_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3356",
+        ],
+        "phase_3_records_use": record_collection_use(),
+    }
+    for name, commands in phase_3_record_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

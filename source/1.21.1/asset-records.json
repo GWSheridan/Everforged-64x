@@ -5683,6 +5683,18 @@
     "source": "OpenAI ImageGen original for diamond",
     "stage": "automated_validation_passed"
   },
+  "assets/minecraft/textures/item/disc_fragment_5.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9f53ff6cf787286d6fe74a6b2cc8e5a45cc035e44433c6f2a0c6a405bbe27eed",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (disc_fragment_5)",
+    "source_sha256": "bd3c42b706555b0e409b6a13bdc4b74cd93ee9d0d51c82ce1c5b56baabbbd46f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/exposed_copper_door.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
@@ -5745,6 +5757,18 @@
     "source_sha256": "df10e0491c666309f8e14bb663d25efec786df2c0d9efd4e5ed5d2772b786e39",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/music_disc_11.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4de0b3d2db42a76c1df6dccba8031afadd8b94bed59edd2dff747ef3733d6515",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_11)",
+    "source_sha256": "15a8bc620ac561c90f41b0bf622cf364b69cf4550bd1bd571f8e60ba06d66e50",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/music_disc_13.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
@@ -5755,6 +5779,18 @@
     "sha256": "ed03c2312c925a868d3f8929470528868f2ea3e5582a93d808f7286407431712",
     "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_13)",
     "source_sha256": "d99f6131b4d6d17e23864ad6d5f6fea9e1019159f91c54975f3ad43bca1a40a4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_5.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "96d52a77010cd52d3bb87363e4b81c396f8c1db0676fca6148e6b50d9db04cb1",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_5)",
+    "source_sha256": "4f06ae5f3079548d4ccd366ff8e62af78412a308ba07204dbb957c22af367104",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/music_disc_blocks.png": {
@@ -5793,6 +5829,30 @@
     "source_sha256": "bb80fe6216b24fa3d494a60398e1e288dbfda2153966fe890849bbb04519a6c0",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/music_disc_creator.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ba99cc41397bdefe2b1cb8d5cd401d2a8c7e26f0180f2ae41512ef6ab3a69a55",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_creator)",
+    "source_sha256": "a93f0972f6ead0874d5393b7989c41a4e501f359c434e6bcb7b1424e4f60098c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_creator_music_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "52f6a2b1441e1ea33201071c0384c011cf1d882bce50c5d52971f5800c66cdcf",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_creator_music_box)",
+    "source_sha256": "45a9a30b43c82bea06cb994f019f53d67061f3ebd38d5fd0e0840262706518da",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/music_disc_far.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
@@ -5803,6 +5863,126 @@
     "sha256": "edb27b4799d25b01a114b7e29c4817c04dbf0e0e0aafa6bc9b7dcea7c5f78ad2",
     "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_far)",
     "source_sha256": "b913e4f6532f1849dd2b2df5aa1427b4b52f493d47bfd459dc1f066c46a2b3ed",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_mall.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ed51792700bfdd86a1410fd55949eeb24db6baab11c5b7cb0ef10e914b32f13a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_mall)",
+    "source_sha256": "bc1191ff7040de912d5a4cc92f1572065d6c95424edc5a9e0c0ab133303a75d1",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_mellohi.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "84c22fed5b129a92c5039508c179315dcdbffede05769b8542c78131826a4f9b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_mellohi)",
+    "source_sha256": "d718a8560a0a3d4294c05c2958d8d81984e9d6c51547dd30859a04b751f6dae6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_otherside.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5282e9c568205868c3e3a3fc4b9500533ee2f5e8ba62a71eeb03b5530a9e80f3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_otherside)",
+    "source_sha256": "809fac1b6b0f27d69ba3d1425b2f1c9cd2fa7c5d7782aab1f1c0c735bf403c8c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_pigstep.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "12ac22ab0cdd7d00254fd928c2decf39915db0d3043284be87067eab53381fe2",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_pigstep)",
+    "source_sha256": "48e6f6f6335344badebcd322fcb15b81539e7b3c5b407bb39f650cc8bb96fa9e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_precipice.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b98cb7d2c99ec35288261512cddd45cad31cec9222a1c2ff9b8daf5bdd754aad",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_precipice)",
+    "source_sha256": "891d0dd721873cf5ac044e78baa1a55b8cb90fe3864317189426f15c9c8c3510",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_relic.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7cc139ff83351113f00879dfb4e972813190eed187ac82cd56391c6eb9889a9f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_relic)",
+    "source_sha256": "b6e32dbce6af805b9aa634819e2110afa41f1d84136f361c774fed0c131345f2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_stal.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4f2c054e9192bccd3a4e7c0753da54c60ada0495c0f5e73b3db57aa74bfa8d61",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_stal)",
+    "source_sha256": "ed1b0ba966335d33bcdde9b1164067a4b7fe03017d066cbb2d473b4d8078c197",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_strad.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "17dc88db62c517f83a9bf8da6a82d96114d7cbf814f9e3d1750d431b2dbacb43",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_strad)",
+    "source_sha256": "c6592a1991fb7210df776a72608bbb791b4953d38e7be3e5f5cde170b8d33a1f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_wait.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9515060b65860d33682ba263f84e1d92f5b8462fba170cea1e138248308b2e91",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_wait)",
+    "source_sha256": "54ac1afea75a8453bb80d1c391ec1a900edf20e18e3a0f37193ebd9ef5e209e6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_ward.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e92b0346b703091c02a6dc7956836454d863a79d1297ff5ac1d66d3ec79bdf0f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_ward)",
+    "source_sha256": "fe9d14c78914a06a62fa3bdbe5c11c27290bcbed69be4b5a013445c18dbb1a69",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/nether_sprouts.png": {

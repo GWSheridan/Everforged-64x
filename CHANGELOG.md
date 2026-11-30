@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.28.0-dev
+
+- Completed the Minecraft 1.21.1 collection with 14 new discs, including broken Disc 11 and the two Creator variants.
+- Added the matching Disc Fragment 5 sprite.
+- Added showcase fixtures for the full collection, inventory icons, crafting Disc 5 and checking playback and comparator output.
+
 ## 0.27.0-dev
 
 - Added carved oak note blocks and a pitch-tinted note particle.
