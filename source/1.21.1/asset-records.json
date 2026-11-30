@@ -734,6 +734,42 @@
     "source": "OpenAI ImageGen original for chiseled_stone_bricks",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/chorus_flower.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "57e07ac72b77c1290241454709197a27931277490bf95945d43076b596ec10bf",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "3f4d6f4ece348285cffc8069d81d23fb8adee74b2e369ecca6b5dbffbe10bf0a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chorus_flower_dead.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "52f1842e354ce600a2fb77916377a86915e4ca9dafd35ed323abf152f9efd451",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "916836ba04d09f1357a067491bfe0db6849d79cd5f6e8e8e0232676a2ac4b447",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chorus_plant.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "51b411cadb409e24b59904f98e1858ec503a428dd4a33cd52038a9637fe913b8",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "7c23451194387d5afa0dbb8d49713bdfc57716dd7dd9b9b644cedba998281f9b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/clay.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
@@ -1261,6 +1297,18 @@
     "source": "OpenAI ImageGen original emerald inclusions on Everforged stone artwork",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/end_rod.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6e6eda9e7c3ce3836852b8b1862effdc41a16ff0786561d5756a88822d562506",
+    "source": "Original OpenAI ImageGen art mapped into the native end rod UV atlas",
+    "source_sha256": "1f5e3c0329eddfe59495715006246d7718837591a2c741fffccf71ccf0c9f415",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/end_stone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -1270,6 +1318,18 @@
     "seamless": true,
     "sha256": "b14ace333d0baa792832ceb1b636f2d53ff4bcc15696c41b4247c05b3a6f1e68",
     "source": "OpenAI ImageGen original for end_stone",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/end_stone_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "63ecb5b28537855b2825d8b61b52d506f892122cc93316e433235345b8f32825",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "70e49ed9851db50d46d958a325d29b0b1bc065031e7276d10521cd1660f22616",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/fern.png": {
@@ -2151,6 +2211,42 @@
     "sha256": "5cf65331981c15e864adc77ad7d0dc85b869b515d0f830832635183c884e9d33",
     "source": "OpenAI ImageGen poppy with bottom-aligned stem",
     "source_sha256": "b162d6fb5ca6b6d9775cfeb7c3cb5869e20521b2df2d9c658bc685f32d6fb9f2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/purpur_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "75d00c65662f0d8b8ff4d7d1c261df27f8a1e518199a820bca48fa4e7e61401b",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "5bc183665a33e3901b51a7b36f8e2ade750e0bf5d25147c145c8fa1ea23d3ae5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/purpur_pillar.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "80615c3c04345e9552d49ce95f761f18342e4741daf4b6ee8acfa0e49c22a6b3",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "abc1bd0f6ed94ece4d90f7f03298c7bd055781c154109f1ac5f180faab282b78",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/purpur_pillar_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e6342dd0bb54d65d1a246f3fc9a3c0c627fa7e8de766ffa3cf323119a295280d",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "36410605859b975be55860a3e4e8cadf02d4ec31bf71232bfafc2e5212f5dd3b",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/quartz_block_bottom.png": {
@@ -3093,6 +3189,18 @@
     "source_sha256": "c3fc6d2d2fe56747a77096e357503179abea8ad0816352b4e6235010a67a1136",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/chorus_fruit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9a984533ba9f3cea70c9fcdb4853ec865ed4eaca1a01bc3bd771932429de5138",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "38d77e59abccf26d3060bd4a0d1cc2c4cfd1fc00e16a2df685de0b78c54b762d",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/coal.png": {
     "automated_validation": "passed",
     "seamless": false,
@@ -3155,6 +3263,18 @@
     "sha256": "966ae255423b3724dee45f6da0efc438cab19fa1d3d9b08a468f2a70eec7641d",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "b4be4557f5a28107a0feb0f4c6359d20d23b7909230db8eede413a6fc3c24326",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/popped_chorus_fruit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "85d2beabd6c6bcedba840e01f96b19466e3d8810c8018efa9176cd8274084d2e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "217ad3f1e2b2d59b693c5850941e72c46719ed04363ecb9148ffa7a89e0f84f4",
     "stage": "in_game_tested"
   },
   "icons/pbr.png": {

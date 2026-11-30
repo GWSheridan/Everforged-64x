@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.13.0-dev
+
+- Added End stone bricks, purpur masonry and fluted purpur pillars with separate cut ends.
+- Added chorus bark, living and spent blossoms, and two matching chorus fruit sprites.
+- Added ivory end rods with a carved purpur base on the original model layout.
+- Added End Highlands showcase views for chorus branches, End City lighting, exposed faces, and adjoining floors and walls.
+
 ## 0.12.0-dev
 
 - Set Nether quartz and gold deposits into the existing Everforged netherrack and added distinct ancient debris sides and cut ends.

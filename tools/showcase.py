@@ -876,6 +876,93 @@ def nether_quartz_joins():
     return commands
 
 
+def end_city_gallery():
+    return [
+        "gamerule randomTickSpeed 0",
+        "fillbiome -16 132 1176 16 154 1207 minecraft:end_highlands",
+        "fill -13 139 1176 13 139 1206 minecraft:end_stone",
+        "fill -9 139 1186 9 139 1202 minecraft:end_stone_bricks",
+        "fill -9 140 1197 9 146 1197 minecraft:purpur_block",
+        "fill -7 140 1197 7 145 1197 minecraft:air",
+        "fill -8 140 1197 -8 145 1197 minecraft:purpur_pillar",
+        "fill 8 140 1197 8 145 1197 minecraft:purpur_pillar",
+        "fill -8 146 1197 8 146 1197 minecraft:purpur_pillar[axis=x]",
+        "fill -6 140 1200 6 145 1200 minecraft:end_stone_bricks",
+        "fill -2 140 1200 2 143 1200 minecraft:air",
+        "setblock -5 140 1190 minecraft:end_rod[facing=up]",
+        "setblock 5 140 1190 minecraft:end_rod[facing=up]",
+        "setblock -8 145 1196 minecraft:end_rod[facing=north]",
+        "setblock 8 145 1198 minecraft:end_rod[facing=south]",
+        "setblock -7 144 1197 minecraft:end_rod[facing=east]",
+        "setblock 7 144 1197 minecraft:end_rod[facing=west]",
+        "setblock 0 145 1197 minecraft:end_rod[facing=down]",
+        "tp @s 0.5 140 1183.5 facing 0.5 143.2 1197",
+        "gamemode creative @s",
+    ]
+
+
+def end_chorus_garden():
+    commands = [
+        "fillbiome -19 132 1211 19 161 1250 minecraft:end_highlands",
+        "fill -15 139 1211 15 139 1246 minecraft:end_stone",
+        "fill -16 140 1212 16 162 1250 minecraft:air replace minecraft:chorus_plant",
+        "fill -16 140 1212 16 162 1250 minecraft:air replace minecraft:chorus_flower",
+        "fill -10 147 1218 10 147 1236 minecraft:light[level=15] replace minecraft:air",
+        "fill -10 143 1220 10 143 1220 minecraft:light[level=15] replace minecraft:air",
+        "fill -6 140 1232 -6 143 1232 minecraft:chorus_plant[down=true,up=true]",
+        "setblock -6 144 1232 minecraft:chorus_plant[down=true,east=true,west=true]",
+        "setblock -5 144 1232 minecraft:chorus_plant[west=true,up=true]",
+        "setblock -5 145 1232 minecraft:chorus_plant[down=true,up=true]",
+        "setblock -5 146 1232 minecraft:chorus_flower[age=3]",
+        "setblock -7 144 1232 minecraft:chorus_plant[east=true,up=true]",
+        "setblock -7 145 1232 minecraft:chorus_flower[age=0]",
+        "fill 6 140 1232 6 142 1232 minecraft:chorus_plant[down=true,up=true]",
+        "setblock 6 143 1232 minecraft:chorus_plant[down=true,north=true,west=true]",
+        "setblock 5 143 1232 minecraft:chorus_plant[east=true,up=true]",
+        "setblock 5 144 1232 minecraft:chorus_plant[down=true,up=true]",
+        "setblock 5 145 1232 minecraft:chorus_flower[age=5]",
+        "setblock 6 143 1231 minecraft:chorus_plant[south=true,up=true]",
+        "setblock 6 144 1231 minecraft:chorus_flower[age=2]",
+    ]
+    for age in range(6):
+        commands.append(f"setblock {-5 + 2 * age} 140 1227 minecraft:chorus_flower[age={age}]")
+    commands.append("tp @s 0.5 140 1221.5 facing 0.5 142.2 1232")
+    return commands
+
+
+def end_city_faces():
+    commands = [
+        "fill -13 139 1252 13 139 1280 minecraft:obsidian",
+        "fill -3 149 1258 3 149 1261 minecraft:barrier",
+        "fill -9 143 1262 9 143 1262 minecraft:light[level=15] replace minecraft:air",
+        "fill -9 148 1267 9 148 1267 minecraft:light[level=15] replace minecraft:air",
+    ]
+    for column, block in enumerate(("end_stone_bricks", "purpur_block", "purpur_pillar",
+                                    "purpur_pillar[axis=z]", "purpur_stairs[facing=south]",
+                                    "end_stone_brick_slab[type=top]", "end_stone_brick_wall")):
+        commands.append(f"setblock {-9 + 3 * column} 144 1268 minecraft:{block}")
+    commands.append("tp @s 0.5 140 1259.5 facing 0.5 144 1268")
+    return commands
+
+
+def end_city_joins():
+    commands = [
+        "fill -19 139 1282 19 139 1310 minecraft:obsidian",
+        "fill -1 147 1286 1 147 1287 minecraft:barrier",
+        "fill -17 149 1290 17 149 1306 minecraft:light[level=15] replace minecraft:air",
+        "fill -17 144 1290 17 144 1290 minecraft:light[level=15] replace minecraft:air",
+    ]
+    for column, block in enumerate(("end_stone", "end_stone_bricks", "purpur_block", "purpur_pillar")):
+        x = -17 + 9 * column
+        floor = "purpur_pillar[axis=z]" if block == "purpur_pillar" else block
+        commands.extend([
+            f"fill {x} 139 1292 {x + 7} 139 1306 minecraft:{floor}",
+            f"fill {x} 140 1306 {x + 7} 145 1306 minecraft:{block}",
+        ])
+    commands.append("tp @s 0.5 148 1286.5 facing 0.5 141 1300")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -1039,6 +1126,16 @@ def main():
         "phase_2_nether_quartz_joins": nether_quartz_joins(),
     }
     for name, commands in nether_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    end_views = {
+        "phase_2_end_enter": ["gamemode spectator @s", "execute in minecraft:the_end run tp @s 0.5 151 1183.5"],
+        "phase_2_end_city": end_city_gallery(),
+        "phase_2_end_chorus": end_chorus_garden(),
+        "phase_2_end_faces": end_city_faces(),
+        "phase_2_end_tops": ["tp @s 0.5 150 1260.5 facing 0.5 144.5 1268"],
+        "phase_2_end_joins": end_city_joins(),
+    }
+    for name, commands in end_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     print(output)
 
