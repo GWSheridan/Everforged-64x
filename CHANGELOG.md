@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.0-dev
+
+- Added plain and cut copper across four stages of oxidation, shared by the waxed blocks.
+- Added copper grates with aligned openings across all four finishes.
+- Added matching side and end faces for chiseled tuff and chiseled tuff bricks.
+- Added Trial Chambers showcase views for waxed variants, exposed faces, adjoining walls and floors, and both sides of the grate.
+
 ## 0.13.0-dev
 
 - Added End stone bricks, purpur masonry and fluted purpur pillars with separate cut ends.

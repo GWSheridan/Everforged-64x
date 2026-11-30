@@ -49,6 +49,8 @@ Run `/function everforged:phase_2_nether_ores_enter` and then `phase_2_nether_or
 
 Run `/function everforged:phase_2_end_enter` to enter the End as a spectator while the review chunks load. Run `phase_2_end_city` to build the gate and return to Creative, then use `phase_2_end_chorus` to inspect sideways and upright chorus connections and blossom ages. Use `phase_2_end_faces`, `phase_2_end_tops`, and `phase_2_end_joins` to inspect cut ends and repeated masonry.
 
+Run `/function everforged:phase_2_trial_enter` to load the Trial Chambers review area, then use `phase_2_trial_chambers` to compare all four copper finishes and their waxed variants. Use `phase_2_trial_tuff_faces` and `phase_2_trial_tuff_tops` for carvings and exposed faces, and `phase_2_trial_copper_joins` and `phase_2_trial_cut_copper_joins` for large tiled surfaces. Use `phase_2_trial_grates`, `phase_2_trial_grates_back`, and `phase_2_trial_grates_under` to check openings from both sides and below.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

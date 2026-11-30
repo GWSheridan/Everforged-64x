@@ -85,6 +85,12 @@ NETHER_MASONRY_GALLERY = (
      "blackstone_stairs[facing=north]", "nether_brick_wall"),
     ("polished_basalt", "polished_basalt[axis=z]", "smooth_basalt", "soul_sand", "soul_soil", "glowstone"),
 )
+COPPER_FINISHES = (
+    ("copper_block", "cut_copper", "copper_grate"),
+    ("exposed_copper", "exposed_cut_copper", "exposed_copper_grate"),
+    ("weathered_copper", "weathered_cut_copper", "weathered_copper_grate"),
+    ("oxidized_copper", "oxidized_cut_copper", "oxidized_copper_grate"),
+)
 
 
 def wall_panel(block, x, first_y, z):
@@ -963,6 +969,85 @@ def end_city_joins():
     return commands
 
 
+def trial_chambers_gallery():
+    commands = [
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -15 201 792 15 201 827 minecraft:polished_tuff",
+        "fill -11 202 819 11 211 819 minecraft:tuff_bricks",
+        "fill -11 202 821 11 211 821 minecraft:light_blue_concrete",
+        "fill -9 202 819 8 203 819 minecraft:air",
+    ]
+    for column, (plain, cut, grate) in enumerate(COPPER_FINISHES):
+        x = -9 + 5 * column
+        commands.extend([
+            f"fill {x} 208 818 {x + 2} 209 818 minecraft:{plain}",
+            f"fill {x} 205 818 {x + 2} 206 818 minecraft:{cut}",
+            f"setblock {x + 1} 208 818 minecraft:waxed_{plain}",
+            f"setblock {x + 1} 205 818 minecraft:waxed_{cut}",
+            f"fill {x} 202 818 {x + 2} 203 818 minecraft:{grate}",
+        ])
+    commands.extend([
+        "tp @s 0.5 203 803.5 facing 0.5 206 818",
+        "gamemode creative @s",
+    ])
+    return commands
+
+
+def trial_tuff_faces():
+    commands = [
+        "fill -13 201 832 13 201 863 minecraft:polished_tuff",
+        "fill -2 212 836 2 212 840 minecraft:barrier",
+    ]
+    blocks = ("chiseled_tuff", "chiseled_tuff_bricks", "tuff_brick_wall",
+              "waxed_cut_copper_stairs[facing=south]", "waxed_weathered_cut_copper_slab[type=top]",
+              "waxed_oxidized_copper")
+    for column, block in enumerate(blocks):
+        commands.append(f"setblock {-8 + 3 * column} 207 850 minecraft:{block}")
+    commands.append("tp @s 0.5 202 841.5 facing 0.5 207 850")
+    return commands
+
+
+def trial_copper_joins(start, materials):
+    commands = [
+        f"fill -19 201 {start} 19 201 {start + 28} minecraft:polished_tuff",
+        f"fill -1 209 {start + 3} 1 209 {start + 4} minecraft:barrier",
+    ]
+    for column, block in enumerate(materials):
+        x = -17 + 9 * column
+        commands.extend([
+            f"fill {x} 201 {start + 11} {x + 7} 201 {start + 25} minecraft:{block}",
+            f"fill {x} 202 {start + 25} {x + 7} 207 {start + 25} minecraft:{block}",
+        ])
+    commands.append(f"tp @s 0.5 210 {start + 3.5} facing 0.5 203 {start + 20}")
+    return commands
+
+
+def trial_grates():
+    commands = [
+        "fill -13 201 937 13 201 970 minecraft:polished_tuff",
+        "fill -11 202 955 11 209 955 minecraft:cyan_concrete",
+        "fill -11 202 955 11 205 955 minecraft:white_concrete",
+        "fill -11 201 958 -10 201 960 minecraft:chiseled_tuff",
+        "fill 10 201 958 11 201 960 minecraft:chiseled_tuff_bricks",
+    ]
+    for column, (_, _, grate) in enumerate(COPPER_FINISHES):
+        x = -9 + 5 * column
+        commands.extend([
+            f"fill {x} 202 952 {x + 2} 207 952 minecraft:{grate}",
+            f"fill {x} 207 942 {x + 2} 207 949 minecraft:{grate}",
+            f"setblock {x + 1} 205 952 minecraft:waxed_{grate}",
+        ])
+        if column < len(COPPER_FINISHES) - 1:
+            next_grate = COPPER_FINISHES[column + 1][2]
+            commands.append(f"setblock {x + 1} 206 952 minecraft:{next_grate}")
+    commands.append("tp @s 0.5 202 943.5 facing 0.5 204.8 952")
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -1136,6 +1221,26 @@ def main():
         "phase_2_end_joins": end_city_joins(),
     }
     for name, commands in end_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    trial_views = {
+        "phase_2_trial_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 213 803.5",
+        ],
+        "phase_2_trial_chambers": trial_chambers_gallery(),
+        "phase_2_trial_tuff_faces": trial_tuff_faces(),
+        "phase_2_trial_tuff_tops": ["tp @s 0.5 213 838.5 facing 0.5 207.7 850"],
+        "phase_2_trial_copper_joins": trial_copper_joins(867, [plain for plain, _, _ in COPPER_FINISHES]),
+        "phase_2_trial_cut_copper_joins": trial_copper_joins(902, [cut for _, cut, _ in COPPER_FINISHES]),
+        "phase_2_trial_grates": trial_grates(),
+        "phase_2_trial_grates_back": [
+            "fill -11 202 955 11 209 955 minecraft:air replace minecraft:cyan_concrete",
+            "fill -11 202 955 11 209 955 minecraft:air replace minecraft:white_concrete",
+            "tp @s 0.5 202 961.5 facing 0.5 204.8 952",
+        ],
+        "phase_2_trial_grates_under": ["tp @s 0.5 202 948.5 facing 0.5 207 943"],
+    }
+    for name, commands in trial_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     print(output)
 

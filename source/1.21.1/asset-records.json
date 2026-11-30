@@ -734,6 +734,54 @@
     "source": "OpenAI ImageGen original for chiseled_stone_bricks",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/chiseled_tuff.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "86b2d2716d946bdb3e88bedd84dd8e271c0d359be73ffa6ac77c6f61d0405fd6",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "7a7d4803d8cbfd22fec15ceb3ee04fc6c2be18db37932f30df31626e91a7d51d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_tuff_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "588462e4280236f7aaadda9015bb1c4ba3cc3c61fccc5a783c498ce391bfce12",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "1ebbe1c5acf74a3403f346e2908a26f54528dce8bc4d9d9d696d88249de3ba0a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_tuff_bricks_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "471e73af9c497948df1bc41c596c39b91618ad5383ad804653439aff58585704",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "7dc921ec9a0195095713178b368487a03ffee21c3ecffdbb36a5ce99a099992c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_tuff_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "89258ecb4c6ff7a07467c67f7d14851e9b44bc95e2242cc2c5185842157d9e5c",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "23dc9f7bea7f0ec578dfe64eea94b1fbc60011082e4e7bef44fd114819a3f40e",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/chorus_flower.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
@@ -862,6 +910,30 @@
       "cocoa_stem": "c3eefb78f5ed9d9c5098e8c4db15ac4a5440d44bce65fad3659b97ff90b66153"
     },
     "source_sha256": "e27966b667cf4121f2efeaf2ab9e49e448e25e894df0bbabf3f8019f236e5e9c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/copper_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4642ca763c6634410cc28e9773d4dbd976d655a2e097e2b48271a624440ca2b1",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "217f96eb2338bb77ec5a5f7431a47fbda0eb4e666e007379ccb4d7ab7f04544d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/copper_grate.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2d2933e4421f0ff67f4530c020da4c789dc93968364332d088cdc730a274011d",
+    "source": "Original OpenAI ImageGen metal art mapped to a shared 4-by-4 transparent grate",
+    "source_sha256": "af84b73277095f6500f6253107c4eac08a5384aae9560296d27d463c2efc67b7",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/copper_ore.png": {
@@ -1022,6 +1094,18 @@
     "sha256": "77aab41163a4bf0ee47195deba26426a58f029495fe877f8ed234490ee0d9398",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "9d33baaf23d4f70ba25853303adf05cb84e4ed6eaf35d73ee2bd2d67161808a7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cut_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "57b1ee97e0a96673b80ae73edd3c5dcb8a7a3693adb3693b8c32d6a4dd6650f8",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "acc4048596a04641b293969bca7a5ead088e0214050d41b2369f67ba117eb323",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/cut_red_sandstone.png": {
@@ -1330,6 +1414,42 @@
     "sha256": "63ecb5b28537855b2825d8b61b52d506f892122cc93316e433235345b8f32825",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "70e49ed9851db50d46d958a325d29b0b1bc065031e7276d10521cd1660f22616",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/exposed_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "19c6951179fadcdac17187c25c55c7f991a3576a10ebf5188b32f270d86f49e9",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "2130093b66f3fce2089e5990083b08aac71b0b2149d4d34b8b0ee77f7981809e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/exposed_copper_grate.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e7c2e3bbe9c9b0267ad19d692ffbc4a66f4a801bb6fcc2c26d705c3eeaba6cf2",
+    "source": "Original OpenAI ImageGen metal art mapped to a shared 4-by-4 transparent grate",
+    "source_sha256": "750735e6fdebc5cc343bd3a39a814b4c5b2daed6a0efd68ff2565c5be474d861",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/exposed_cut_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7586e1617ca8787a59fa09d6ee29cf88e02600e6e27d1d1421d830d1923bd0f5",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "23fcabc1ca6ff0839531dcb9fed44202851a7aaa8ee0c596ee1281725d8eab7d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/fern.png": {
@@ -2031,6 +2151,42 @@
     "sha256": "5c7aaf919ff6854350a80b8a4638f27eef7abdef20e173109d0e38eb9a803f07",
     "source": "OpenAI ImageGen original for oxeye_daisy, bottom-aligned stem and preserved ImageGen alpha",
     "source_sha256": "0f65e25626fd92e09bf8701ba432257bb2a68f0dd3e6b42dcdc385d848a75b2f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/oxidized_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "fd39167db6dc6418506decbc0764ac41eda78da100f401e90e291f4bc9aac46b",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "f3cac0755fc58a7cf2d3a079383920085799ffdd063222f9640dd01565244c01",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/oxidized_copper_grate.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "980a2526ce7b46e342ff59879e491083b9fa88842309fb26159ebccd3dde40a2",
+    "source": "Original OpenAI ImageGen metal art mapped to a shared 4-by-4 transparent grate",
+    "source_sha256": "f7b4b037f193aa92e13cdf70976e7929c3b11c6aa9c82ce11742d639aee9ee53",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/oxidized_cut_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "100196b1d066ab1fb087e8bdac4a7c8f6c4222b3f7d2ffd9a889864888c84883",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "32da4469f218f5bd1c787e460b580e87d6198657f182d7f1eec5d7c758d34d50",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/packed_mud.png": {
@@ -3132,6 +3288,42 @@
     "sha256": "6ca2078c52b7ca167ef6ad2cb2b48e7cc520a5f9932c2c2dc5fc79bb80434ea9",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "da2f35a50d51b6631e8164707dad0ab18cc7f5c5d164b19aada70199b858bc90",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weathered_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "318e1c4789496da912312bedd351c4805292440f616639a1d9d0d4da5a888378",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "d6cf71ed32e3a69676ca6b85f834940a6bc377b0d6d23eb9c361cbe7eedf0d05",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weathered_copper_grate.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "dbf25c9608f7b067fb6d6e61a360e130cdfe83a440f064982fce326f567a5dc2",
+    "source": "Original OpenAI ImageGen metal art mapped to a shared 4-by-4 transparent grate",
+    "source_sha256": "ddb92a0baf7d9bb3e5a83c2c194bf5037c920f5159a2b494ce7a6b7c287d776a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weathered_cut_copper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "eb9592fa2ca256d3aa9c72e9e09849f4329604f48b0ea112458cc5c9098a8b0d",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "800f501e56cf53d6dfb8549366491065db7b4edbdfed4001a87abe83f8a1a259",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/weeping_vines.png": {
