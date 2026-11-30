@@ -71,6 +71,12 @@ Run `/function everforged:phase_3_machines_enter`, then `phase_3_machine_faces` 
 
 Run `/function everforged:phase_3_pistons_enter`, then `phase_3_pistons` to build the piston stations. Use `phase_3_pistons_extend` and `phase_3_pistons_retract` to compare pushing and pulling. Use `phase_3_piston_vertical` for the vertical mechanisms, `phase_3_piston_faces` for the base orientations, and `phase_3_mechanism_joins` for repeated surfaces.
 
+Run `/function everforged:phase_3_automation_enter`, then `phase_3_hopper_fittings` for the five hopper outlets and `phase_3_hopper_undersides` for the metal underside and pipe. Use `phase_3_hopper_transfer` to feed three barrel routes and `phase_3_hopper_unlock` to start the locked route.
+
+Run `phase_3_crafter_workshop` to prepare the three automatic crafting routes. Let the hopper feed the first crafter before running `phase_3_crafter_pulse`. Run `phase_3_crafter_reset` to remove the input power. Use `phase_3_crafter_faces` and `phase_3_crafter_backs` to inspect different orientations.
+
+Run `/function everforged:phase_3_barrels_enter`, then `phase_3_barrels` for open and closed barrel faces, or `phase_3_barrel_backs` for the undersides. Use `phase_3_automation_joins` to inspect adjoining barrel, crafter and hopper surfaces.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

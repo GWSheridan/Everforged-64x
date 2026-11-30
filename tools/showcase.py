@@ -1719,6 +1719,104 @@ def mechanism_joins():
     ]
 
 
+
+def hopper_fittings():
+    commands = ["fill -16 201 2246 16 201 2268 minecraft:polished_andesite"]
+    for x, facing in ((-11, "north"), (-6, "south"), (-1, "east"), (4, "west"), (9, "down")):
+        commands.append(f"setblock {x} 205 2260 minecraft:hopper[facing={facing}]")
+    commands.append("tp @s -0.5 208.4 2251.5 facing -0.5 205.3 2260")
+    return commands
+
+
+def hopper_transfer():
+    commands = [
+        "fill -16 201 2269 16 201 2301 minecraft:polished_andesite",
+        "fill -14 202 2273 14 206 2294 minecraft:air",
+        "setblock -9 202 2285 minecraft:barrel",
+        "setblock -9 203 2285 minecraft:hopper[facing=down]",
+        "setblock -9 204 2285 minecraft:barrel[facing=south]",
+        "item replace block -9 204 2285 container.0 with minecraft:amethyst_shard 3",
+    ]
+    for x, item, count in ((-3, "copper_ingot", 2), (5, "emerald", 1)):
+        if x == 5:
+            commands.append(f"setblock {x-1} 203 2285 minecraft:redstone_block")
+        commands.extend([
+            f"setblock {x+1} 203 2285 minecraft:barrel[facing=west]",
+            f"setblock {x} 203 2285 minecraft:hopper[facing=east]",
+            f"setblock {x} 204 2285 minecraft:barrel[facing=south]",
+            f"item replace block {x} 204 2285 container.0 with minecraft:{item} {count}",
+        ])
+    commands.append("tp @s -1.0 206.8 2275.0 facing -1.0 203.6 2285")
+    return commands
+
+
+def crafter_workshop():
+    commands = [
+        "fill -16 201 2304 16 201 2341 minecraft:polished_andesite",
+        "fill -15 202 2313 15 207 2337 minecraft:air",
+        "setblock -6 203 2323 minecraft:crafter[orientation=north_up]",
+        "setblock -6 203 2322 minecraft:barrel[facing=west]",
+        "setblock -6 204 2323 minecraft:hopper[facing=down]",
+        "setblock -6 205 2323 minecraft:barrel[facing=north]",
+        "item replace block -6 205 2323 container.0 with minecraft:oak_log",
+        "setblock 3 203 2323 minecraft:crafter[orientation=south_up]",
+        "setblock 3 203 2324 minecraft:barrel[facing=east]",
+        "item replace block 3 203 2323 container.0 with minecraft:birch_log",
+        "setblock 10 205 2326 minecraft:crafter[orientation=down_north]",
+        "setblock 10 204 2326 minecraft:barrel[facing=north]",
+        "item replace block 10 205 2326 container.0 with minecraft:spruce_log",
+        "tp @s -0.8 206.1 2313.5 facing -0.8 203.6 2324",
+    ]
+    return commands
+
+
+def crafter_face_gallery():
+    commands = [
+        "fill -16 201 2344 16 201 2394 minecraft:polished_andesite",
+        "fill -15 203 2362 15 205 2383 minecraft:air",
+    ]
+    orientations = (
+        "north_up", "south_up", "east_up", "west_up",
+        "up_east", "up_north", "up_south", "up_west",
+        "down_east", "down_north", "down_south", "down_west",
+    )
+    for index, orientation in enumerate(orientations):
+        x = -12 + 5 * (index % 6)
+        z = 2369 + 6 * (index // 6)
+        commands.append(f"setblock {x} 205 {z} minecraft:crafter[orientation={orientation}]")
+    commands.append("tp @s -0.5 208.5 2356 facing -0.5 205.1 2370")
+    return commands
+
+
+def barrel_gallery():
+    commands = ["fill -16 201 2398 16 201 2438 minecraft:polished_andesite"]
+    for index, facing in enumerate(MECHANISM_FACINGS):
+        x = -12 + 5 * index
+        commands.extend([
+            f"setblock {x} 205 2417 minecraft:barrel[facing={facing},open=false]",
+            f"setblock {x} 205 2424 minecraft:barrel[facing={facing},open=true]",
+        ])
+    commands.extend([
+        "setblock 0 202 2407 minecraft:barrel[facing=north]",
+        "item replace block 0 202 2407 container.0 with minecraft:amethyst_shard",
+        "tp @s -0.5 208.2 2403.5 facing -0.5 205.1 2420",
+    ])
+    return commands
+
+
+def automation_joins():
+    return [
+        "fill -16 201 2441 16 201 2473 minecraft:polished_andesite",
+        "fill -14 202 2447 -6 202 2469 minecraft:barrel[facing=down]",
+        "fill -14 203 2469 -6 209 2469 minecraft:barrel[facing=east]",
+        "fill -4 202 2447 4 202 2469 minecraft:crafter[orientation=down_north]",
+        "fill -4 203 2469 4 206 2469 minecraft:crafter[orientation=south_up]",
+        "fill -4 207 2469 4 209 2469 minecraft:crafter[orientation=up_south]",
+        "fill 6 202 2447 14 202 2469 minecraft:hopper[facing=down]",
+        "tp @s -0.5 208.1 2447 facing -0.5 205.3 2468",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2048,6 +2146,39 @@ def main():
         "phase_3_mechanism_joins": mechanism_joins(),
     }
     for name, commands in phase_3_mechanism_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_automation_views = {
+        "phase_3_automation_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s -0.5 216 2254",
+        ],
+        "phase_3_hopper_fittings": hopper_fittings(),
+        "phase_3_hopper_undersides": ["tp @s -0.5 201.7 2271.8 facing -0.5 205.4 2260"],
+        "phase_3_hopper_transfer": hopper_transfer(),
+        "phase_3_hopper_unlock": ["setblock 4 203 2285 minecraft:air"],
+        "phase_3_crafter_workshop": crafter_workshop(),
+        "phase_3_crafter_pulse": [
+            "setblock -7 203 2323 minecraft:redstone_block",
+            "setblock 4 203 2323 minecraft:redstone_block",
+            "setblock 11 205 2326 minecraft:redstone_block",
+        ],
+        "phase_3_crafter_reset": [
+            "setblock -7 203 2323 minecraft:air",
+            "setblock 4 203 2323 minecraft:air",
+            "setblock 11 205 2326 minecraft:air",
+        ],
+        "phase_3_crafter_faces": crafter_face_gallery(),
+        "phase_3_crafter_backs": ["tp @s -0.5 202.2 2391 facing -0.5 205.2 2370"],
+        "phase_3_barrels_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s -0.5 216 2417",
+        ],
+        "phase_3_barrels": barrel_gallery(),
+        "phase_3_barrel_backs": ["tp @s -0.5 201.3 2438 facing -0.5 205.2 2420"],
+        "phase_3_automation_joins": automation_joins(),
+    }
+    for name, commands in phase_3_automation_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {

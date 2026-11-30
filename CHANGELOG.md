@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.22.0-dev
+
+- Added forged hopper walls, a clear interior, an open iron rim and a matching inventory sprite.
+- Added oak barrels with closed and open lids and matching stave and underside textures.
+- Added all six crafter faces and distinct idle, triggered and crafting indicators.
+- Added showcase views for hopper transfers and locking, powered crafting, and open and closed barrels.
+
 ## 0.21.0-dev
 
 - Added round dispenser nozzles and rectangular dropper chutes for both horizontal and vertical outlets.

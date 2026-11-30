@@ -556,6 +556,54 @@
     "source_sha256": "62808d02e8aee4833081961a3e5fcd3733adf442189be94e5b50ad98924401a8",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/barrel_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "19b0abe8d5416b1f33e2bdf91152b8eeb29205d0fb999dc01069c6e933e5c7b3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (barrel_bottom)",
+    "source_sha256": "785b9dfac69894db5230dcf6c941b6fa8109a97e6d2090673a24e215dded3f95",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/barrel_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7568563d9addc0355eefd807f4012836f5d98036c1f626cc57762081e1c95a3d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (barrel_side)",
+    "source_sha256": "48aa7b49bff2ab385e0c4d10ec4c420c7a072506e6ef9f30c28343349fcb0d54",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/barrel_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c5dbb6c053375dc2dc5ebf4fc77298947cb4cde169c910645155a1a6a8e5bb8f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (barrel_top)",
+    "source_sha256": "854cc09eefa699b8c42c6bcebcf0145658de7857b11bfb81cb2499e8a3f50c40",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/barrel_top_open.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "de5c14864868f985318cd99bea1407b92c6229208e26643b4718dae3a4f65655",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (barrel_top, barrel_top_open)",
+    "source_sha256": "b0d1ecfdb47819004636c873bbc051f25aa2da74ba25ee359d3f5405f7230526",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/basalt_side.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -1376,6 +1424,174 @@
       "stone_bricks_base": "ca36dc960663dbf7e699a272670e34081688206f017a0940c263998ef783c2e5"
     },
     "source_sha256": "361aef273a753540a7c68dbb4b37f7a9c816f3d4c537933635454fe056cc076e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "52535e6db54c5a0a725b7b9ac25e4690e236d5ba00d4881d674baed6c6dafb2b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_bottom)",
+    "source_sha256": "fd9f371e3cb477dfe0a0aa8cd6bb73d6cc848dbbf3802ea99facec0fd2c8f8bc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_east.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "029e6aea74d6ca6e009a23c1e562c84d4a20580e702b79396fa45e4cff9b25d9",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_east)",
+    "source_sha256": "3980f0a110bf35d98728698c96998ca7902fd7134968a08546c6f996f43946f4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_east_crafting.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "eed745b92ec3cf9ef89167cf8e1ff362869294808138f40e5c7a26427232071a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_east)",
+    "source_sha256": "3980f0a110bf35d98728698c96998ca7902fd7134968a08546c6f996f43946f4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_east_triggered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "95bacb5c1f874133d6508f148025090163d0997513b68c4c18053318c9165539",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_east)",
+    "source_sha256": "3980f0a110bf35d98728698c96998ca7902fd7134968a08546c6f996f43946f4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_north.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b50bf5d1b8c02b5fe5146375422eb36819393e045249fabfee6e80f0b7000a9a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_north)",
+    "source_sha256": "d265a258a0ea9ddf2d1064d6c1e48176b3159b2d719d46dbf339495357d8d19b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_north_crafting.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "28f4430f166d65a2f1c98bfb6b5f09752fce0db58b981ccea5a6e3f0ec9b9882",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_north)",
+    "source_sha256": "d265a258a0ea9ddf2d1064d6c1e48176b3159b2d719d46dbf339495357d8d19b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_south.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3356516277cb115735b2d7f4c77e213782996126685e821689b8d4c097ff1862",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_south)",
+    "source_sha256": "595417d08c45a518b657d2049b241edbae31ab05aa7c0b5b22006423156a5e57",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_south_triggered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "083e445c1a88e9f5580ae62e9fc13d4223cf7d8c5cac00b2e88d068d4474f8d8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_south)",
+    "source_sha256": "595417d08c45a518b657d2049b241edbae31ab05aa7c0b5b22006423156a5e57",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "883cfd610e85576bbb374f4587223996af1b6e0d40b10371db098ce030cfeabf",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_top)",
+    "source_sha256": "f6d13997b8b47de57ca062093c3d182c0fe97b38a6bd081c1705f4014e4583a4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_top_crafting.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "482f2685aafcb97c24f4ab0b30c60cd2857093988b1886ba6635e9a1fe59ec15",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_top)",
+    "source_sha256": "f6d13997b8b47de57ca062093c3d182c0fe97b38a6bd081c1705f4014e4583a4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_top_triggered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7cebc129ad1e3c3f6c836022fe17ba569f9db2621136c8b643e515654f534e02",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_top)",
+    "source_sha256": "f6d13997b8b47de57ca062093c3d182c0fe97b38a6bd081c1705f4014e4583a4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_west.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a6030bea74fbc367cf0d838567dab39f5819223bb65edd0b80260563eea9c9e9",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_west)",
+    "source_sha256": "aa164a82cde116fefc15761aed91af59c0918389535437587222a1172c76fa49",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_west_crafting.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ff5cd53244545809b1de3ea262519dbd8907150abd17d290717d7f4c1145bef2",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_west)",
+    "source_sha256": "aa164a82cde116fefc15761aed91af59c0918389535437587222a1172c76fa49",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafter_west_triggered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c095dccee19b63134524d012afd8bce8eae9e3e62e447f961dc2a8e79cf1a002",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafter_west)",
+    "source_sha256": "aa164a82cde116fefc15761aed91af59c0918389535437587222a1172c76fa49",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/crafting_table_front.png": {
@@ -2232,6 +2448,42 @@
     "sha256": "6c8cefce676a895961a3a426c6b59be193fd6e3841f3bc515ab9cf68ed5e8e3c",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "b1603faed6e60f170773206a25cc2ff26f6a3b0cf4eff2e4b02ad0b3f00ba743",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/hopper_inside.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0e832ed5bfeb303cf92452a6e6e9663e693496670b3605666947422b54115f7b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (hopper_inside)",
+    "source_sha256": "67967977dbb69f3b29719a89f78ea22684f23a8325fe2066c6e61c24010b2aaa",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/hopper_outside.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c23d8e7097d7e1a8ddb875951eb0cdf79f77c4135a8d569e62a460d58b8644b7",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (hopper_outside)",
+    "source_sha256": "2069ec70c00ff89a807f1d0857d875b2afdbf3533a019e05697f665e20ccf67d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/hopper_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6e6d8dc94ff5e59974ee79f8c19fbd99d8d53f2b2516d122fda3a897e87d84dc",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (hopper_top)",
+    "source_sha256": "aa27f86e6ba3f9af896a1ecbae86eefefd99c00c74b1e90a7e949b137f920953",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/iron_ore.png": {
@@ -4894,6 +5146,18 @@
     "sha256": "d4bd96c6bb9fffabab7b74669622b328e93df2e61e18cbacf6aa28a5f593c754",
     "source": "OpenAI ImageGen original for gold_ingot",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/hopper.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bb45b82b49fe698d2bec74ff0d99fc4d790eb7c2af3db8bc4b9f70719769d3c2",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (hopper_item)",
+    "source_sha256": "3217910b605eddb094fb4b6391ee06e16e1b6a1f38174b08b233233b8969d5e4",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/iron_ingot.png": {
     "automated_validation": "passed",
