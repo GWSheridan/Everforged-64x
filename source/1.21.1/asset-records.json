@@ -1284,6 +1284,42 @@
     "source_sha256": "361aef273a753540a7c68dbb4b37f7a9c816f3d4c537933635454fe056cc076e",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/crafting_table_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a7aecb3bb534e062de2b433d32f79ca70c856be5ac9f5a6f10cfa73a17943422",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafting_table_front)",
+    "source_sha256": "c33a61779e4281686d3dce164029c29e31e6bd0600e7f3bcc45f83a11e268009",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafting_table_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1e73a9baea74c8f93e3435667879e35d526442641ed564523339455acecb85fc",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafting_table_side)",
+    "source_sha256": "c340d9281c2d36ddfaca1faaca03dc1e653f4b9d08c1b54f70f611d545c932df",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/crafting_table_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bbbc08c589153ea1889108ff283f626729125600219bd21638971f842a36204f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crafting_table_top)",
+    "source_sha256": "dbcd34e40db9e6c1c6f58d3300effa9bc41cedbce40f3c30d710f35a40012985",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/crimson_fungus.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
@@ -1890,6 +1926,54 @@
     "sha256": "694e29e9c299e4380866bf0d3de007a59747534fd6750fad15cfc4a2eaddd6a7",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "cf7e169b3e75edb28b8e5a21abb325df0606a8c7c0611d063b7b33d7630e07c5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/furnace_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9b350c8d805c2045cb062adfba4b5b1546941517b9bab6059aac8aed6dc2a19a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (furnace_front)",
+    "source_sha256": "58dbd01c554f1598cd88ab120f16a4b84b9edd9d62219377a6b1221d9888235e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/furnace_front_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f686deff1a1b1f3c57e2baf5e893937a19860b0abb49fdefcf0253cceec0aa1c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (furnace_front, furnace_fire)",
+    "source_sha256": "f4f6d760f8ecba6c60c42e764b9c138b485876c1adae6c7e97bd43369a4b08b7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/furnace_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "54a827e0bc35eddbbde05e29a5461570a3a1a8f167ab9b918245070d74fa1a3d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (furnace_side)",
+    "source_sha256": "f8b228fee85c76f953c5074ea3c3e2d7862e245f055804f82b12ba4b31eddf63",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/furnace_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "d46f11290557b4cc71e29a9aeb25ce338b04261c694afb0fac8b906025c94a11",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (furnace_top)",
+    "source_sha256": "b0908dcea790bbc5fd1a4f0c0972b7f2ec00b786d49f0b7ddbd555fe74200ab7",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/gilded_blackstone.png": {
@@ -2568,6 +2652,66 @@
     "seamless": true,
     "sha256": "71e7e902504061b0f3de38dac1233cf088c28864370b4f5606465eeba3bab428",
     "source": "OpenAI ImageGen original for oak_planks with final palette grading",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/observer_back.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9844eee47e05a7102d597d4b7d167e24a95b56fd5efb53d464234be388b02f7c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (observer_back)",
+    "source_sha256": "2041fbd3dc12cb2834b0c2c9ad3f91beeb6a8d9c8a7cb60c66eaaf28e0238e7a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/observer_back_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bdf766fbecdd005ac714be84ae714154c8f191ad5495ef1bc623e253a34d7483",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (observer_back)",
+    "source_sha256": "2041fbd3dc12cb2834b0c2c9ad3f91beeb6a8d9c8a7cb60c66eaaf28e0238e7a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/observer_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7599b2808f98a3ea984d5e4ce5e6d1360127abd5f1a9efd57ad47c9988b1cf0e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (observer_front)",
+    "source_sha256": "00b1da289cb1af8ad1b262e56990c91c2c8a0019c79508c0b60affe7ed602a39",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/observer_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ed22e4f405af1bd7a382b011ca99ea25bc17876ca700e64efca69f5ba91d8a0f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (observer_side)",
+    "source_sha256": "b7082b02c1cb6e5af9180b032f4f0e881d8b76d7d0984c1ee90d1da83fca7bb1",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/observer_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7f53f8e5077519ada9a8c755eb63daa4e4ddce585db3876789aa0bdf14399c53",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (observer_top)",
+    "source_sha256": "900fa9b0727e5edfd3dfdecdf0e5b11e2eb898b31cfda54d6a3e19e6659be83c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/obsidian.png": {
@@ -3311,6 +3455,42 @@
     "sha256": "673326769bfb9cc357684c07a8d69e8e3963e3c31f3df9fce7206ddbd26f24ba",
     "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
     "source_sha256": "449e636a8df730599e9ea631e1a125f33dd57156b2a088183a654273e5d0bfed",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/redstone_dust_dot.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "68608f577e9fb68bd1a87670ea70eef5f0783296cbd17a3835a04bf9be564f11",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (redstone_dust_dot)",
+    "source_sha256": "2f0896af734370572904a5f7973e01e86f0cb26c9e198c600ce53f633ce09237",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/redstone_dust_line0.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e8a63fdc487119eac6c171eb8f97ed785449c9ae22093ea84af2f30f4dbb231e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (redstone_dust_line)",
+    "source_sha256": "e99dbdb5417cbcea5a9a202f2d876da7c10c1bc1c3d995ecb1c7985b17bf1641",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/redstone_dust_line1.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "dcd4f201d6ef4e9650b89d67bc6a8d31991b52272303df188ce1b921fd1b3fc3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (redstone_dust_line)",
+    "source_sha256": "e99dbdb5417cbcea5a9a202f2d876da7c10c1bc1c3d995ecb1c7985b17bf1641",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/redstone_ore.png": {
@@ -4459,6 +4639,18 @@
     "sha256": "85d2beabd6c6bcedba840e01f96b19466e3d8810c8018efa9176cd8274084d2e",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "217ad3f1e2b2d59b693c5850941e72c46719ed04363ecb9148ffa7a89e0f84f4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/redstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0dde24c554fb6a5ce84725b525ff0c2f0e095155f850cc65ea685694debb9872",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (redstone_item)",
+    "source_sha256": "d23d488d0eefacfca4ddc85d7b8d4c9c449470e179724d1822616ea805926f5a",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/weathered_copper_door.png": {

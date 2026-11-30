@@ -1460,6 +1460,80 @@ def dripstone_joins():
     ]
 
 
+
+def workstation_gallery():
+    commands = [
+        "fill -15 201 1770 15 201 1803 minecraft:polished_andesite",
+        "fill -11 202 1788 -7 202 1793 minecraft:crafting_table",
+        "fill -5 202 1790 -4 202 1791 minecraft:crafting_table",
+        "setblock 0 202 1791 minecraft:furnace[facing=north]",
+        "setblock 2 202 1791 minecraft:furnace[facing=north]",
+        "setblock 5 202 1791 minecraft:furnace[facing=east]",
+        "setblock 8 202 1791 minecraft:furnace[facing=south]",
+        "setblock 11 202 1791 minecraft:furnace[facing=west]",
+        'data merge block 2 202 1791 {BurnTime:0s,CookTime:0s,CookTimeTotal:200s,Items:[{Slot:0b,id:"minecraft:raw_iron",count:3},{Slot:1b,id:"minecraft:coal",count:1}]}',
+        "tp @s 0.5 206.3 1779.5 facing 0.5 203 1792.5",
+    ]
+    return commands
+
+
+def workstation_faces():
+    return [
+        "fill -13 201 1806 13 201 1830 minecraft:polished_andesite",
+        "setblock -3 206 1820 minecraft:crafting_table",
+        "setblock 0 206 1820 minecraft:furnace[facing=north]",
+        "setblock 3 206 1820 minecraft:observer[facing=north]",
+        "tp @s -5 201.8 1812.5 facing 1.4 205.2 1821",
+    ]
+
+
+def workstation_joins():
+    return [
+        "fill -13 201 1833 13 201 1857 minecraft:polished_andesite",
+        "fill -11 202 1837 -1 202 1855 minecraft:furnace[facing=east]",
+        "fill -11 203 1855 -1 208 1855 minecraft:furnace[facing=east]",
+        "fill 1 202 1837 11 202 1855 minecraft:observer[facing=east]",
+        "fill 1 203 1855 11 208 1855 minecraft:observer[facing=east]",
+        "tp @s 0.5 207.7 1838.5 facing 0.5 204.8 1852.5",
+    ]
+
+
+def observer_inputs(block):
+    positions = ((-10, 203, 1868), (-7, 203, 1870), (-3, 203, 1869),
+                 (-2, 203, 1869), (2, 204, 1869), (5, 202, 1869))
+    return [f"setblock {x} {y} {z} minecraft:{block}" for x, y, z in positions]
+
+
+def redstone_gallery():
+    commands = [
+        "fill -16 201 1858 16 201 1889 minecraft:smooth_stone",
+        "fill -11 202 1863 10 204 1881 minecraft:air",
+    ]
+    for x, facing in ((-10, "north"), (-7, "south"), (-4, "east"), (-1, "west"), (2, "up"), (5, "down")):
+        commands.append(f"setblock {x} 203 1865 minecraft:observer[facing={facing}]")
+        commands.append(f"setblock {x} 203 1869 minecraft:observer[facing={facing}]")
+    commands.extend([
+        "setblock 9 202 1864 minecraft:observer[facing=north]",
+        "setblock 9 202 1863 minecraft:air",
+        "setblock 9 202 1865 minecraft:redstone_wire",
+        "setblock 9 202 1866 minecraft:redstone_wire",
+        "fill -10 202 1874 -3 202 1874 minecraft:redstone_wire",
+        "fill 3 202 1874 10 202 1874 minecraft:redstone_wire",
+        "fill -6 202 1875 -6 202 1878 minecraft:redstone_wire",
+        "fill -4 202 1871 -4 202 1873 minecraft:redstone_wire",
+        "setblock -6 202 1879 minecraft:smooth_stone",
+        "setblock -6 202 1880 minecraft:smooth_stone",
+        "setblock -6 203 1879 minecraft:redstone_wire",
+        "setblock -6 203 1880 minecraft:redstone_wire",
+        "fill -6 202 1881 -6 203 1881 minecraft:smooth_stone",
+        "setblock -6 204 1881 minecraft:redstone_wire",
+        "setblock -11 202 1874 minecraft:redstone_block",
+        "setblock 0 202 1874 minecraft:redstone_wire[north=none,east=none,south=none,west=none,power=0]",
+        "tp @s 0.5 207 1860.5 facing -1.5 203.1 1868",
+    ])
+    return commands
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -1709,6 +1783,29 @@ def main():
         "phase_2_dripstone_joins": dripstone_joins(),
     }
     for name, commands in dripstone_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_views = {
+        "phase_3_workstations_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 1779.5",
+        ],
+        "phase_3_workstations": workstation_gallery(),
+        "phase_3_furnace_fronts": ["tp @s 2.5 202.2 1785.5 facing 2.5 202.2 1791.5"],
+        "phase_3_workstation_faces": workstation_faces(),
+        "phase_3_workstation_tops": ["tp @s 5 209 1827.5 facing -1.5 206.5 1820.5"],
+        "phase_3_workstation_joins": workstation_joins(),
+        "phase_3_redstone_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 217 1870.5",
+        ],
+        "phase_3_redstone": redstone_gallery(),
+        "phase_3_observer_outputs": ["tp @s -2 206 1875.5 facing -2 203.4 1868.5"],
+        "phase_3_observer_trigger": observer_inputs("gold_block"),
+        "phase_3_redstone_wire": ["tp @s -0.5 207.4 1879 facing -0.5 202 1874.5"],
+        "phase_3_redstone_rise": ["tp @s -9.8 204 1876.5 facing -5.5 203 1879.6"],
+    }
+    for name, commands in phase_3_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.19.0-dev
+
+- Started Phase 3 with carved oak crafting tables and stone furnaces.
+- Added a lit furnace front with ember artwork and observers with distinct sensor and signal faces.
+- Added connected redstone dust paths, junctions, isolated dots and a matching inventory sprite.
+- Added showcase views for repeated faces, live smelting, observer outputs and redstone wiring.
+
 ## 0.18.0-dev
 
 - Added a seamless dripstone block texture for all six faces.

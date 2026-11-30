@@ -59,6 +59,10 @@ Run `/function everforged:phase_2_lush_cave_enter`, then `phase_2_lush_cave` for
 
 Run `/function everforged:phase_2_dripstone_enter` and then `phase_2_dripstone_cave` to open the cave showcase. Use `phase_2_dripstone_formations` to inspect rising, hanging and merged columns. Build the pool with `phase_2_dripleaf_gallery`, then use `phase_2_dripleaf_tilts` and `phase_2_dripleaf_small` for closer views. Use `phase_2_dripstone_faces`, `phase_2_dripstone_top` and `phase_2_dripstone_joins` for the cube and repeated wall and floor surfaces.
 
+Run `/function everforged:phase_3_workstations_enter`, then `phase_3_workstations` to build the crafting tables and start the fueled furnace. Use `phase_3_furnace_fronts` for the lit and unlit fireboxes, `phase_3_workstation_faces` and `phase_3_workstation_tops` for the six faces, and `phase_3_workstation_joins` for the repeated walls and floors.
+
+Run `/function everforged:phase_3_redstone_enter` and then `phase_3_redstone` to build the observer and wiring gallery. Use `phase_3_observer_outputs` to inspect signal indicators and run `phase_3_observer_trigger` to pulse the six demonstration observers. Use `phase_3_redstone_wire` for powered and unpowered lines and their junctions, and `phase_3_redstone_rise` for vertical dust. Change the block north of the separate observer at `9 202 1864` to trigger a pulse in its output line.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console
