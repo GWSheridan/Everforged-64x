@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.26.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review of bookshelf and lectern faces, undersides, adjoining surfaces and all four orientations. A player filled all six chiseled bookshelf slots, verified the comparator signals, read three lectern pages and retrieved the written book. Ordinary bookshelves enabled a level-30 enchantment offer. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.27.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review of note block and jukebox faces, undersides and joins, five disc sprites and the pitch-tinted note particle. Tuning and redstone produced harp and bass notes. Each of the five records played and ejected with the expected comparator output and audio cleanup. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

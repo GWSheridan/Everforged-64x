@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.27.0-dev
+
+- Added carved oak note blocks and a pitch-tinted note particle.
+- Added oak-and-brass jukebox cases and a recessed record slot.
+- Added distinct inventory artwork for 13, Cat, Blocks, Chirp and Far.
+- Added showcase fixtures for exposed faces, adjacent music blocks, disc sprites, playback and redstone.
+
 ## 0.26.0-dev
 
 - Added oak bookshelves with two rows of leatherbound volumes.

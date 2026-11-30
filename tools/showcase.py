@@ -2069,6 +2069,62 @@ def library_use() -> list[str]:
     return commands + ["tp @s 2.5 207.2 3146 facing 2.5 202 3150"]
 
 
+MUSIC_DISCS = ("13", "cat", "blocks", "chirp", "far")
+
+
+def music_faces() -> list[str]:
+    return [
+        "fill -10 201 3198 10 201 3213 minecraft:smooth_stone",
+        "setblock -2 205 3207 minecraft:note_block[note=12]",
+        "setblock 2 205 3207 minecraft:jukebox",
+        "tp @s 0.5 207.5 3202.8 facing 0.5 205.55 3207.5",
+    ]
+
+
+def music_joins() -> list[str]:
+    return [
+        "fill -12 201 3217 12 201 3237 minecraft:smooth_stone",
+        "fill -10 202 3233 -3 204 3233 minecraft:note_block",
+        "fill 3 202 3233 10 204 3233 minecraft:jukebox",
+        "fill -10 202 3227 -3 202 3230 minecraft:note_block",
+        "fill 3 202 3227 10 202 3230 minecraft:jukebox",
+        "tp @s 0.5 210.3 3217.1 facing 0.5 203 3229.5",
+    ]
+
+
+def music_disc_gallery() -> list[str]:
+    commands = [
+        "fill -10 203 3253 10 206 3253 minecraft:smooth_stone",
+        "execute positioned 0.5 205 3252.25 run kill @e[type=minecraft:item_display,tag=EverforgedMusicDisc,distance=..12]",
+    ]
+    for x, disc in zip((-6, -3, 0, 3, 6), MUSIC_DISCS):
+        commands.append(
+            f'summon minecraft:item_display {x + 0.5} 205 3252.25 '
+            f'{{Tags:["EverforgedMusicDisc"],billboard:"center",item_display:"fixed",'
+            f'item:{{id:"minecraft:music_disc_{disc}",count:1}},'
+            'transformation:{translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],'
+            'scale:[2.3f,2.3f,2.3f],right_rotation:[0f,0f,0f,1f]}}'
+        )
+    return commands + ["tp @s 0.5 204.5 3244.2 facing 0.5 205 3252.25"]
+
+
+def music_use() -> list[str]:
+    return [
+        "fill -12 201 3263 12 201 3280 minecraft:smooth_stone",
+        "setblock -6 201 3270 minecraft:dirt",
+        "setblock 0 201 3270 minecraft:oak_planks",
+        "setblock -6 202 3270 minecraft:note_block[instrument=harp,note=0,powered=false]",
+        "setblock 0 202 3270 minecraft:note_block[instrument=bass,note=12,powered=false]",
+        "setblock 0 202 3271 minecraft:air",
+        "setblock 6 202 3270 minecraft:air",
+        "setblock 6 202 3270 minecraft:jukebox",
+        "setblock 6 202 3271 minecraft:comparator[facing=north]",
+        "setblock 6 202 3272 minecraft:redstone_wire",
+        "setblock 7 202 3270 minecraft:redstone_wire",
+        "tp @s 0.5 208.2 3264 facing 0.5 202.5 3270.5",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2511,6 +2567,24 @@ def main():
         "phase_3_library_use": library_use(),
     }
     for name, commands in phase_3_library_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_music_views = {
+        "phase_3_music_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3207.5",
+        ],
+        "phase_3_music_faces": music_faces(),
+        "phase_3_music_undersides": ["tp @s 0.5 201.5 3212.9 facing 0.5 205.1 3207.5"],
+        "phase_3_music_joins": music_joins(),
+        "phase_3_music_discs": music_disc_gallery(),
+        "phase_3_music_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3270.5",
+        ],
+        "phase_3_music_use": music_use(),
+    }
+    for name, commands in phase_3_music_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

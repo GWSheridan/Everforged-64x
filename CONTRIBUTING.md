@@ -91,6 +91,8 @@ Run `/function everforged:phase_3_alchemy_use_enter` and `phase_3_alchemy_use` t
 
 Run `/function everforged:phase_3_library_enter`, then `phase_3_library_faces`, `phase_3_library_undersides`, `phase_3_library_facings`, and `phase_3_library_joins` to inspect the bookshelves and lecterns. Run `/function everforged:phase_3_library_use_enter`, then `phase_3_library_use` for book storage, reading, comparator output, and the enchanting setup in a disposable world.
 
+Run `/function everforged:phase_3_music_enter`, then `phase_3_music_faces`, `phase_3_music_undersides`, `phase_3_music_joins`, and `phase_3_music_discs` to inspect the music blocks and record sprites. Run `/function everforged:phase_3_music_use_enter`, then `phase_3_music_use` to set up the tuned note blocks and the jukebox with a comparator in a disposable world.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

@@ -2787,6 +2787,30 @@
     "source": "OpenAI ImageGen original iron inclusions on Everforged stone artwork",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/jukebox_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "8881107a655583ecf6ca1b934c09ab20d09ef6741a94d2959231ab3e588e1157",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (jukebox_side)",
+    "source_sha256": "8c608208a0c45936cb364a71e0211eaeee382aa1fd0bc3946234e047f52f69bc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/jukebox_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "e5ec2b0d16233a1a197111c7082c934bedcbfac08eaf3b2a5486b35c1cbdab47",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (jukebox_top)",
+    "source_sha256": "4585f0dc96bf9165dae6cdf71f2a02a9afbb6f8cd20fc674e28e4ee959d599c7",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/jungle_leaves.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.4.0-dev, vanilla Fancy display and native screenshots",
@@ -3388,6 +3412,18 @@
     "seamless": true,
     "sha256": "9fc918942ce08da1b51a8ff87f06c8b5ecf7d3d452ebcda8af93bdb705f08ee4",
     "source": "OpenAI ImageGen original for netherrack",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/note_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "96ed0747a1dbea0ebd0b602215bcd7c7d9f9ce8ee1425d1d144be3b3b83c9062",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (note_block)",
+    "source_sha256": "d66bb51d5964112b48e263a457ff9b4650d9543032ae1b5352b09df9542d76b9",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/oak_leaves.png": {
@@ -5709,6 +5745,66 @@
     "source_sha256": "df10e0491c666309f8e14bb663d25efec786df2c0d9efd4e5ed5d2772b786e39",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/music_disc_13.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ed03c2312c925a868d3f8929470528868f2ea3e5582a93d808f7286407431712",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_13)",
+    "source_sha256": "d99f6131b4d6d17e23864ad6d5f6fea9e1019159f91c54975f3ad43bca1a40a4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_blocks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2052ebe13e778730f22b59d3f707dd5b35e5da63526264ce0a178832ff078198",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_blocks)",
+    "source_sha256": "a735e5e9073d8a02b0470b33ac858f588f0e8f19e070190bf0d978b373520b08",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_cat.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "da0d07c77c758be7fbef22190cb2bc76dee446e44ac477ebe8d1b6a4be044063",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_cat)",
+    "source_sha256": "16af7295a8eead8ac7974f87079f381770cc4778b0a81992f85394a81fd893d3",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_chirp.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "897a3ad69211a25a36a0479b0d330836ed17c44b796c350148001076f6c17fc0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_chirp)",
+    "source_sha256": "bb80fe6216b24fa3d494a60398e1e288dbfda2153966fe890849bbb04519a6c0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/music_disc_far.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "edb27b4799d25b01a114b7e29c4817c04dbf0e0e0aafa6bc9b7dcea7c5f78ad2",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (music_disc_far)",
+    "source_sha256": "b913e4f6532f1849dd2b2df5aa1427b4b52f493d47bfd459dc1f066c46a2b3ed",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/nether_sprouts.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.10.0-dev, in-Nether Fancy review of both biomes, paired animated stem captures, Nether sprouts and adjoining surfaces",
@@ -5803,6 +5899,18 @@
     "sha256": "673ef3f77aa89a4c891b7674aa4801fd521cb43d24b20f2aa7997a8d1f9c577b",
     "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
     "source_sha256": "eb4db1438c6d6384e2557dd920ce90a97d4badf99f6d53e9623def2fb43670ec",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/particle/note.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.27.0-dev, Fancy graphics. Reviewed all exposed faces and joins, five disc sprites and the pitch-tinted note particle. Tuned the harp by hand and triggered bass with redstone. Played and ejected all five records with active client audio, verified comparator levels 1 through 5 and checked that the audio and redstone output stopped on ejection.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8b2ae5b3f2717b5cc93a0c7ed3dd04b24f07dfc74f029082085a15053ff39fd8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (note)",
+    "source_sha256": "798c15cafd9839df408e2e22d0f7fd4cf5fb855c512fade2926ee8498dbd2e85",
     "stage": "in_game_tested"
   },
   "icons/pbr.png": {
