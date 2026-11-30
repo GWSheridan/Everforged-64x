@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.20.0-dev
+
+- Evened out the shading on furnace sides so dark bands no longer repeat across stacked rows.
+- Added blast furnace and smoker artwork with animated fireboxes and fully textured tops, sides and undersides.
+- Added repeaters, comparators and redstone torches with matching powered states and item sprites.
+- Added bedrock artwork, which also covers the native side-lock bar on repeaters.
+- Added showcase views for both furnace variants, repeater timing and locks, comparator outputs and standing and wall torches.
+
 ## 0.19.0-dev
 
 - Started Phase 3 with carved oak crafting tables and stone furnaces.

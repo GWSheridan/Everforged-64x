@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.19.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review of adjoining crafting tables, all six solid face directions, repeated furnace and observer surfaces, lit and unlit furnace fronts, all six observer orientations, and redstone dust lines, dot, junctions and vertical climbs. Minecraft verified smelted iron, native observer pulses and reset, and the held redstone sprite. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.20.0-dev ZIPs loaded. Standard received an in-world Fancy review of the corrected stacked furnace sides, exposed blast furnace and smoker faces, animated fireboxes, repeater timing and side locks, both comparator modes, lit and unlit standing and wall torches, and both relay sprites. The blast furnace and smoker produced their intended outputs and the comparator circuits emitted strengths 15 and 1. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

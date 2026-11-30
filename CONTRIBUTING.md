@@ -63,6 +63,10 @@ Run `/function everforged:phase_3_workstations_enter`, then `phase_3_workstation
 
 Run `/function everforged:phase_3_redstone_enter` and then `phase_3_redstone` to build the observer and wiring gallery. Use `phase_3_observer_outputs` to inspect signal indicators and run `phase_3_observer_trigger` to pulse the six demonstration observers. Use `phase_3_redstone_wire` for powered and unpowered lines and their junctions, and `phase_3_redstone_rise` for vertical dust. Change the block north of the separate observer at `9 202 1864` to trigger a pulse in its output line.
 
+Run `/function everforged:phase_3_furnace_variants_enter`, then `phase_3_furnace_variants` for active and inactive blast furnaces and smokers. Use `phase_3_furnace_variant_faces` and `phase_3_furnace_variant_tops` for exposed faces. Use `phase_3_furnace_variant_joins` to compare the three stacked furnace surfaces and their tiled floors.
+
+Run `/function everforged:phase_3_relay_enter`, then `phase_3_repeaters` to compare the four delay settings and both power states. Use `phase_3_repeater_locks` to activate both side-lock circuits. Use `phase_3_comparators` for compare and subtract, then `phase_3_redstone_torches` for lit and unlit standing and wall torches.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

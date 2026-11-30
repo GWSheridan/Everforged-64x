@@ -574,6 +574,18 @@
     "source": "OpenAI ImageGen original for basalt_top",
     "stage": "automated_validation_passed"
   },
+  "assets/minecraft/textures/block/bedrock.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "59e27b0cf875f16eb34cabd0a9873fc560a4c4df11e2ccea459170176751e23d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (bedrock)",
+    "source_sha256": "e0511f8b137b5d444069b5896f4bf63acc526517cf33423322427430a7e73fbc",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/big_dripleaf_side.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
@@ -704,6 +716,64 @@
     "sha256": "feb26c6422dfdb4c7bfd6f741d1b895c154e0aad0c9d7a71db5ad4b22b1f0759",
     "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
     "source_sha256": "8b54be8cd2d1fd10a7aefa68227bba1998154fa765c9b1963e8f6ec44f1695c6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/blast_furnace_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "36551ef93ba355a1eee7d08655124ad2f1504b14b2df95ce717dc172498e253a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (blast_furnace_front)",
+    "source_sha256": "afd08c307d932eda55d71e3720c49c441cc6eac6f076dee6235ea4e6b95291ad",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/blast_furnace_front_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "32c8af720b462b48f08af98edc11f8d28b622617fb6112b1ae109ae835596738",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (blast_furnace_front, blast_furnace_embers)",
+    "source_sha256": "52d5a5aa7f281393299bd569b643c1a4217ec23793c10eb54e6804da78d65cd9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/blast_furnace_front_on.png.mcmeta": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "a1e81ad7f18bcff07c05550cbef39e51603c8985e5f97707f4629b726aa51e8a",
+    "source": "Everforged animation metadata preserving the native frame count and timing",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/blast_furnace_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5a7ccaedd45fff02241472baa7e9ccb2784852d8156df4894ca2dbb64d3dd12f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (blast_furnace_side)",
+    "source_sha256": "450bad82b5a0e73794c5792a939dc3a9d668e49b586f8dff986f751c5dd003c6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/blast_furnace_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "0985c3ef8f0b5b6cce5287e8d266c707c42d7d20e6b226794b09d29e0febf5b4",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (blast_furnace_top)",
+    "source_sha256": "05781957f74c5f8f039bd5c8402c47aa9da6deae08e4223aa7065d7d328bb5cb",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/bricks.png": {
@@ -1110,6 +1180,30 @@
       "cocoa_stem": "c3eefb78f5ed9d9c5098e8c4db15ac4a5440d44bce65fad3659b97ff90b66153"
     },
     "source_sha256": "e27966b667cf4121f2efeaf2ab9e49e448e25e894df0bbabf3f8019f236e5e9c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/comparator.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0048581977353d2cfbd50fa33c671c3209acf7de85d56be7a65edf404afcd5ea",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (comparator)",
+    "source_sha256": "9a149e83c6a1d47500c0b58e3398ff8238c0fd7d79390a325979d8c7d46617db",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/comparator_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ff785d96e876c63d42715b6874b13f558e8b1d13085a6acb62ac84a435cfe3cc",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (comparator)",
+    "source_sha256": "9a149e83c6a1d47500c0b58e3398ff8238c0fd7d79390a325979d8c7d46617db",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/copper_block.png": {
@@ -1954,13 +2048,13 @@
   },
   "assets/minecraft/textures/block/furnace_side.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": true,
-    "sha256": "54a827e0bc35eddbbde05e29a5461570a3a1a8f167ab9b918245070d74fa1a3d",
-    "source": "Original OpenAI ImageGen Phase 3 artwork (furnace_side)",
+    "sha256": "4dec86532a4fc09c1020c9da8347a0e8446478788c2c4cf988195b2713650a7f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (furnace_side); broad side shading levelled using the original PNG",
     "source_sha256": "f8b228fee85c76f953c5074ea3c3e2d7862e245f055804f82b12ba4b31eddf63",
     "stage": "in_game_tested"
   },
@@ -3504,6 +3598,54 @@
     "source": "OpenAI ImageGen original redstone inclusions on Everforged stone artwork",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/redstone_torch.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5ebad881464f54b16c5c9a4c0cc4c0349418ef0cbb8fb89f27d725525a1f45cc",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (redstone_torch)",
+    "source_sha256": "d6d30c59b91e8b34e8387e3f950441c1bf41d057cf222e607dfa526956890cc2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/redstone_torch_off.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7af1598e49a801711557d173fa7ca1eef407c73d860635409612499a95295e6d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (redstone_torch_off)",
+    "source_sha256": "3bc4e395d166a9e3322c6d3ef917db7b12aca52210e08e91c9cfe7e8cc381325",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/repeater.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "76eb3bc898264f877d9e9629412044c1cbe18aa5e88ec50c7981075c7f5eb331",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (repeater)",
+    "source_sha256": "0091c96e2702e7cb692214390acb014041b713d21b43a6fd640c756082a11f6b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/repeater_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b2401547a29a77638633efcd18f8fc91f4abb8b4cf86ecdff3c2cac04b8ebb44",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (repeater)",
+    "source_sha256": "0091c96e2702e7cb692214390acb014041b713d21b43a6fd640c756082a11f6b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/rooted_dirt.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -3669,6 +3811,76 @@
     "sha256": "5b63ea080f12ca4dbdcff9bece2f48968842f671325cfc5b8dce8b5d54c29900",
     "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (small_dripleaf_top)",
     "source_sha256": "1d34419786d7438eea1dfcb442a516f3d7bfd0ccc6b112e379d6bb055ed23f2c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smoker_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4dc444102e2c1383cbb54158d35fb8696c27ef783a0612d111f0c2bc0808ff6d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (smoker_bottom)",
+    "source_sha256": "5ca4fc79ebafb34aaebbd9a4a0e03bb6e07d41bdc31e54fff6b87794ba68874e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smoker_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "da3b243d724a9145ac0970c2e03ece7959be7bfe5497df8ef4323f9e826b9a48",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (smoker_front)",
+    "source_sha256": "16bf5101bdf7a24936ec3642a9639fd0d96158dbf6d6927c466f65e5cc127e53",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smoker_front_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1fdf23d3356f85b3b2352a5de9728cc8313136828076f97340ed479208c864db",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (smoker_front, smoker_embers)",
+    "source_sha256": "e2a2c7fdb5e6a9f94997ef3651fe6ac0fe1e15d53de8a0cad17eda38329321aa",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smoker_front_on.png.mcmeta": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "e4b5cce019fc5a41d76dd2a70b5ab4ee447468b92b699c211a2dc85ab5a94bce",
+    "source": "Everforged animation metadata preserving the native frame count and timing",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smoker_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ca2c378655de616e7b30953e67eaad5ba2beb5bb8d627f0a100889f6f3fd64f8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (smoker_side)",
+    "source_sha256": "ec2288451c12b5d65e524dd5ad10d865a59a9fdbee9bbbd0d7724a1e8ecdd6ba",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/smoker_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2e344a921c92e4771ad3efe4fbdd09e3bebd21011538edf56496e28dc2621c23",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (smoker_top)",
+    "source_sha256": "722139654b4f1b1808b8eada99f757a16863eff5f7741aff98297b2392ba4848",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/smooth_basalt.png": {
@@ -4512,6 +4724,18 @@
     "source": "OpenAI ImageGen original for coal",
     "stage": "automated_validation_passed"
   },
+  "assets/minecraft/textures/item/comparator.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3dde646aa3deb0b542da5592dd7482fcc2735561fbcb5491766b1cb33d38bcc5",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (comparator_item)",
+    "source_sha256": "57c5d0b403b7ad42f3bc528075e80cfe796d7f7e6a4a94073bb0250df71aafb1",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/copper_door.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
@@ -4651,6 +4875,18 @@
     "sha256": "0dde24c554fb6a5ce84725b525ff0c2f0e095155f850cc65ea685694debb9872",
     "source": "Original OpenAI ImageGen Phase 3 artwork (redstone_item)",
     "source_sha256": "d23d488d0eefacfca4ddc85d7b8d4c9c449470e179724d1822616ea805926f5a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/repeater.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "23b3f012a4775bd941eb836b462753ca0cf9142d5f5ef29cccd36b40f81ddbd8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (repeater_item)",
+    "source_sha256": "13730e9289497802874987ff3fa4704cbe57d1b41efb9d4a23cb70c2d2ede9b7",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/weathered_copper_door.png": {

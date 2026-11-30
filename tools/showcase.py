@@ -1534,6 +1534,103 @@ def redstone_gallery():
     return commands
 
 
+
+def furnace_variants():
+    commands = ["fill -15 201 1894 15 201 1925 minecraft:polished_andesite"]
+    for block, x, ingredient in (("blast_furnace", -6, "raw_iron"), ("smoker", 4, "porkchop")):
+        commands.extend([
+            f"setblock {x} 202 1914 minecraft:{block}[facing=north]",
+            f"setblock {x + 3} 202 1914 minecraft:{block}[facing=north]",
+            f"setblock {x + 1} 202 1918 minecraft:{block}[facing=east]",
+            f"setblock {x + 4} 202 1918 minecraft:{block}[facing=west]",
+            f'data merge block {x} 202 1914 {{BurnTime:0s,CookTime:0s,CookTimeTotal:100s,'
+            f'Items:[{{Slot:0b,id:"minecraft:{ingredient}",count:4}},{{Slot:1b,id:"minecraft:coal",count:1}}]}}',
+        ])
+    commands.append("tp @s 0.5 202.0 1906.5 facing 0.5 202.5 1914.1")
+    return commands
+
+
+def furnace_variant_faces():
+    return [
+        "fill -10 201 1927 10 201 1950 minecraft:polished_andesite",
+        "setblock -2 206 1941 minecraft:blast_furnace[facing=north]",
+        "setblock 2 206 1941 minecraft:smoker[facing=north]",
+        "tp @s -4.3 202.0 1934.5 facing -0.5 204.7 1941.8",
+    ]
+
+
+def furnace_variant_joins():
+    return [
+        "fill -15 201 1952 15 201 1984 minecraft:polished_andesite",
+        "fill -13 202 1954 -6 202 1978 minecraft:furnace[facing=east]",
+        "fill -13 203 1978 -6 209 1978 minecraft:furnace[facing=east]",
+        "fill -3 202 1954 4 202 1978 minecraft:blast_furnace[facing=east]",
+        "fill -3 203 1978 4 209 1978 minecraft:blast_furnace[facing=east]",
+        "fill 7 202 1954 14 202 1978 minecraft:smoker[facing=east]",
+        "fill 7 203 1978 14 209 1978 minecraft:smoker[facing=east]",
+        "tp @s 0.5 207.5 1958.5 facing 0.5 204.5 1977",
+    ]
+
+
+def repeater_gallery():
+    commands = [
+        "fill -16 201 1987 16 201 2048 minecraft:smooth_stone",
+        "fill -15 202 2001 15 205 2042 minecraft:air",
+    ]
+    for delay, x in enumerate((-12, -6, 0, 6), start=1):
+        for z in (2010, 2015):
+            commands.append(f"setblock {x} 202 {z} minecraft:repeater[facing=north,delay={delay}]")
+        commands.append(f"setblock {x} 202 2014 minecraft:redstone_block")
+        commands.append(f"setblock {x} 202 2016 minecraft:redstone_wire")
+    for x in (-9, 2):
+        commands.extend([
+            f"setblock {x} 202 2020 minecraft:repeater[facing=north,delay=2]",
+            f"setblock {x + 1} 202 2020 minecraft:repeater[facing=east]",
+            f"setblock {x} 202 2021 minecraft:redstone_wire",
+        ])
+    commands.extend([
+        "setblock 2 202 2019 minecraft:redstone_block",
+        "tp @s -2.5 205.6 2005.5 facing -2.5 202.6 2013",
+    ])
+    return commands
+
+
+def comparator_gallery():
+    commands = []
+    for x, mode in ((-10, "compare"), (-3, "subtract"), (4, "compare"), (11, "subtract")):
+        commands.extend([
+            f"setblock {x} 202 2028 minecraft:comparator[facing=north,mode={mode}]",
+            f"setblock {x} 202 2029 minecraft:redstone_wire",
+        ])
+        if x < 0:
+            commands.extend([
+                f"setblock {x} 202 2027 minecraft:redstone_block",
+                f"fill {x + 1} 202 2028 {x + 2} 202 2028 minecraft:redstone_wire",
+                f"setblock {x + 3} 202 2028 minecraft:redstone_block",
+            ])
+    commands.append("tp @s 0 206.6 2036.6 facing 0 202.4 2028")
+    return commands
+
+
+def redstone_torch_gallery():
+    return [
+        "setblock -9 202 2038 minecraft:smooth_stone",
+        "setblock -9 203 2038 minecraft:redstone_torch",
+        "setblock -4 202 2038 minecraft:smooth_stone",
+        "setblock -5 202 2038 minecraft:repeater[facing=west]",
+        "setblock -6 202 2038 minecraft:redstone_block",
+        "setblock -4 203 2038 minecraft:redstone_torch",
+        "setblock 4 203 2040 minecraft:smooth_stone",
+        "setblock 4 203 2039 minecraft:redstone_wall_torch[facing=north]",
+        "setblock 9 203 2040 minecraft:smooth_stone",
+        "setblock 10 202 2040 minecraft:smooth_stone",
+        "setblock 10 203 2040 minecraft:repeater[facing=east]",
+        "setblock 11 203 2040 minecraft:redstone_block",
+        "setblock 9 203 2039 minecraft:redstone_wall_torch[facing=north]",
+        "tp @s 0.5 203.4 2031.7 facing 0.5 203.3 2039.5",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -1806,6 +1903,31 @@ def main():
         "phase_3_redstone_rise": ["tp @s -9.8 204 1876.5 facing -5.5 203 1879.6"],
     }
     for name, commands in phase_3_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_detail_views = {
+        "phase_3_furnace_variants_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 1904",
+        ],
+        "phase_3_furnace_variants": furnace_variants(),
+        "phase_3_furnace_variant_faces": furnace_variant_faces(),
+        "phase_3_furnace_variant_tops": ["tp @s 4.1 208.8 1947.5 facing 0.1 205.9 1941.4"],
+        "phase_3_furnace_variant_joins": furnace_variant_joins(),
+        "phase_3_relay_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 2018.5",
+        ],
+        "phase_3_repeaters": repeater_gallery(),
+        "phase_3_repeater_locks": [
+            "setblock -7 202 2020 minecraft:redstone_block",
+            "setblock 4 202 2020 minecraft:redstone_block",
+            "tp @s -2.5 204.6 2025 facing -2.5 202.0 2020",
+        ],
+        "phase_3_comparators": comparator_gallery(),
+        "phase_3_redstone_torches": redstone_torch_gallery(),
+    }
+    for name, commands in phase_3_detail_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
