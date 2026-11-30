@@ -27,6 +27,18 @@
     "source_sha256": "52c2b37ca14ec600d10e4bf600818b99ce9e646ac0331aafd74fe0236b7c3457",
     "stage": "in_game_tested"
   },
+  "assets/everforged/textures/block/azalea_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2bfb4a0ea94c553798ad4d11ac3780e40b2630b228173c9c179646bb226f436c",
+    "source": "Original OpenAI ImageGen azalea art fitted to layered or potted plant geometry",
+    "source_sha256": "e9bfeb0c5562d606b6d60ed7ff02d06155730cbcf59a4cf474230a6ba42dbd4e",
+    "stage": "in_game_tested"
+  },
   "assets/everforged/textures/block/birch_leaves_interior.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -61,6 +73,18 @@
     "sha256": "0d21e48387efe137345c7afb9b9a709fe472e15cd9fd1ea4277444d0eca8e27b",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "9b4346a2bc70aaccdba7ef0e19d619077b883487bf9ad9dc73aee7c008d5076b",
+    "stage": "in_game_tested"
+  },
+  "assets/everforged/textures/block/flowering_azalea_leaves_interior.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f70a400ae9e9922a4dbfaa1016b68878101c5e665a5f571dc4ce2f197ef90963",
+    "source": "Original OpenAI ImageGen azalea art fitted to layered or potted plant geometry",
+    "source_sha256": "7030f1e1382313ba4d918360eb2bc4d8a98b5b8eced7eda4d313bad687268f16",
     "stage": "in_game_tested"
   },
   "assets/everforged/textures/block/jungle_leaves_interior.png": {
@@ -176,6 +200,16 @@
     "source": "Everforged leaf cube with original acacia art on its outer faces and inset foliage planes",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/models/block/azalea_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "1fff064ae4984db668918537aa648fe6458c93321dbb9e15da51b0cd7cf225e6",
+    "source": "Everforged leaf model with the existing three inset foliage planes",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/models/block/birch_leaves.json": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -210,6 +244,16 @@
     ],
     "sha256": "5732299ed936ae69c92ddff65fff5676d9fc91910278007d0ef0d8b27c7930d9",
     "source": "Everforged full outer faces and three double-sided tinted inset foliage planes",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/models/block/flowering_azalea_leaves.json": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "c04b118bff94a5bb3860b454c421c991b46bf143fe8e330de7ccf4470521f059",
+    "source": "Everforged leaf model with the existing three inset foliage planes",
     "stage": "in_game_tested"
   },
   "assets/minecraft/models/block/jungle_leaves.json": {
@@ -352,6 +396,54 @@
     "seamless": true,
     "sha256": "09a24479d040898234d1683720eed81ed1d0cb32fd69e0ccf2942d68fa59cf7c",
     "source": "OpenAI ImageGen original for andesite",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/azalea_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "75ad051a3d2c089f1709772ce3fc4d6c4dc8ee81a59cf5da27f57052b664213e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "e9bfeb0c5562d606b6d60ed7ff02d06155730cbcf59a4cf474230a6ba42dbd4e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/azalea_plant.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ae0f0b22ff05c72750a7123eb21333a9c6f2394d25f0b4e8dda5fb7bf520e752",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "5d9cbd434733604e9e66833c616b95e56e4ac5c1fb2240939a3525089ecd6584",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/azalea_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4873cdb6bde48d60eaafb7f58581bd039fd0b44b59403612a51698dee3322a1e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "a10e2178f59512990e39079040b6adb7f01aed62c2116f7c84d3301ec5a402b6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/azalea_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0d8e66368df24e261b7323e9bb537ef1f85d2b4edc644330a67008a2a55c3df0",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "e960ec9c88b7f1bf3d5ea63f861639e88bbd3c4bfa5809ab6f14e32070c8ed46",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/bamboo_block.png": {
@@ -612,6 +704,54 @@
     "sha256": "a772b70321a90ef895744c0056bb9bb166f2c138ed1a243dca78ce60b520a74a",
     "source": "OpenAI ImageGen original for calcite, finished for a 64x64 tile",
     "source_sha256": "a9572967fbb1aabc09120b7adda3f3146d86554660d8e473871f4532dfd9965e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cave_vines.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cb32fc1a5d9397bc4dfd9d6653b5765150d3dc58b56196fea049b4f5e9eb43de",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "2fd5fab70c9dea65aa0c5dbfac5d0d4bfdd97f1634c51ae99f63c05bc6c5d648",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cave_vines_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7aea88858988d3bd9f1cc29274317c1278f0e565426393fae76e2d6c5252c6ef",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "ceeb1d5c6a50ecc7d42f7c9c5e5728524cc746913e83a9a5610a6840ba590ce4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cave_vines_plant.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "150eda24876c3ae913f2438e7d55e1248224058849293634309ed54d158ef63e",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "dad52beee358c271e68fcb1c269d37cc396eb7f54e75faa8943d2533e05e4668",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cave_vines_plant_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "aae8e93b23fe44d0ff871cc9ec885dd897866a83e89fb54d655718c39a57ef4f",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "432da90ec5a5ac830e3257e60e72843cdc950c577c54b478d8b108a687dc966d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/cherry_leaves.png": {
@@ -1656,6 +1796,42 @@
     "source_sha256": "1709d8864f429cc3e61cefdbd90417a5bde84d13d82ee8f0df5ce07da06d1f3b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/flowering_azalea_leaves.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "82b83699e3b563fdc633736ed3ca0d4ae04594abee7ec1f7cf970c8c5879a310",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "7030f1e1382313ba4d918360eb2bc4d8a98b5b8eced7eda4d313bad687268f16",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/flowering_azalea_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6745cfbf93cae65ba98509e4c00e7ad5405686d347e543f048176199ba781de0",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "8386be3335a950dff3d4052999a97c9b96f9af188edfec278f74f6ed783dbf41",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/flowering_azalea_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "694e29e9c299e4380866bf0d3de007a59747534fd6750fad15cfc4a2eaddd6a7",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "cf7e169b3e75edb28b8e5a21abb325df0606a8c7c0611d063b7b33d7630e07c5",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/gilded_blackstone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
@@ -1758,6 +1934,18 @@
     "seamless": true,
     "sha256": "f4d95fba524c89d8d534f0c31f21cf7edd4a2291f643e536ee927a3d16fbf870",
     "source": "OpenAI ImageGen original for gravel",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/hanging_roots.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6c8cefce676a895961a3a426c6b59be193fd6e3841f3bc515ab9cf68ed5e8e3c",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "b1603faed6e60f170773206a25cc2ff26f6a3b0cf4eff2e4b02ad0b3f00ba743",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/iron_ore.png": {
@@ -2681,6 +2869,78 @@
     "source_sha256": "b162d6fb5ca6b6d9775cfeb7c3cb5869e20521b2df2d9c658bc685f32d6fb9f2",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/potted_azalea_bush_plant.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ffe4fafccc0d8ef00a8f9e0c31f719e1e5c77d7a58f967aa44660ad2f6f38484",
+    "source": "Original OpenAI ImageGen azalea art fitted to layered or potted plant geometry",
+    "source_sha256": "5d9cbd434733604e9e66833c616b95e56e4ac5c1fb2240939a3525089ecd6584",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/potted_azalea_bush_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8c592f00cf19817517876ab93bce88ba8531270025602ec961c9ef625dff6c59",
+    "source": "Original OpenAI ImageGen azalea art fitted to layered or potted plant geometry",
+    "source_sha256": "a10e2178f59512990e39079040b6adb7f01aed62c2116f7c84d3301ec5a402b6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/potted_azalea_bush_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5c7f54291511d72ada4d1e54ae98660ffc1fedd8b979144c83daace34db06eeb",
+    "source": "Original OpenAI ImageGen azalea art fitted to layered or potted plant geometry",
+    "source_sha256": "e960ec9c88b7f1bf3d5ea63f861639e88bbd3c4bfa5809ab6f14e32070c8ed46",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/potted_flowering_azalea_bush_plant.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a55792b17cafffcec9bc884660915cdf44247b941bf484a3c97a644593916dfb",
+    "source": "Original OpenAI ImageGen azalea art fitted to layered or potted plant geometry",
+    "source_sha256": "3c8d95638ed3f3eecfae5ed4ddddd21c26f8809c1f5dfe61f1c02a6a4ebf0391",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/potted_flowering_azalea_bush_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bd5b2f43a60e2699c95a19b57a2e3c3a3c973be1cbc8ab663c2ea38ac931dfb7",
+    "source": "Original OpenAI ImageGen azalea art fitted to layered or potted plant geometry",
+    "source_sha256": "8386be3335a950dff3d4052999a97c9b96f9af188edfec278f74f6ed783dbf41",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/potted_flowering_azalea_bush_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "510e4fbae5cd2fd6a507e81490ef27dba3fc10d650a159b33d220488ed37ebe0",
+    "source": "Original OpenAI ImageGen azalea art fitted to layered or potted plant geometry",
+    "source_sha256": "cf7e169b3e75edb28b8e5a21abb325df0606a8c7c0611d063b7b33d7630e07c5",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/purpur_block.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
@@ -2884,6 +3144,18 @@
     "source": "OpenAI ImageGen original redstone inclusions on Everforged stone artwork",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/rooted_dirt.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "1d4c3e2744d90bd8930218062b5cc22f8706063830b11d6fbfbaed84d1077446",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "3fc1e9f64dcf35c0d7c9b08f350d55e3a6155f15857f7f6c8bf7c4bab04e37c1",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/sand.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -3061,6 +3333,30 @@
     "sha256": "eb527a6017cb070faffbd686345cf8cf8ac5192cea6a3b5d902b347d1aac63d4",
     "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
     "source_sha256": "c8f5cf5c5dc1220ac05bf673d844c4b52ed5cf273609baf16c30b8e469cd3a08",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/spore_blossom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "680733123f5b489178532c6bba077b5b9f05764d85ef39f219e019e698497814",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "fd938b8d712094358e5f205e00a44caea0eec2ac8402943b1fb7ef748fd4e661",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/spore_blossom_base.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cad87b5a395c04c09087d6524ea2a520baa8c6b662bace31d71276b6ed4018c2",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "fef6c6692bf5e5344a4dcbafb81e87bc438944405d731157c03772654e89c5d2",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/spruce_leaves.png": {
@@ -3837,6 +4133,18 @@
     "sha256": "184bb3466bacdc28d552c829d764434629a6d55247497ee4af6ca19ffedaf8e6",
     "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
     "source_sha256": "ed23497c8560cc7a3d5371abbe9c1d6eef7058d3e0c49307f13463e36628d9f4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/glow_berries.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4118de4284a25a561b51140d36fdaebb48e22c5c3945697af67a076c29c48e27",
+    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
+    "source_sha256": "79dc83630d9045c813859f193a5d7902054b8bbf6d72b54d26bf4fa7c566a68f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/gold_ingot.png": {

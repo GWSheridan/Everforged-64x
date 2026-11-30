@@ -1,0 +1,7 @@
+{
+  "parent": "everforged:block/layered_leaves",
+  "textures": {
+    "all": "minecraft:block/azalea_leaves",
+    "interior": "everforged:block/azalea_leaves_interior"
+  }
+}

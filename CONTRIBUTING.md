@@ -55,6 +55,8 @@ Run `/function everforged:phase_2_copper_joinery_enter` followed by `phase_2_cop
 
 Run `/function everforged:phase_2_copper_lighting_enter` and then `phase_2_copper_bulbs` for the four-state lighting gallery. Use `phase_2_copper_bulb_light_rooms` to compare the isolated light sources and `phase_2_copper_bulb_latches` for redstone tests. Use `phase_2_copper_bulb_faces` and `phase_2_copper_bulb_tops` for exposed faces. Use `phase_2_lightning_rod_mounts` and `phase_2_lightning_rod_mounts_back` for all six mounting directions. Build the pedestal with `phase_2_lightning_rod_pedestal` before running `phase_2_lightning_strike` in the disposable world.
 
+Run `/function everforged:phase_2_lush_cave_enter`, then `phase_2_lush_cave` for the planted Lush Caves scene. Use `phase_2_lush_azaleas` for planted and potted azaleas and `phase_2_lush_canopies` and `phase_2_lush_canopy_detail` to compare fullness and interior leaves. Use `phase_2_lush_vines` and `phase_2_lush_blossom_under` for ceiling attachments and `phase_2_lush_rooted_joins` for the adjacent rooted dirt faces.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

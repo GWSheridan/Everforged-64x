@@ -1244,6 +1244,104 @@ def lightning_rod_pedestal():
     ]
 
 
+def lush_cave_gallery():
+    return [
+        "gamerule randomTickSpeed 0",
+        "fillbiome -16 196 1386 16 219 1428 minecraft:lush_caves",
+        "fill -14 201 1386 14 213 1428 minecraft:tuff hollow",
+        "fill -12 201 1397 12 201 1426 minecraft:moss_block",
+        "fill -7 200 1404 -3 200 1408 minecraft:clay",
+        "fill -7 201 1404 -3 201 1408 minecraft:water",
+        "fill 3 211 1408 7 212 1413 minecraft:rooted_dirt",
+        "setblock 4 210 1410 minecraft:hanging_roots",
+        "setblock 6 210 1412 minecraft:hanging_roots",
+        "fill -2 211 1413 2 212 1417 minecraft:moss_block",
+        "setblock 0 210 1415 minecraft:spore_blossom",
+        "fill -9 211 1409 -5 212 1416 minecraft:rooted_dirt",
+        "fill -8 208 1411 -8 210 1411 minecraft:cave_vines_plant[berries=true]",
+        "setblock -8 207 1411 minecraft:cave_vines[berries=true,age=25]",
+        "fill -6 209 1414 -6 210 1414 minecraft:cave_vines_plant[berries=false]",
+        "setblock -6 208 1414 minecraft:cave_vines[berries=true,age=24]",
+        "fill 5 202 1414 9 204 1417 minecraft:azalea_leaves[persistent=true]",
+        "fill 5 203 1415 8 204 1417 minecraft:flowering_azalea_leaves[persistent=true]",
+        "setblock 4 202 1407 minecraft:azalea",
+        "setblock 8 202 1407 minecraft:flowering_azalea",
+        "setblock 0 208 1406 minecraft:light[level=11]",
+        "setblock 7 207 1414 minecraft:light[level=13]",
+        "setblock 0 207 1417 minecraft:light[level=12]",
+        "setblock 6 204 1404 minecraft:light[level=14]",
+        "setblock -5 204 1407 minecraft:light[level=12]",
+        "setblock 2 209 1415 minecraft:light[level=14]",
+        "setblock 2 205 1419 minecraft:light[level=12]",
+        "tp @s 0.5 203 1398.5 facing 0.5 207 1413",
+        "gamemode creative @s",
+    ]
+
+
+def lush_cave_azaleas():
+    commands = [
+        "fill -13 201 1432 13 201 1459 minecraft:polished_tuff",
+        "fill -9 202 1452 9 207 1452 minecraft:tuff_bricks",
+    ]
+    for x, flower in ((-6, "azalea"), (-2, "flowering_azalea")):
+        commands.extend([
+            f"setblock {x} 201 1449 minecraft:rooted_dirt",
+            f"setblock {x} 202 1449 minecraft:{flower}",
+        ])
+    for x, flower in ((2, "azalea"), (6, "flowering_azalea")):
+        commands.extend([
+            f"setblock {x} 202 1449 minecraft:chiseled_tuff",
+            f"setblock {x} 203 1449 minecraft:potted_{flower}_bush",
+        ])
+    commands.append("tp @s 0.5 203 1441.5 facing 0.5 203.2 1449")
+    return commands
+
+
+def lush_cave_canopies():
+    commands = [
+        "fill -14 201 1463 14 201 1497 minecraft:polished_tuff",
+        "fill -10 202 1488 10 209 1488 minecraft:white_concrete",
+    ]
+    for x, block in ((-8, "azalea_leaves"), (4, "flowering_azalea_leaves")):
+        commands.append(f"fill {x} 203 1482 {x + 4} 206 1484 minecraft:{block}[persistent=true]")
+    for x, block in ((-2, "azalea_leaves"), (2, "flowering_azalea_leaves")):
+        commands.append(f"setblock {x} 204 1484 minecraft:{block}[persistent=true]")
+    commands.append("tp @s 0.5 203 1474.5 facing 0.5 204.7 1483")
+    return commands
+
+
+def lush_cave_vines():
+    commands = [
+        "fill -14 201 1500 14 212 1533 minecraft:tuff hollow",
+        "fill -10 208 1519 10 209 1521 minecraft:rooted_dirt",
+        "fill -10 204 1525 10 207 1525 minecraft:calcite",
+    ]
+    for x, body, tip in ((-7, "false", "false"), (-2, "false", "true"),
+                         (3, "true", "false"), (8, "true", "true")):
+        commands.extend([
+            f"fill {x} 204 1520 {x} 207 1520 minecraft:cave_vines_plant[berries={body}]",
+            f"setblock {x} 203 1520 minecraft:cave_vines[berries={tip},age=25]",
+        ])
+    commands.extend([
+        "setblock -8 207 1519 minecraft:hanging_roots",
+        "setblock 9 207 1519 minecraft:hanging_roots",
+        "setblock 0 207 1520 minecraft:spore_blossom",
+        "setblock 0 207 1512 minecraft:light[level=9]",
+        "tp @s 0.5 202 1512.5 facing 0.5 204.5 1520",
+    ])
+    return commands
+
+
+def lush_cave_rooted_joins():
+    return [
+        "fill -13 201 1540 13 201 1569 minecraft:polished_tuff",
+        "fill -9 201 1548 9 201 1563 minecraft:rooted_dirt",
+        "fill -9 202 1563 9 207 1563 minecraft:rooted_dirt",
+        "fill -1 207 1543 1 207 1545 minecraft:barrier",
+        "tp @s 0.5 208 1544.5 facing 0.5 203 1558",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -1462,7 +1560,22 @@ def main():
     }
     for name, commands in trial_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
-    for value in (4, 8, 12, 15):
+    lush_views = {
+        "phase_2_lush_cave_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 1398.5",
+        ],
+        "phase_2_lush_cave": lush_cave_gallery(),
+        "phase_2_lush_azaleas": lush_cave_azaleas(),
+        "phase_2_lush_canopies": lush_cave_canopies(),
+        "phase_2_lush_canopy_detail": ["tp @s 0.5 202 1479.5 facing 0.5 204.4 1484"],
+        "phase_2_lush_vines": lush_cave_vines(),
+        "phase_2_lush_blossom_under": ["tp @s 0.5 202 1519.5 facing 0.5 207.5 1520.5"],
+        "phase_2_lush_rooted_joins": lush_cave_rooted_joins(),
+    }
+    for name, commands in lush_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
             "predicate": {"light": {"light": value}},

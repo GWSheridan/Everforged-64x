@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.17.0-dev
+
+- Added rooted dirt, hanging roots, and ordinary and flowering azalea bushes, including their potted forms.
+- Added fuller azalea leaf faces with foliage inside the block.
+- Added cave vine tips and stems with and without glow berries, plus a matching held berry sprite.
+- Added spore blossom petals and sepals on the native model and a showcase for the Lush Caves biome.
+
 ## 0.16.0-dev
 
 - Added copper bulbs in four oxidation finishes with separate lit, unlit, powered, and unpowered artwork combinations.
