@@ -2003,6 +2003,72 @@ def alchemy_use() -> list[str]:
     ]
 
 
+def library_shelf(x: int, y: int, z: int, facing: str, mask: int) -> str:
+    slots = [slot for slot in range(6) if mask & (1 << slot)]
+    state = ",".join(
+        [f"facing={facing}"] + [f"slot_{slot}_occupied=true" for slot in slots]
+    )
+    books = ",".join(f'{{Slot:{slot}b,id:"minecraft:book",count:1}}' for slot in slots)
+    return f"setblock {x} {y} {z} minecraft:chiseled_bookshelf[{state}]{{Items:[{books}]}}"
+
+
+def library_faces() -> list[str]:
+    return [
+        "fill -12 201 3098 12 201 3110 minecraft:smooth_stone",
+        "setblock -6 204 3106 minecraft:bookshelf",
+        library_shelf(-3, 204, 3106, "north", 0),
+        library_shelf(0, 204, 3106, "north", 21),
+        library_shelf(3, 204, 3106, "north", 63),
+        "setblock 6 204 3106 minecraft:lectern[facing=north]",
+        "tp @s 0.5 205.9 3098.9 facing 0.5 204.4 3106.5",
+    ]
+
+
+def library_facings() -> list[str]:
+    commands = ["fill -11 201 3113 11 201 3125 minecraft:smooth_stone"]
+    for x, facing, shelves in zip((-6, -2, 2, 6), ("north", "west", "south", "east"), (1, 10, 35, 52)):
+        commands.extend([
+            library_shelf(x, 202, 3119, facing, shelves),
+            f"setblock {x} 202 3123 minecraft:lectern[facing={facing}]",
+        ])
+    return commands + ["tp @s 0.5 209.5 3112.1 facing 0.5 202.2 3120.5"]
+
+
+def library_joins() -> list[str]:
+    commands = [
+        "fill -13 201 3126 13 201 3139 minecraft:smooth_stone",
+        "fill -11 202 3134 -6 204 3134 minecraft:bookshelf",
+        "fill -3 202 3134 2 204 3134 minecraft:chiseled_bookshelf[facing=east]",
+        "fill 5 202 3134 10 204 3134 minecraft:chiseled_bookshelf[facing=north]",
+        "fill -3 202 3135 2 202 3138 minecraft:chiseled_bookshelf[facing=south]",
+        "fill 5 202 3135 10 202 3138 minecraft:chiseled_bookshelf[facing=south]",
+    ]
+    for x in range(5, 11):
+        commands.append(library_shelf(x, 203, 3134, "north", 21 if x % 2 else 42))
+    return commands + ["tp @s 0.5 206.3 3126.7 facing 0.5 203.1 3134.5"]
+
+
+def library_use() -> list[str]:
+    commands = [
+        "fill -5 201 3145 16 201 3175 minecraft:smooth_stone",
+        "setblock 0 202 3150 minecraft:air",
+        library_shelf(0, 202, 3150, "north", 0),
+        "setblock 5 202 3150 minecraft:air",
+        "setblock 5 202 3150 minecraft:lectern[facing=north]",
+        "setblock 10 202 3170 minecraft:enchanting_table",
+    ]
+    for x in (0, 5):
+        commands.extend([
+            f"setblock {x} 202 3151 minecraft:comparator[facing=north]",
+            f"setblock {x} 202 3152 minecraft:redstone_wire",
+        ])
+    for x in range(8, 13):
+        for z in range(3168, 3173):
+            if (abs(x - 10) == 2 or abs(z - 3170) == 2) and (x, z) != (10, 3168):
+                commands.append(f"setblock {x} 202 {z} minecraft:bookshelf")
+    return commands + ["tp @s 2.5 207.2 3146 facing 2.5 202 3150"]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2427,6 +2493,24 @@ def main():
         "phase_3_alchemy_use": alchemy_use(),
     }
     for name, commands in phase_3_alchemy_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_library_views = {
+        "phase_3_library_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3106",
+        ],
+        "phase_3_library_faces": library_faces(),
+        "phase_3_library_undersides": ["tp @s 0.5 200.5 3100.1 facing 0.5 204.1 3106.5"],
+        "phase_3_library_facings": library_facings(),
+        "phase_3_library_joins": library_joins(),
+        "phase_3_library_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 2.5 214 3150",
+        ],
+        "phase_3_library_use": library_use(),
+    }
+    for name, commands in phase_3_library_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

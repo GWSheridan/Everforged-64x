@@ -824,6 +824,19 @@
     "source_sha256": "05781957f74c5f8f039bd5c8402c47aa9da6deae08e4223aa7065d7d328bb5cb",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/bookshelf.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "c98909fdeca6ff93ef3fc3fd6f4f5715f00738d863a84505db76d8a51dcc2c7a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (bookshelf)",
+    "source_sha256": "07b746894642e454ecae45ca7b863bf810fbd257e58d89e1734d923d79e09e04",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/brewing_stand.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
@@ -1100,6 +1113,54 @@
     "sha256": "40232e2af16b6c0ee452adb817188d88f45cd27505cd07c4ccadedf51a4f3dbb",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "873e82ece92411766c55827b3c0174c7dd34c21dd429db1165f20f6eef031e3b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_bookshelf_empty.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "fa17efa64d08e30f196ced2d35ecc11016353364f83aa5831fd78c01a29c4372",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (chiseled_bookshelf_empty)",
+    "source_sha256": "610c122d3e72324b1e5110c582a6656b3c367abae40054e6bd0e13d705ee1574",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_bookshelf_occupied.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1c9ae047b569a579926d9e7f7a2920edafc2e818edde1ea3bb5352e3d89754c9",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (chiseled_bookshelf_empty, chiseled_bookshelf_occupied)",
+    "source_sha256": "d49618d8244a8a9ffb22c2569d9cb0e8b179e933086751c4c086d1347ada2341",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_bookshelf_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "cf4db49508d3238e11fb8825503dfb5ed0b455ce2d21bada24b46a14655731ed",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (chiseled_bookshelf_side)",
+    "source_sha256": "b3bcb7f6f909de2c70715fc75ff71b4c72e4a226aebb5d24fac3cf9117cf4c6d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chiseled_bookshelf_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5011b339baec80aaec5b70fa343a4b0f429ceb39005fcbb93196e0f0d1742faa",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (chiseled_bookshelf_top)",
+    "source_sha256": "dc74010e5be38eea4f682312a0c9dedcff451c007350170c412ce19da4ce3e33",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/chiseled_copper.png": {
@@ -2796,6 +2857,54 @@
     "seamless": true,
     "sha256": "1dd484d9063edb50861746a400b238bb6a14e766c7ea9b657183243469a18aad",
     "source": "OpenAI ImageGen original lapis inclusions on Everforged stone artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lectern_base.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "209117d8335839056a8b1e613a25c9c1a193c2a5e9b1f079b4d02df444c81feb",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (lectern_base)",
+    "source_sha256": "376c65f434168369cad8db31e5faec04ce3ad9eb47bdc0c57defda1c59c0fe43",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lectern_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "00e7290b45ab9ed4c3c033a221407f975ba67d603b3384188524beffa74075e7",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (lectern_front)",
+    "source_sha256": "ec1e3b587ca0be38052121a998cad5ce2cdf3f6fa09979fea48d3d36b8925d8a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lectern_sides.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "13153d20d1ffbf3b4b23f77e79de8fee0ad13ecdf297e43c37f0bf4c5a0c0af8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (lectern_sides)",
+    "source_sha256": "136a49ed010e6d4863285726a9de915b388d9dec43a8cfc08280c479ba00e4e1",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lectern_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "449eebe9427bbd6a5c73395df38ba7f837035dd21bc025126e2f41a3c448a00f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (lectern_top)",
+    "source_sha256": "86143999e1828da42274fb60651123f83bba5bd884a56617a095e66a64f962af",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/lightning_rod.png": {

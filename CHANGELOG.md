@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.26.0-dev
+
+- Added oak bookshelves with two rows of leatherbound volumes.
+- Added chiseled bookshelves with six independently occupied or empty cubbies, matching backs and tops.
+- Added carved oak lecterns with a leather reading rest, detailed pedestal and matching sides.
+- Added showcase fixtures for shelf joins, orientations, book storage, comparator signals and lectern pages.
+
 ## 0.25.0-dev
 
 - Added brass brewing stands with stone bases, separate empty hooks and bottle shapes, and matching inventory art.

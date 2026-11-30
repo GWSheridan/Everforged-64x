@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.25.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review of the exposed surfaces and joins for brewing stands, cauldrons and enchanting tables. Minecraft rendered all eight bottle arrangements, all eight cauldron fill states and the animated enchanting book. The live scenarios filled and drew water, brewed three awkward potions and enchanted a book. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.26.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review of bookshelf and lectern faces, undersides, adjoining surfaces and all four orientations. A player filled all six chiseled bookshelf slots, verified the comparator signals, read three lectern pages and retrieved the written book. Ordinary bookshelves enabled a level-30 enchantment offer. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |
