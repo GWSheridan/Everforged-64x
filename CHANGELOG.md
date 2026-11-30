@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.24.0-dev
+
+- Added loom faces with flax threads, woven cloth and dark timber.
+- Added a dark oak cartography desk with a drawn map, drawers and scroll storage.
+- Added a birch fletching table with a recessed target and feather worktop.
+- Added showcase views for the faces and joins, live workstation recipes and a villager claiming a fletching job site.
+
 ## 0.23.0-dev
 
 - Added oak-and-iron smithing tables with a clean front perimeter and matching undersides.

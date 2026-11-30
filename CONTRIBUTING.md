@@ -81,6 +81,10 @@ Run `/function everforged:phase_3_workshop_enter`, then `phase_3_workshop` and `
 
 Run `/function everforged:phase_3_workshop_use_enter` and `phase_3_workshop_use` to place the three stations for manual recipe testing.
 
+Run `/function everforged:phase_3_guild_enter`, then `phase_3_guild_workstations` and `phase_3_guild_tops` to inspect the loom, cartography table and fletching table from opposite sides. Use `phase_3_loom_gallery` for the four loom orientations and `phase_3_guild_joins` for repeated faces.
+
+Run `/function everforged:phase_3_guild_interfaces_enter` and `phase_3_guild_interfaces` for the loom and cartography stations. Run `/function everforged:phase_3_fletcher_enter` and `phase_3_fletcher` during daytime in the disposable world to watch a villager claim the fletching table.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

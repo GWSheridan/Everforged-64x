@@ -872,6 +872,55 @@
     "source_sha256": "a9572967fbb1aabc09120b7adda3f3146d86554660d8e473871f4532dfd9965e",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/cartography_table_side1.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8fec1485457bc0a892cf6da6858c6fb6ce108b1f4c23723e2f58a7e81e109a60",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cartography_table_side1)",
+    "source_sha256": "844b926e2a9242d91cf7c37331a583bc868f0c851f2b2c595a40ae05c149f707",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cartography_table_side2.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b8efb85d48a7b2192aba1912be7038164887bb796e25464ca3bd07e8b272e825",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cartography_table_side2)",
+    "source_sha256": "3d3a41326228f96b5bd27f84ba929b6aca9c259502f356ebd6dc8a0e695cec45",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cartography_table_side3.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "0441ec5fc404740b38eb3e9ebe1932754761b98174330adce4319f42b05391c5",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cartography_table_side3)",
+    "source_sha256": "44b427428feff72adc39ac769492f589e2232305bb8b43b673274cc298afaca6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cartography_table_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "aaa041d41528a806d7d2686c838f75537bf3a9748b31a10062dee513d9680b58",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cartography_table_top)",
+    "source_sha256": "131d26befb95b677176ebf0c45d99cc4033032c98727f8aa84deb4b70150b77d",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/cave_vines.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -2250,6 +2299,42 @@
     "source_sha256": "1709d8864f429cc3e61cefdbd90417a5bde84d13d82ee8f0df5ce07da06d1f3b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/fletching_table_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5eea7cf366f38c0d5a7221947ceadb8497bb4fb83e8b4b94b9f013a6e0bd9f07",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (fletching_table_front)",
+    "source_sha256": "6294e97c9b8a1d0f32906a46c9d5a7e72ddbd57f5b25bfc499844118a19d80c8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/fletching_table_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "0315519b8d5fc2d546bc3640906984457c2e62128be651804ca05f36c863deee",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (fletching_table_side)",
+    "source_sha256": "41c47d6ae3e5e495bb783a7684a45059a3236e474894a6ead42302befbe2de0b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/fletching_table_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ffc8e99690bd9f9ecbefc401a361943f9f61f94643f4de94208ac1f612ed0c4e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (fletching_table_top)",
+    "source_sha256": "37ec61c5d92afe789c6793a5b4012aba1e879e49b03e015453193432e6ff42c3",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/flowering_azalea_leaves.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -2651,6 +2736,55 @@
     "sha256": "bb9639e9462bfc64044f47c69f12ad8df2333f85f49abb19743972183206d3f5",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "350e37e93905b8ce17e2c33d66f3d66824e3aab9d27fd33eb4699077469890c8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/loom_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5a8c3fc842c311aba73cefb5f7883bb7995a6a29b4aa8cbe9de2ef180fc2ef50",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (loom_bottom)",
+    "source_sha256": "0ee5e3eb6e2eebc674b2de9258d1476ecb952973f1f5f2b314ce1fea67e7781d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/loom_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f6a83e5b112e4b4ff62f007a2a9e4ecc700211aea86aa8fc01a98ede9ecf7a31",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (loom_front)",
+    "source_sha256": "f733a3e477639e69e29f18f1b591e41689107f47f15260d063819930bca106ff",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/loom_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "ee91adb00c6eb9cf548240bda58304b720d3382092213ac57cba7aeca728c015",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (loom_side)",
+    "source_sha256": "830eaa7dc6d355ad3653f96ea0b236a61492b978537d50bb756c142aaffada13",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/loom_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9ff239816e9ce02716536d2ed8a33abf7ba4ef35a8d49e304059607d04b4dd7c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (loom_top)",
+    "source_sha256": "ada8b72b047a9c1843c2196468ec269e2f31c97cfa68adc5a93b28cba5392234",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/magma.png": {

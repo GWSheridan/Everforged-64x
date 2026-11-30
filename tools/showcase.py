@@ -1879,6 +1879,59 @@ def workshop_interface_gallery():
     ]
 
 
+
+def guild_workstations():
+    return [
+        "fill -16 201 2667 16 201 2708 minecraft:polished_andesite",
+        "setblock -6 206 2693 minecraft:loom[facing=north]",
+        "setblock 0 206 2693 minecraft:cartography_table",
+        "setblock 6 206 2693 minecraft:fletching_table",
+        "tp @s -4 202 2682.5 facing 0.0 205.7 2693",
+    ]
+
+
+def loom_gallery():
+    commands = ["fill -16 201 2711 16 201 2752 minecraft:polished_andesite"]
+    for x, facing in zip((-10, -4, 2, 8), WORKSHOP_FACINGS):
+        commands.append(f"setblock {x} 204 2737 minecraft:loom[facing={facing}]")
+    commands.append("tp @s -0.5 205.7 2727.5 facing -0.5 204.5 2737")
+    return commands
+
+
+def guild_joins():
+    return [
+        "fill -16 201 2754 16 201 2798 minecraft:polished_andesite",
+        "fill -14 202 2765 -6 202 2791 minecraft:loom[facing=east]",
+        "fill -14 203 2791 -6 209 2791 minecraft:loom[facing=east]",
+        "fill -4 202 2765 4 202 2791 minecraft:cartography_table",
+        "fill -4 203 2791 4 209 2791 minecraft:cartography_table",
+        "fill 6 202 2765 14 202 2791 minecraft:fletching_table",
+        "fill 6 203 2791 14 209 2791 minecraft:fletching_table",
+        "tp @s 0.5 208.2 2771 facing 0.5 205.0 2789.3",
+    ]
+
+
+def guild_interfaces():
+    return [
+        "fill -14 201 2801 14 201 2836 minecraft:polished_andesite",
+        "setblock -5 202 2826 minecraft:loom[facing=north]",
+        "setblock 5 202 2826 minecraft:cartography_table",
+    ]
+
+
+def fletcher_workshop():
+    return [
+        "fill -12 201 2842 12 201 2876 minecraft:polished_andesite",
+        "kill @e[type=minecraft:villager,tag=EverforgedFletcherQa,x=0,y=203,z=2859,distance=..14]",
+        "fill -4 202 2855 4 205 2864 minecraft:glass hollow",
+        "fill -3 202 2856 3 202 2863 minecraft:smooth_stone",
+        "setblock 0 203 2861 minecraft:fletching_table",
+        'summon minecraft:villager 0.5 203 2858.5 {Tags:["EverforgedFletcherQa"],PersistenceRequired:1b,'
+        'VillagerData:{type:"minecraft:plains",profession:"minecraft:none",level:1}}',
+        "tp @s 0.5 204.7 2851.7 facing 0.5 203.6 2859.5",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2262,6 +2315,29 @@ def main():
         "phase_3_workshop_use": workshop_interface_gallery(),
     }
     for name, commands in phase_3_workshop_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_guild_views = {
+        "phase_3_guild_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 2682.5",
+        ],
+        "phase_3_guild_workstations": guild_workstations(),
+        "phase_3_guild_tops": ["tp @s 4.5 210.3 2706.0 facing -0.5 206.2 2693.4"],
+        "phase_3_loom_gallery": loom_gallery(),
+        "phase_3_guild_joins": guild_joins(),
+        "phase_3_guild_interfaces_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 2821.5",
+        ],
+        "phase_3_guild_interfaces": guild_interfaces(),
+        "phase_3_fletcher_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 2859",
+        ],
+        "phase_3_fletcher": fletcher_workshop(),
+    }
+    for name, commands in phase_3_guild_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
