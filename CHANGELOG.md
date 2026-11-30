@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.18.0-dev
+
+- Added a seamless dripstone block texture for all six faces.
+- Added matched stalactite and stalagmite artwork for every thickness, including merged tips, plus a matching held item.
+- Added big and small dripleaf artwork on the native plant models, with continuous tall stems and support for all big dripleaf tilts.
+- Added showcase views for Dripstone Caves, connected formations, dripleaf states and repeated solid surfaces.
+
 ## 0.17.0-dev
 
 - Added rooted dirt, hanging roots, and ordinary and flowering azalea bushes, including their potted forms.

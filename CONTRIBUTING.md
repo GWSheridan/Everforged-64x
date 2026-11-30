@@ -57,6 +57,8 @@ Run `/function everforged:phase_2_copper_lighting_enter` and then `phase_2_coppe
 
 Run `/function everforged:phase_2_lush_cave_enter`, then `phase_2_lush_cave` for the planted Lush Caves scene. Use `phase_2_lush_azaleas` for planted and potted azaleas and `phase_2_lush_canopies` and `phase_2_lush_canopy_detail` to compare fullness and interior leaves. Use `phase_2_lush_vines` and `phase_2_lush_blossom_under` for ceiling attachments and `phase_2_lush_rooted_joins` for the adjacent rooted dirt faces.
 
+Run `/function everforged:phase_2_dripstone_enter` and then `phase_2_dripstone_cave` to open the cave showcase. Use `phase_2_dripstone_formations` to inspect rising, hanging and merged columns. Build the pool with `phase_2_dripleaf_gallery`, then use `phase_2_dripleaf_tilts` and `phase_2_dripleaf_small` for closer views. Use `phase_2_dripstone_faces`, `phase_2_dripstone_top` and `phase_2_dripstone_joins` for the cube and repeated wall and floor surfaces.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

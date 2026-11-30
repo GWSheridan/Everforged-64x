@@ -1342,6 +1342,124 @@ def lush_cave_rooted_joins():
     ]
 
 
+
+def dripstone_column(x, z, floor, thicknesses, direction, waterlogged=False):
+    step = 1 if direction == "up" else -1
+    return [
+        f"setblock {x} {floor + step * (index + 1)} {z} minecraft:pointed_dripstone"
+        f"[vertical_direction={direction},thickness={thickness},waterlogged={str(waterlogged).lower()}]"
+        for index, thickness in enumerate(thicknesses)
+    ]
+
+
+def dripstone_cave():
+    commands = [
+        "fill -17 201 1585 17 212 1617 minecraft:tuff hollow",
+        "fillbiome -17 197 1585 17 217 1617 minecraft:dripstone_caves",
+        "fill -16 201 1600 16 201 1616 minecraft:dripstone_block",
+        "fill -16 202 1616 16 210 1616 minecraft:dripstone_block",
+        "fill -15 212 1598 15 212 1615 minecraft:dripstone_block",
+        "fill -4 201 1599 4 201 1605 minecraft:clay",
+        "fill -3 202 1600 3 202 1604 minecraft:water",
+    ]
+    for x in (-10, 0, 10):
+        commands.append(f"setblock {x} 207 1598 minecraft:light[level=14]")
+    for x in (-13, -4, 5, 13):
+        for y in (205, 210):
+            commands.append(f"setblock {x} {y} 1609 minecraft:light[level=14]")
+    for x, z, length in ((-12, 1602, 5), (-7, 1611, 4), (-3, 1606, 1), (3, 1607, 3), (8, 1602, 4), (13, 1612, 5)):
+        profile = {
+            1: ("tip",),
+            3: ("base", "frustum", "tip"),
+            4: ("base", "middle", "frustum", "tip"),
+            5: ("base", "middle", "middle", "frustum", "tip"),
+        }[length]
+        commands.extend(dripstone_column(x, z, 201, profile, "up"))
+        commands.extend(dripstone_column(-x, z + 1, 212, profile, "down"))
+    commands.append("tp @s 0.5 203.6 1592.5 facing 0.5 206.1 1607")
+    return commands
+
+
+def dripstone_formations():
+    commands = [
+        "fill -13 201 1627 13 212 1656 minecraft:tuff hollow",
+        "fill -12 201 1638 12 201 1655 minecraft:dripstone_block",
+        "fill -12 212 1638 12 212 1655 minecraft:dripstone_block",
+    ]
+    for x in (-9, -3, 3, 9):
+        for y in (205, 210):
+            commands.append(f"setblock {x} {y} 1642 minecraft:light[level=14]")
+    for x in (-7, 7):
+        for direction, support, z in (("up", 201, 1646), ("down", 212, 1648)):
+            profile = ("base", "middle", "middle", "frustum", "tip")
+            commands.extend(dripstone_column(x, z, support, profile, direction))
+    for direction, support in (("up", 201), ("down", 212)):
+        merged = ("base", "middle", "middle", "frustum", "tip_merge")
+        commands.extend(dripstone_column(0, 1647, support, merged, direction))
+    commands.extend(dripstone_column(4, 1649, 201, ("tip",), "up", waterlogged=True))
+    commands.append("tp @s 0.5 204.6 1638.5 facing 0.5 206.9 1647")
+    return commands
+
+
+def dripleaf_gallery():
+    commands = [
+        "fill -13 201 1664 13 211 1694 minecraft:tuff hollow",
+        "fill -11 201 1672 11 201 1688 minecraft:clay",
+        "fill -11 202 1673 11 202 1688 minecraft:water",
+        "fill -10 204 1690 10 207 1690 minecraft:calcite",
+    ]
+    for x in (-9, -4, 1, 6, 10):
+        for y, z in ((205, 1675), (204, 1681), (207, 1684), (207, 1688)):
+            commands.append(f"setblock {x} {y} {z} minecraft:light[level=15]")
+    for x, tilt, facing in (
+        (-8, "none", "north"),
+        (-3, "unstable", "west"),
+        (2, "partial", "east"),
+        (7, "full", "north"),
+    ):
+        commands.extend([
+            f"setblock {x} 202 1682 minecraft:big_dripleaf_stem[facing={facing},waterlogged=true]",
+            f"fill {x} 203 1682 {x} 204 1682 minecraft:big_dripleaf_stem[facing={facing}]",
+            f"setblock {x} 205 1682 minecraft:big_dripleaf[facing={facing},tilt={tilt}]",
+        ])
+    for x, facing in ((-7, "north"), (-2, "east"), (3, "south"), (8, "west")):
+        commands.extend([
+            f"setblock {x} 202 1676 minecraft:small_dripleaf[facing={facing},half=lower,waterlogged=true]",
+            f"setblock {x} 203 1676 minecraft:small_dripleaf[facing={facing},half=upper]",
+        ])
+    commands.extend([
+        "setblock 6 202 1687 minecraft:big_dripleaf_stem[facing=south,waterlogged=true]",
+        "fill 6 203 1687 6 204 1687 minecraft:big_dripleaf_stem[facing=south]",
+        "setblock 6 205 1687 minecraft:big_dripleaf[facing=south]",
+        "tp @s 0.5 208.2 1671.2 facing 0.5 204.3 1680",
+    ])
+    return commands
+
+
+def dripstone_faces():
+    return [
+        "fill -12 201 1703 12 213 1725 minecraft:tuff hollow",
+        "setblock 0 206 1716 minecraft:dripstone_block",
+        "setblock -3 205 1715 minecraft:light[level=15]",
+        "setblock 3 207 1715 minecraft:light[level=15]",
+        "setblock 2 210 1716 minecraft:light[level=15]",
+        "setblock 0 206 1719 minecraft:light[level=15]",
+        "tp @s -2.7 203.1 1711.7 facing 0.5 206.5 1716.5",
+    ]
+
+
+def dripstone_joins():
+    return [
+        "fill -12 201 1736 12 215 1756 minecraft:tuff hollow",
+        "fill -11 201 1739 11 201 1755 minecraft:dripstone_block",
+        "fill -11 202 1755 11 209 1755 minecraft:dripstone_block",
+        "setblock -7 209 1748 minecraft:light[level=15]",
+        "setblock 0 209 1748 minecraft:light[level=15]",
+        "setblock 7 209 1748 minecraft:light[level=15]",
+        "tp @s 0.5 204.4 1744.5 facing 0.5 203.8 1754.5",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -1574,6 +1692,23 @@ def main():
         "phase_2_lush_rooted_joins": lush_cave_rooted_joins(),
     }
     for name, commands in lush_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    dripstone_views = {
+        "phase_2_dripstone_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 217 1592.5",
+        ],
+        "phase_2_dripstone_cave": dripstone_cave(),
+        "phase_2_dripstone_formations": dripstone_formations(),
+        "phase_2_dripleaf_gallery": dripleaf_gallery(),
+        "phase_2_dripleaf_tilts": ["tp @s 0.5 207.6 1674.3 facing 0.5 205.0 1682.5"],
+        "phase_2_dripleaf_small": ["tp @s -4.4 204.5 1673.3 facing -4.4 202.8 1676.5"],
+        "phase_2_dripstone_faces": dripstone_faces(),
+        "phase_2_dripstone_top": ["tp @s 3.3 209.8 1719.1 facing 0.5 206.4 1716.5"],
+        "phase_2_dripstone_joins": dripstone_joins(),
+    }
+    for name, commands in dripstone_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {

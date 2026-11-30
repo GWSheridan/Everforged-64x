@@ -574,6 +574,54 @@
     "source": "OpenAI ImageGen original for basalt_top",
     "stage": "automated_validation_passed"
   },
+  "assets/minecraft/textures/block/big_dripleaf_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4c4e1e774d4ebd7e5403e4443770bd1da71da081e0476bf7703b2e201f45019a",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (big_dripleaf_side)",
+    "source_sha256": "2819367e887e2827a3a05d05eb2e22eea6a62cbcd665f77b4baef724122d3385",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/big_dripleaf_stem.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6233b1fba8b6afee8d87986fb6b1919efd043372ce0222778b7315943dea5f05",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (big_dripleaf_stem)",
+    "source_sha256": "0a6c4b6ce9627fd4f8440b1292ed91a6f0397355e7b329b96dddf05d2bee5a32",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/big_dripleaf_tip.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2941fc4242816d87425bf478f08b9bb6f8bb5dfc1a614d4b211b37d2d480bff9",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (big_dripleaf_tip)",
+    "source_sha256": "6c13b7955d5b1ea0a5d49ff216b09e9623374b6bca4a4c94ce0cd5dd966d265f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/big_dripleaf_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bfdf842b88697a8bbc8d7b60dc64168f89c8536cad5041db414f0a9c479836a4",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (big_dripleaf_top)",
+    "source_sha256": "88463b9595a1c2449ef29b8c7cbbe8ba4b3eef1d92771975dea2b667948a62a2",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/birch_leaves.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -1604,6 +1652,18 @@
     "seamless": true,
     "sha256": "098bce42a9e9b34b8abdeb5098fd342897b2fbe242f356580108188d60ad5127",
     "source": "OpenAI ImageGen original for dirt with final palette grading",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dripstone_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "d8cf71e5bec09d0643bfac0dbe1a92f4ffc4d3c6df63c3fd84e550afdb3f2d0b",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (dripstone_block)",
+    "source_sha256": "efa78e2f2dacfa48c9f9c7010239e860ec92a4cf1b8dbad4b085ece9e6f6223c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/emerald_ore.png": {
@@ -2761,6 +2821,126 @@
     "source_sha256": "646e1a57870019c13c24d4f6aa04fad78f02490a0f2aa6c409adb434f8830006",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/pointed_dripstone_down_base.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2a691df8e90332377fd8e1fe6fde8a00cc4e247feefa4975efc44f6cf8365871",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalactite)",
+    "source_sha256": "6e250679c9723c091dc4d86da796de875cbb18b57163f5e7e4532df8f14b4001",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pointed_dripstone_down_frustum.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e47b8681c9a837aac5aaf1ad665d36973d2bdfa77b81f3272b712753e0d9cbc8",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalactite)",
+    "source_sha256": "6e250679c9723c091dc4d86da796de875cbb18b57163f5e7e4532df8f14b4001",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pointed_dripstone_down_middle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d6998c23785b491410608a0d98f4e2c31ab191533e4ad2a13d15ef86f271bf85",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalactite)",
+    "source_sha256": "6e250679c9723c091dc4d86da796de875cbb18b57163f5e7e4532df8f14b4001",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pointed_dripstone_down_tip.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5c03bd384f9ce743a64f756f336c0cd0ee489e287cc6ec90c1694ec811622afb",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalactite)",
+    "source_sha256": "6e250679c9723c091dc4d86da796de875cbb18b57163f5e7e4532df8f14b4001",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pointed_dripstone_down_tip_merge.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6c1bec75935f9bbc443aac6c98428f5fd2620f9a67c02c9ca103fa48161d194b",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalactite)",
+    "source_sha256": "6e250679c9723c091dc4d86da796de875cbb18b57163f5e7e4532df8f14b4001",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pointed_dripstone_up_base.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "38d582bc60f12e75a1eeb1030f2bc7c66bbb4c6d58b08e37d422da075560399c",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalagmite)",
+    "source_sha256": "6f03fba8e1c15c8700640b1056cf1f58f520e72d5dae94afd5a24aae20776e77",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pointed_dripstone_up_frustum.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1144659a14aee271a21699d439ce366e62e114d094f7e8484c834b3079fc04bb",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalagmite)",
+    "source_sha256": "6f03fba8e1c15c8700640b1056cf1f58f520e72d5dae94afd5a24aae20776e77",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pointed_dripstone_up_middle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6186bbe37dee5e28b4b28c3e97fcae8ed99a3b65c3fa6cbcdca086b096ae221a",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalagmite)",
+    "source_sha256": "6f03fba8e1c15c8700640b1056cf1f58f520e72d5dae94afd5a24aae20776e77",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pointed_dripstone_up_tip.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a81940b82dbcee5dfb78779058ac05d86b03453c086b99995bfdad7846541230",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalagmite)",
+    "source_sha256": "6f03fba8e1c15c8700640b1056cf1f58f520e72d5dae94afd5a24aae20776e77",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pointed_dripstone_up_tip_merge.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ffe86f13d5bdd2a6e06a294be9eb101d4dd80aa8d0b8d45873d65ec1b6fb3a42",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (stalagmite)",
+    "source_sha256": "6f03fba8e1c15c8700640b1056cf1f58f520e72d5dae94afd5a24aae20776e77",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/polished_andesite.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -3261,6 +3441,54 @@
     "sha256": "c77e8ec2ce133d8ee2a478b3af2abc33fc17e3ec7755e70580a24ef181eecaab",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "10b0382714320cfdfaf0fa26eae91b80547ba4e0341b1297c3fb9fa1d7af6ee0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/small_dripleaf_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0dc83911b719d836f6ed4af3d960a2ed0be11bfb5b881d4d384c76d869bab9c7",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (small_dripleaf_side)",
+    "source_sha256": "2b950cf5bc837e467f60500d3cd67112903b8c1ead7cb57d5f24273017212995",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/small_dripleaf_stem_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c39b5ca6099b854acc9683664429a42b18b5807a38beb20a3b67070731ede8f4",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (small_dripleaf_stem)",
+    "source_sha256": "d50c0703aecda80bfca97e269cf0c322aed04206bb674a31338ed502af0da7e3",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/small_dripleaf_stem_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e221c7a4359592aecdd3d2e56b69273b573f63db6fc2641ed2b66ca975fa3adc",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (small_dripleaf_stem)",
+    "source_sha256": "d50c0703aecda80bfca97e269cf0c322aed04206bb674a31338ed502af0da7e3",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/small_dripleaf_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5b63ea080f12ca4dbdcff9bece2f48968842f671325cfc5b8dce8b5d54c29900",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (small_dripleaf_top)",
+    "source_sha256": "1d34419786d7438eea1dfcb442a516f3d7bfd0ccc6b112e379d6bb055ed23f2c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/smooth_basalt.png": {
@@ -4207,6 +4435,18 @@
     "sha256": "966ae255423b3724dee45f6da0efc438cab19fa1d3d9b08a468f2a70eec7641d",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "b4be4557f5a28107a0feb0f4c6359d20d23b7909230db8eede413a6fc3c24326",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/pointed_dripstone.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f7625673064203e3bc78e2f0cf50ca9e792c1a10fc069df870ec1be3a95d7755",
+    "source": "Original OpenAI ImageGen Phase 2 Dripstone and Dripleaf material (pointed_dripstone_item)",
+    "source_sha256": "8473c79334092abc8d44c9227545bffeab7a7cd79a16e8c16e08245e63e62677",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/popped_chorus_fruit.png": {
