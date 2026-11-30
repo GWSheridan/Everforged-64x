@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.24.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review of filled loom, cartography table and fletching table faces, their adjoining surfaces, and all four loom orientations. The loom applied a banner pattern, the cartography table duplicated a freshly created map with its map ID intact, and a villager claimed the fletching table. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.25.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review of the exposed surfaces and joins for brewing stands, cauldrons and enchanting tables. Minecraft rendered all eight bottle arrangements, all eight cauldron fill states and the animated enchanting book. The live scenarios filled and drew water, brewed three awkward potions and enchanted a book. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

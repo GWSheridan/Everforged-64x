@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.25.0-dev
+
+- Added brass brewing stands with stone bases, separate empty hooks and bottle shapes, and matching inventory art.
+- Added hammered iron cauldrons with textured rims, bowls, feet and inventory art for the empty, water, lava and powder snow states.
+- Added enchanting tables with obsidian sides, a stitched worktop and an animated book with red leather covers and parchment pages.
+- Added showcase fixtures for exposed faces, adjoining surfaces, brewing stand bottle combinations, cauldron fills and live workstation use.
+
 ## 0.24.0-dev
 
 - Added loom faces with flax threads, woven cloth and dark timber.

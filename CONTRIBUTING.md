@@ -85,6 +85,10 @@ Run `/function everforged:phase_3_guild_enter`, then `phase_3_guild_workstations
 
 Run `/function everforged:phase_3_guild_interfaces_enter` and `phase_3_guild_interfaces` for the loom and cartography stations. Run `/function everforged:phase_3_fletcher_enter` and `phase_3_fletcher` during daytime in the disposable world to watch a villager claim the fletching table.
 
+Run `/function everforged:phase_3_alchemy_enter`, then `phase_3_alchemy_faces` and `phase_3_alchemy_tops` for the brewing stand, cauldron and enchanting table. Use `phase_3_brewing_bottles` for all eight bottle arrangements, `phase_3_cauldron_fills` for the eight fill states, and `phase_3_alchemy_joins` to inspect the repeated rims, sides and worktops.
+
+Run `/function everforged:phase_3_alchemy_use_enter` and `phase_3_alchemy_use` to place the three stations for filling, brewing and enchanting in a disposable world.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

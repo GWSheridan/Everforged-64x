@@ -1932,6 +1932,77 @@ def fletcher_workshop():
     ]
 
 
+def alchemy_faces() -> list[str]:
+    return [
+        "fill -13 201 2899 13 201 2915 minecraft:smooth_stone",
+        "setblock -4 206 2905 minecraft:cauldron",
+        "setblock 0 206 2905 minecraft:enchanting_table",
+        "setblock 4 206 2905 minecraft:air",
+        "setblock 4 206 2905 minecraft:brewing_stand",
+        "item replace block 4 206 2905 container.0 with minecraft:potion[potion_contents={potion:\"minecraft:water\"}]",
+        "item replace block 4 206 2905 container.2 with minecraft:potion[potion_contents={potion:\"minecraft:water\"}]",
+        "tp @s 0.5 202.4 2899.2 facing 0.5 206.1 2905.5",
+    ]
+
+
+def brewing_bottles() -> list[str]:
+    commands = ["fill -13 201 2934 13 201 2952 minecraft:smooth_stone"]
+    potion = 'minecraft:potion[potion_contents={potion:"minecraft:water"}]'
+    for mask in range(8):
+        x = (-9, -3, 3, 9)[mask % 4]
+        z = 2941 + 5 * (mask // 4)
+        commands += [
+            f"setblock {x} 202 {z} minecraft:air",
+            f"setblock {x} 202 {z} minecraft:brewing_stand",
+        ]
+        for slot in range(3):
+            if mask & (1 << slot):
+                commands.append(f"item replace block {x} 202 {z} container.{slot} with {potion}")
+    return commands + ["tp @s 0.5 211 2932.7 facing 0.5 202.1 2944"]
+
+
+def cauldron_fills() -> list[str]:
+    fills = (
+        "cauldron",
+        "water_cauldron[level=1]",
+        "water_cauldron[level=2]",
+        "water_cauldron[level=3]",
+        "lava_cauldron",
+        "powder_snow_cauldron[level=1]",
+        "powder_snow_cauldron[level=2]",
+        "powder_snow_cauldron[level=3]",
+    )
+    commands = ["fill -13 201 2973 13 201 2991 minecraft:smooth_stone"]
+    for index, block in enumerate(fills):
+        x = (-9, -3, 3, 9)[index % 4]
+        z = 2980 + 5 * (index // 4)
+        commands.append(f"setblock {x} 202 {z} minecraft:{block}")
+    return commands + ["tp @s 0.5 214 2971 facing 0.5 202 2983"]
+
+
+def alchemy_joins() -> list[str]:
+    return [
+        "fill -12 201 3007 12 201 3032 minecraft:smooth_stone",
+        "fill -10 202 3018 -3 202 3020 minecraft:cauldron",
+        "fill 3 202 3018 10 202 3020 minecraft:enchanting_table",
+        "fill -10 202 3026 -3 204 3026 minecraft:cauldron",
+        "fill 3 202 3026 10 204 3026 minecraft:enchanting_table",
+        "fill -3 202 3013 3 202 3013 minecraft:brewing_stand",
+        "tp @s 0.5 209.5 3006.1 facing 0.5 202.8 3020",
+    ]
+
+
+def alchemy_use() -> list[str]:
+    return [
+        "fill -12 201 3053 12 201 3064 minecraft:smooth_stone",
+        "setblock -7 202 3060 minecraft:cauldron",
+        "setblock -2 202 3060 minecraft:air",
+        "setblock -2 202 3060 minecraft:brewing_stand",
+        "setblock 3 202 3060 minecraft:enchanting_table",
+        "tp @s 0.5 207.2 3055.4 facing -1 202.5 3060.5",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2339,6 +2410,25 @@ def main():
     }
     for name, commands in phase_3_guild_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    phase_3_alchemy_views = {
+        "phase_3_alchemy_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 2905",
+        ],
+        "phase_3_alchemy_faces": alchemy_faces(),
+        "phase_3_alchemy_tops": ["tp @s 0.5 210.2 2910.1 facing 0.5 206.4 2905.5"],
+        "phase_3_brewing_bottles": brewing_bottles(),
+        "phase_3_cauldron_fills": cauldron_fills(),
+        "phase_3_alchemy_joins": alchemy_joins(),
+        "phase_3_alchemy_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3060",
+        ],
+        "phase_3_alchemy_use": alchemy_use(),
+    }
+    for name, commands in phase_3_alchemy_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

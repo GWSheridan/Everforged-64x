@@ -824,6 +824,30 @@
     "source_sha256": "05781957f74c5f8f039bd5c8402c47aa9da6deae08e4223aa7065d7d328bb5cb",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/brewing_stand.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "309d4f0fc9ae4cfbf30c3195a3d848bf861dee0e7faa0cd4f9f02e7c250bf94a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (brewing_post, brewing_bottle_arm, brewing_empty_arm)",
+    "source_sha256": "fcc634bc0e554f7d4428759f929db79d00ac5181eabaa60c41cafefd886fb088",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/brewing_stand_base.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "2419549f280597941858933c478c9bf413876483dff0a940504dd7e227b9fc60",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (brewing_stand_base)",
+    "source_sha256": "90eff93c8e99883e5994b000d4db2ca7676eba7412ffcd1161e7f83afe7bdadc",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/bricks.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
@@ -919,6 +943,54 @@
     "sha256": "aaa041d41528a806d7d2686c838f75537bf3a9748b31a10062dee513d9680b58",
     "source": "Original OpenAI ImageGen Phase 3 artwork (cartography_table_top)",
     "source_sha256": "131d26befb95b677176ebf0c45d99cc4033032c98727f8aa84deb4b70150b77d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cauldron_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "de6eedf2d64367e9cb318e75d0fc5b77958b0c45d575ec03a3651ad82d1760be",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cauldron_bottom)",
+    "source_sha256": "d7b576d550b0d1216853c2ed85f836a61a3c6f81a0f5c29ccb4dec6cd026eeff",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cauldron_inner.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2531f49cbd9c8db09c9e4a0233164236f58e1332b35340862ada09900bc5c945",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cauldron_inner)",
+    "source_sha256": "4e14e8dbeb6d3d0cdbd28f6edf4371cfd39c896f048013a38a96854ce22f79c8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cauldron_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "aee3337f3acfc8c9ce2261c51fa31f358363c786e5e0fa91e3ce6d2d33234ca1",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cauldron_side)",
+    "source_sha256": "40d202dde0ab22d5da39792fc726d761afcf3b9c911f34d6557160b083be3d51",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cauldron_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cb42eceab15489e211f4e612a50e500c84c7335c4069d9bd151f48d2389f4807",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cauldron_top)",
+    "source_sha256": "2ae4765feacf7fc148caf087f5d9ad9e11cb291d57661eafff7b57fd4244cca3",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/cave_vines.png": {
@@ -2118,6 +2190,42 @@
     "seamless": true,
     "sha256": "fd0bd53fcbfeaf7d1ddb478024f9c2c0dff6df220f573579939cf6ca99226bcb",
     "source": "OpenAI ImageGen original emerald inclusions on Everforged stone artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/enchanting_table_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "573a919d9b3d92219c48655494efa06c3faf2c2bd812e7f514a34b8bb18165e1",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (enchanting_table_bottom)",
+    "source_sha256": "a1317f242a5700c0bac8f3ffe6ef9ec35c3375bb06a413996c65e87346512fb7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/enchanting_table_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e3aac39de17c022cdef1d08fb409ff1c6bfe0681ac71d55b554f0b1fcfe12cc4",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (enchanting_table_side)",
+    "source_sha256": "f3f2bd2947f5d1b001867eb8dcc0bcb5b706651ce7ba5345d08a6a412c69fb8b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/enchanting_table_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cc757b26d2d3217d14c9c70c5ba725f4e23015c6a78ad5b64eefd5e3a37641ba",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (enchanting_table_top)",
+    "source_sha256": "476edc0a22feedea8b76ff8d4981f9f7d00e6d843dbb8b101c1fba146ac37b0f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/end_rod.png": {
@@ -5325,6 +5433,18 @@
     "source_sha256": "83b7cd8a25c7d36028fd8be48069e92d51884bb1b31997a6f9278f07aa46782f",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/enchanting_table_book.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "55b7a7f79677366b4e4e57ce6380bbc0738cf9fdb681cfb5bab4162c4c71d307",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (enchanting_book_cover, enchanting_book_pages)",
+    "source_sha256": "6839c3f059c3f0e9f1785221c63723c6a13088b3f3fc0652da880f44f52b8474",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/apple.png": {
     "automated_validation": "passed",
     "seamless": false,
@@ -5342,6 +5462,30 @@
     "sha256": "ee414bd310ca81ebff301030e0e700bd6319cce4189131748a904feb30bde494",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "c3fc6d2d2fe56747a77096e357503179abea8ad0816352b4e6235010a67a1136",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/brewing_stand.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0f3f75f2876ebbf06a5f35d7fcb9485c54b4b2f33b5685a69935c58246c38cf1",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (brewing_stand_item)",
+    "source_sha256": "7733706393ac62d2fa0f0865444b8533c7baea811ff088bd7f3a121585f305db",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/cauldron.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "88627e0b3403924ca955dd6cb7387bbee8f316aea6ee83d47086525e23e66eca",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cauldron_item)",
+    "source_sha256": "711790aed11724bb07cf30a45fbabcddf408761a27fe6cf0dfd6554d12c82570",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/chorus_fruit.png": {
