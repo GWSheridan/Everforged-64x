@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.15.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review of paired door halves, doors and trapdoors in all four copper finishes, redstone opening and closing, open cutouts, chiseled faces, and door inventory sprites. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.16.0-dev ZIPs loaded. Standard received an in-world Fancy graphics review of all bulb states and opaque faces, redstone latching, light levels 15, 12, 8 and 4 in order of oxidation, all six lightning rod mounts, and a strike that powered and latched a linked bulb. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

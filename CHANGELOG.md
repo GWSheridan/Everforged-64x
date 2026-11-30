@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.16.0-dev
+
+- Added copper bulbs in four oxidation finishes with separate lit, unlit, powered, and unpowered artwork combinations.
+- Added the normal and activated lightning rod textures on the original model UVs.
+- Added showcase views for matching copper trim, exposed faces, measured light levels, redstone latching, and lightning rod mounts and strikes.
+
 ## 0.15.0-dev
 
 - Added chiseled copper, copper doors and copper trapdoors in all four oxidation stages for both waxed and unwaxed blocks.

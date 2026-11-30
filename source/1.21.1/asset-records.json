@@ -936,6 +936,54 @@
     "source_sha256": "217f96eb2338bb77ec5a5f7431a47fbda0eb4e666e007379ccb4d7ab7f04544d",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/copper_bulb.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "59e7da339dfa7404ba6140ea924e81ed3100a7d87ef64ae0f555282e97ea304a",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "e62990d5d924559ed3733d0cc5f8d386f0ce7621d9e7bba8468f067f7d9dedc5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/copper_bulb_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4ab3d495fe665742f67e706476436f3b4b535cd25288c79b11f2fabb7b70f85d",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "f83643284738c3de630b064c1998350ef971f46ce468d2f7d5ba635a81582882",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/copper_bulb_lit_powered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "daff67a0e228b3f8fd2a8034faabd6fa8e1d3b5ef395fed2ab0f778f56a07a63",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "8ddadce6ebd565056b1a4bf4f678e2adad4388b86da9525ef960bedc4d90c342",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/copper_bulb_powered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2f9804f43853a54f0210d18e5d93e43d4caf78fc85353136ed85a59b6f58d46d",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "7f0fdae322d3157bb9be6a34d38d8cc274540301e670cb7dacdaf3cf7e40af28",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/copper_door_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
@@ -1488,6 +1536,54 @@
     "source_sha256": "2130093b66f3fce2089e5990083b08aac71b0b2149d4d34b8b0ee77f7981809e",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/exposed_copper_bulb.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5025da274eb522fc8566812951668ed9008205e82deb06216abab67453a6815c",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "b70a412744c6171d64b3c456d0ca92b46d7c5a24a113c9fd172ecb50e2f71d89",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/exposed_copper_bulb_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5ad7dcb0a6d81d62069ad88f075fb8aff43cb5ac390e26f8abc97f74d53237d9",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "dafe896846fa587c8ebddbe1e1694594cf4993b7e81004fa7603aaf920d74961",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/exposed_copper_bulb_lit_powered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9875d0424d57f5868cbb543baf6bf43ef6a52d317400acd3388b9412e824cd35",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "28caad0524f4a29e0b0515b7e87c3217c7206a9bc3c62e951c77733294759abd",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/exposed_copper_bulb_powered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9b3675c96924132daa6c83ef8a7bc5d1f6ac024e51aaea70f642b7de79b6b9ba",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "ae6ff204a2b7fb304f53cd89999756a10f33186d38c96ca90c0ff897f3bb29f4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/exposed_copper_door_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
@@ -1745,6 +1841,30 @@
     "seamless": true,
     "sha256": "1dd484d9063edb50861746a400b238bb6a14e766c7ea9b657183243469a18aad",
     "source": "OpenAI ImageGen original lapis inclusions on Everforged stone artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lightning_rod.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7e890d4d765d667e8a14bd3b3f90bad4334af73a93bbea71b2b9e1fe10c1b56f",
+    "source": "Original OpenAI ImageGen conductor mapped to the native rod UV atlas",
+    "source_sha256": "5cc77233a2af06e475f17758a424850ced2298bf7756e0581c63369c55854087",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lightning_rod_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9d1d8ebd85ee6dbf1245d54542995991ea54d37e38f3f23a4d4efd8848b28f7e",
+    "source": "Original OpenAI ImageGen conductor mapped to the native rod UV atlas",
+    "source_sha256": "c69f00924cc50cfd72a41980d5609e6160fb1392a4c8a424bd5ec83d1573c47d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/lily_of_the_valley.png": {
@@ -2271,6 +2391,54 @@
     "sha256": "fd39167db6dc6418506decbc0764ac41eda78da100f401e90e291f4bc9aac46b",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "f3cac0755fc58a7cf2d3a079383920085799ffdd063222f9640dd01565244c01",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/oxidized_copper_bulb.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2e57e878f511a501988b7f2d4b509dc49b250bb6a9e1c8cf1d5eb905a42bea68",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "385c21a66d9ce530ccdb6afdd257727976b0346996689b9909c9ecc0197dc115",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/oxidized_copper_bulb_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c48d0f2d8a7fb1e73808ef5723e1749099dd5d0140f6db2f107de1ed19b36b52",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "afa77778448230d0664815272fd5aabc605d7f694366cb90a65f4568c663ac03",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/oxidized_copper_bulb_lit_powered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ed270a3f2514aa2cf6e9ccfb07a0f710cb16355ccc0a57eb268020883653fad9",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "73d57939198b49d6ed907bc153cb9356298b5a61c46301fb1bfd780b74616804",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/oxidized_copper_bulb_powered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "932c7233cbd3412490baac607ed9f5bbe4727015811772212f32cccf0f06c15e",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "58c4caefc70943e142fb013a8d8c36ece8f998cb38d97af6d6c173d35fda7733",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/oxidized_copper_door_bottom.png": {
@@ -3456,6 +3624,54 @@
     "sha256": "318e1c4789496da912312bedd351c4805292440f616639a1d9d0d4da5a888378",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "d6cf71ed32e3a69676ca6b85f834940a6bc377b0d6d23eb9c361cbe7eedf0d05",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weathered_copper_bulb.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bd6466f45725181c57ffd14204b7906b75603d5ea1088e52a46a86826c2b7af5",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "fbc17547f57d8a96039d6d8d48f163fd583faf80a1dd13b6f55e3b78d8c0b596",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weathered_copper_bulb_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "97be2d196a6597dc90e9a2c512a8d8aebfcfebb2b6477a12a22796c9c77eb0e8",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "c99e9c9caa8c141995585a558a9629d58643b741472db1a67ae7f5cfdeba12d5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weathered_copper_bulb_lit_powered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "253aff43d2fc6600d57163977e12f32611d12ecf505ac56d9939972b39c80338",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "5a416cdc53ff6384b18b19a20f8436113e4dfe855ae067b22220db28272a3c91",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/weathered_copper_bulb_powered.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a379acd2bb934bb9d359573c71adc6dd5649ab37958d52c75980337020c14cae",
+    "source": "Original OpenAI ImageGen copper bulb with a registered shared frame within its finish",
+    "source_sha256": "6f2569482caa32d5f3e780d28602ca975857ab9e5f3dfa53b8c2cd420803ad36",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/weathered_copper_door_bottom.png": {

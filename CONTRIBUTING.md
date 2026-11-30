@@ -53,6 +53,8 @@ Run `/function everforged:phase_2_trial_enter` to load the Trial Chambers review
 
 Run `/function everforged:phase_2_copper_joinery_enter` followed by `phase_2_copper_doors` to inspect adjoining door halves and paired hinges. Use `phase_2_copper_doors_open` for all facings, `phase_2_copper_trapdoors` and `phase_2_copper_trapdoors_top` for cutouts, and `phase_2_copper_powered` to set up the redstone samples. For chiseled faces use `phase_2_chiseled_copper` and `phase_2_chiseled_copper_top`.
 
+Run `/function everforged:phase_2_copper_lighting_enter` and then `phase_2_copper_bulbs` for the four-state lighting gallery. Use `phase_2_copper_bulb_light_rooms` to compare the isolated light sources and `phase_2_copper_bulb_latches` for redstone tests. Use `phase_2_copper_bulb_faces` and `phase_2_copper_bulb_tops` for exposed faces. Use `phase_2_lightning_rod_mounts` and `phase_2_lightning_rod_mounts_back` for all six mounting directions. Build the pedestal with `phase_2_lightning_rod_pedestal` before running `phase_2_lightning_strike` in the disposable world.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

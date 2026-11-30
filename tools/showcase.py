@@ -1145,6 +1145,105 @@ def copper_chiseled_faces():
     return commands
 
 
+def copper_bulb_gallery():
+    commands = [
+        "gamerule doDaylightCycle false",
+        "gamerule doWeatherCycle false",
+        "gamerule randomTickSpeed 0",
+        "time set noon",
+        "weather clear",
+        "fill -15 201 1156 15 201 1201 minecraft:polished_tuff",
+        "fill -12 202 1189 12 213 1189 minecraft:tuff_bricks",
+    ]
+    for column, prefix in enumerate(COPPER_PREFIXES):
+        x = -8 + 5 * column
+        trim = prefix + "chiseled_copper"
+        bulb = ("waxed_" if column % 2 else "") + prefix + "copper_bulb"
+        commands.append(f"fill {x - 1} 202 1188 {x - 1} 212 1188 minecraft:{trim}")
+        for row, (lit, powered) in enumerate((("false", "false"), ("false", "true"),
+                                              ("true", "false"), ("true", "true"))):
+            y = 211 - 3 * row
+            backing = "redstone_block" if powered == "true" else "tuff_bricks"
+            commands.extend([
+                f"setblock {x} {y} 1189 minecraft:{backing}",
+                f"setblock {x} {y} 1188 minecraft:{bulb}[lit={lit},powered={powered}]",
+            ])
+    commands.extend([
+        "tp @s 0.5 203 1174.5 facing 0.5 207 1188",
+        "gamemode creative @s",
+    ])
+    return commands
+
+
+def copper_bulb_light_rooms():
+    commands = [
+        "fill -19 201 1209 19 214 1247 minecraft:tuff_bricks hollow",
+    ]
+    for divider in (-8, 0, 8):
+        commands.append(f"fill {divider} 202 1231 {divider} 213 1246 minecraft:tuff_bricks")
+    for column, prefix in enumerate(COPPER_PREFIXES):
+        x = -12 + 8 * column
+        commands.extend([
+            f"fill {x - 2} 201 1231 {x + 2} 201 1238 minecraft:smooth_stone",
+            f"fill {x - 2} 202 1235 {x + 2} 205 1235 minecraft:smooth_stone",
+            f"setblock {x} 203 1233 minecraft:waxed_{prefix}copper_bulb[lit=true,powered=false]",
+        ])
+    commands.append("tp @s 0.5 202 1217.5 facing 0.5 203.6 1235")
+    return commands
+
+
+def copper_bulb_latches():
+    commands = ["fill -13 201 1252 13 201 1281 minecraft:polished_tuff"]
+    for column, prefix in enumerate(COPPER_PREFIXES):
+        x = -6 + 4 * column
+        commands.extend([
+            f"setblock {x} 203 1269 minecraft:air",
+            f"setblock {x} 203 1268 minecraft:waxed_{prefix}copper_bulb[lit=false,powered=false]",
+        ])
+    commands.append("tp @s 0.5 202 1259.5 facing 0.5 203.6 1268")
+    return commands
+
+
+def copper_bulb_faces():
+    commands = [
+        "fill -12 201 1286 12 201 1313 minecraft:polished_tuff",
+        "fill -1 211 1291 1 211 1294 minecraft:barrier",
+    ]
+    for column, prefix in enumerate(COPPER_PREFIXES):
+        lit = "true" if column % 2 else "false"
+        commands.append(f"setblock {-6 + 4 * column} 207 1302 minecraft:{prefix}copper_bulb[lit={lit},powered=false]")
+    commands.append("tp @s 0.5 202 1292.5 facing 0.5 207.2 1302")
+    return commands
+
+
+def lightning_rod_mounts():
+    commands = ["fill -13 201 1318 13 201 1348 minecraft:polished_tuff"]
+    mounts = (
+        (-9, 203, 1338, "up", -9, 202, 1338),
+        (-6, 203, 1338, "down", -6, 204, 1338),
+        (-3, 203, 1338, "north", -3, 203, 1339),
+        (0, 203, 1338, "south", 0, 203, 1337),
+        (3, 203, 1338, "east", 2, 203, 1338),
+        (6, 203, 1338, "west", 7, 203, 1338),
+    )
+    for x, y, z, facing, base_x, base_y, base_z in mounts:
+        commands.extend([
+            f"setblock {base_x} {base_y} {base_z} minecraft:chiseled_tuff",
+            f"setblock {x} {y} {z} minecraft:lightning_rod[facing={facing},powered=false]",
+        ])
+    commands.append("tp @s 0.5 202 1328.5 facing -0.5 203.5 1338")
+    return commands
+
+
+def lightning_rod_pedestal():
+    return [
+        "fill -9 201 1352 9 201 1380 minecraft:polished_tuff",
+        "setblock 0 202 1367 minecraft:waxed_copper_bulb[lit=false,powered=false]",
+        "setblock 0 203 1367 minecraft:lightning_rod[facing=up,powered=false]",
+        "tp @s 0.5 202 1359.5 facing 0.5 203.3 1367",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -1347,9 +1446,27 @@ def main():
         "phase_2_copper_powered": copper_powered_hardware(),
         "phase_2_chiseled_copper": copper_chiseled_faces(),
         "phase_2_chiseled_copper_top": ["tp @s 0.5 212 1133.5 facing 0.5 206.5 1141"],
+        "phase_2_copper_lighting_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 213 1174.5",
+        ],
+        "phase_2_copper_bulbs": copper_bulb_gallery(),
+        "phase_2_copper_bulb_light_rooms": copper_bulb_light_rooms(),
+        "phase_2_copper_bulb_latches": copper_bulb_latches(),
+        "phase_2_copper_bulb_faces": copper_bulb_faces(),
+        "phase_2_copper_bulb_tops": ["tp @s 0.5 212 1292.5 facing 0.5 207.7 1302"],
+        "phase_2_lightning_rod_mounts": lightning_rod_mounts(),
+        "phase_2_lightning_rod_mounts_back": ["tp @s 0.5 202 1345.5 facing -0.5 203.5 1338"],
+        "phase_2_lightning_rod_pedestal": lightning_rod_pedestal(),
+        "phase_2_lightning_strike": ["summon minecraft:lightning_bolt 0.5 204 1367.5"],
     }
     for name, commands in trial_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+    for value in (4, 8, 12, 15):
+        write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
+            "condition": "minecraft:location_check",
+            "predicate": {"light": {"light": value}},
+        })
     print(output)
 
 
