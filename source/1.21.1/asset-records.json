@@ -5683,6 +5683,66 @@
     "source": "OpenAI ImageGen original for diamond",
     "stage": "automated_validation_passed"
   },
+  "assets/minecraft/textures/item/diamond_axe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0bcbdd6b3b203a771ce8163f253f41b62341154cac0eed5b4a81fd6ee05284ed",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (diamond_axe)",
+    "source_sha256": "1dde920a6f7121b0f1706ebfaca9493cf3adea77d6511c3f9651bdb09aa6347f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/diamond_hoe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d0880dfc7910265975302c203378e47bee26aa068af8d19c3e270a21cf8b6710",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (diamond_hoe)",
+    "source_sha256": "62340d8f56dc053b0118c05f8216ca0487dd3d881fe0a6c11bc095a4c77211d0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/diamond_pickaxe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6fa2de3d5a58efa1cb72a917e0b750a881388719ab01bae12b6adcbd6d2b2e17",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (diamond_pickaxe)",
+    "source_sha256": "549a410d626c779c346484c4126822099eab6ed81f08458e22f05eb6cafa1e9b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/diamond_shovel.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "72507ddb8715c0e731648345c766ae82e490d6de61d5382222fc47e048562a7f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (diamond_shovel)",
+    "source_sha256": "0e5c5571a33b84cb1c22d55cdce59e208e89181d608c2fb2cf7f9b8e344aff78",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/diamond_sword.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e3846e88a6dbc80b1d7ff5fd3ff48d40239636e71fdd25463c2e9d42780bb59a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (diamond_sword)",
+    "source_sha256": "d10131eec6eec09d15e819828ed95de6c753072e1b1faed564a6e2c33813de6e",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/disc_fragment_5.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
@@ -5737,6 +5797,66 @@
     "sha256": "d4bd96c6bb9fffabab7b74669622b328e93df2e61e18cbacf6aa28a5f593c754",
     "source": "OpenAI ImageGen original for gold_ingot",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/golden_axe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "23deedcc3ed8fbd7a6e14c25b941d731f46bdd3cf741afbb8e87195e22f8a484",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (golden_axe)",
+    "source_sha256": "2c07c2a121a4e603fb9db43d236eaad387fe39b5e004e3df60000045ed77bd83",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/golden_hoe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3d3584fc2389ad765d96b5659c9e2d2c9b131634458024021e4d3bc66836d79e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (golden_hoe)",
+    "source_sha256": "ffbf89325da369a50938e1b9b978cfa610fa9ff6df1f35ccb92d116ef768c0c4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/golden_pickaxe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9fda44dafa194af704d159f52431f0279b9e85544cdcca1c6bc1de60b7a2206c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (golden_pickaxe)",
+    "source_sha256": "b248972ac6c6b68a4eadef7413c2f86a9665118a28ff02af86e62351fcccadcb",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/golden_shovel.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f53007e2efe6bf647dd6b569f6f19a5472fdee10f796dabb7e20de6c310603a0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (golden_shovel)",
+    "source_sha256": "e8e4fc86390100cb1f625ce523410d60248d05f3c042f36093b97b763a8336d8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/golden_sword.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.31.0-dev, Fancy graphics. Reviewed all 10 tools in inventory and first person. Crafted both pickaxes, harvested cobblestone and obsidian, checked the golden pickaxe mining limit at diamond ore, and verified log stripping, dirt paths, tilling, sword damage and durability.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "df7a48f566efc1ef755cb04bb7ec269cbb7e453797dbe21cfc41be0aed067174",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (golden_sword)",
+    "source_sha256": "05b156201dc9a74f52a4e6ed39134bee1a53bccedd0333d435c0920381b2f052",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/hopper.png": {
     "automated_validation": "passed",

@@ -2247,6 +2247,47 @@ def iron_tool_use() -> list[str]:
     ]
 
 
+GOLD_DIAMOND_MATERIALS = ("golden", "diamond")
+GOLD_DIAMOND_TOOLS = tuple(f"{material}_{kind}" for material in GOLD_DIAMOND_MATERIALS for kind in STARTER_TOOL_KINDS)
+
+
+def gold_diamond_tool_gallery() -> list[str]:
+    tag = "EverforgedGoldDiamondTools"
+    commands = [
+        "fill -9 202 3639 10 207 3639 minecraft:smooth_stone",
+        f"execute positioned 0.5 204.4 3638.25 run kill @e[type=minecraft:item_display,tag={tag},distance=..10]",
+    ]
+    for index, item in enumerate(GOLD_DIAMOND_TOOLS):
+        row, column = divmod(index, len(STARTER_TOOL_KINDS))
+        commands.append(showcase_item(item, tag, -6 + 3 * column + 0.5, 205.5 - row * 2.3, 3638.25, 2.05))
+    return commands + ["tp @s 0.5 202.74 3629.7 0 0"]
+
+
+def gold_diamond_tool_use() -> list[str]:
+    items = ",".join(
+        f'{{Slot:{slot}b,id:"minecraft:{item}",count:1}}'
+        for slot, item in enumerate(GOLD_DIAMOND_TOOLS)
+    )
+    commands = [
+        "fill -13 201 3652 13 201 3717 minecraft:smooth_stone",
+        "setblock 0 202 3661 minecraft:air",
+        f"setblock 0 202 3661 minecraft:chest[facing=north]{{Items:[{items}]}}",
+        "setblock -8 202 3675 minecraft:crafting_table",
+        "setblock -10 202 3710 minecraft:diamond_ore",
+        "execute positioned 10.5 202 3695.5 run kill @e[type=minecraft:husk,tag=EverforgedGoldDiamondTarget,distance=..8]",
+    ]
+    for row, (material, mining_block) in enumerate(zip(GOLD_DIAMOND_MATERIALS, ("stone", "obsidian"))):
+        z = 3690 + row * 10
+        for x, block in zip((-10, -5, 0, 5), (mining_block, "birch_log", "grass_block", "dirt")):
+            commands.append(f"setblock {x} 202 {z} minecraft:{block}")
+        commands.append(
+            f'summon minecraft:husk 10.5 202 {z + 0.5} '
+            f'{{Tags:["EverforgedGoldDiamondTarget","EverforgedGoldDiamond_{material}"],'
+            'NoAI:1b,Silent:1b,PersistenceRequired:1b,Health:20.0f}'
+        )
+    return commands + ["tp @s 0.5 208 3655 facing 0.5 202.5 3661.5"]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2752,6 +2793,21 @@ def main():
         "phase_3_iron_tools_use": iron_tool_use(),
     }
     for name, commands in phase_3_iron_tools_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_gold_diamond_views = {
+        "phase_3_gold_diamond_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3638.5",
+        ],
+        "phase_3_gold_diamond_gallery": gold_diamond_tool_gallery(),
+        "phase_3_gold_diamond_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3675",
+        ],
+        "phase_3_gold_diamond_use": gold_diamond_tool_use(),
+    }
+    for name, commands in phase_3_gold_diamond_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.31.0-dev
+
+- Added golden and diamond pickaxes, axes, shovels, hoes and swords.
+- Added showcase fixtures for inventory and held views, both pickaxe recipes, and the different mining tiers.
+
 ## 0.30.0-dev
 
 - Added forged iron pickaxes, axes, shovels, hoes and swords.
