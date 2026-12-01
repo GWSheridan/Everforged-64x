@@ -105,6 +105,8 @@ Run `/function everforged:phase_3_netherite_enter`, then `phase_3_netherite_gall
 
 Run `/function everforged:phase_3_ranged_enter`, then `phase_3_ranged_gallery` to compare bows, arrows and crossbow loads. Run `/function everforged:phase_3_ranged_use_enter`, then `phase_3_ranged_use` to build the firing range in a disposable world.
 
+If you edit a bow or crossbow sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

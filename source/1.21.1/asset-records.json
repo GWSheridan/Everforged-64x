@@ -5635,7 +5635,7 @@
   },
   "assets/minecraft/textures/item/bow.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],
@@ -5647,7 +5647,7 @@
   },
   "assets/minecraft/textures/item/bow_pulling_0.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],
@@ -5659,7 +5659,7 @@
   },
   "assets/minecraft/textures/item/bow_pulling_1.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],
@@ -5671,7 +5671,7 @@
   },
   "assets/minecraft/textures/item/bow_pulling_2.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],
@@ -5750,7 +5750,7 @@
   },
   "assets/minecraft/textures/item/crossbow_arrow.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],
@@ -5762,7 +5762,7 @@
   },
   "assets/minecraft/textures/item/crossbow_firework.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],
@@ -5774,7 +5774,7 @@
   },
   "assets/minecraft/textures/item/crossbow_pulling_0.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],
@@ -5786,7 +5786,7 @@
   },
   "assets/minecraft/textures/item/crossbow_pulling_1.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],
@@ -5798,7 +5798,7 @@
   },
   "assets/minecraft/textures/item/crossbow_pulling_2.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],
@@ -5810,7 +5810,7 @@
   },
   "assets/minecraft/textures/item/crossbow_standby.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
     "in_game_verified_editions": [
       "standard"
     ],

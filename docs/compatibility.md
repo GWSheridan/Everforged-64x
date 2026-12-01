@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.33.0-dev ZIPs loaded. Standard received a Fancy graphics review of the bow and crossbow draw frames, both loaded crossbow sprites and the arrow item and projectile. Both weapons fired ordinary arrows into the range and the crossbow loaded and launched an offhand firework. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.33.1-dev ZIPs loaded. Standard received a first-person review of the repaired bow and crossbow sides at rest, through all draw frames and with both loaded crossbow payloads. Both weapons fired ordinary arrows and the crossbow launched an offhand firework. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

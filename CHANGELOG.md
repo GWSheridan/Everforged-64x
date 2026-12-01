@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.33.1-dev
+
+- Closed see-through side gaps on the bow and crossbow in every draw and loaded state.
+
 ## 0.33.0-dev
 
 - Added a hardwood bow and steel-and-walnut crossbow with all three draw frames for each.
