@@ -97,6 +97,8 @@ Run `/function everforged:phase_3_records_enter`, then `phase_3_record_gallery` 
 
 Run `/function everforged:phase_3_starter_tools_enter`, then `phase_3_starter_tools_gallery` to inspect the wooden and stone tool sets. Run `/function everforged:phase_3_starter_tools_use_enter`, then `phase_3_starter_tools_use` for the inventory chest, crafting table and tool-use targets in a disposable world.
 
+Run `/function everforged:phase_3_iron_tools_enter`, then `phase_3_iron_tools_gallery` to inspect the seven sprites. Run `/function everforged:phase_3_iron_tools_use_enter`, then `phase_3_iron_tools_use` to build the inventory chest, crafting table, tool targets and obsidian frame in a disposable world.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

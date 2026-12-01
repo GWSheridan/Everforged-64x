@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.30.0-dev
+
+- Added forged iron pickaxes, axes, shovels, hoes and swords.
+- Added iron shears and a flint-and-steel sprite.
+- Added showcase fixtures for inventory and held views, crafting, diamond harvesting, shearing and portal lighting.
+
 ## 0.29.0-dev
 
 - Added carved wooden and bound stone pickaxes, axes, shovels, hoes and swords.

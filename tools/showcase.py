@@ -2206,6 +2206,47 @@ def starter_tool_use() -> list[str]:
     return commands + ["tp @s 0.5 208 3444 facing 0.5 202.5 3448.5"]
 
 
+IRON_TOOLS = tuple(f"iron_{kind}" for kind in STARTER_TOOL_KINDS) + ("shears", "flint_and_steel")
+
+
+def iron_tool_gallery() -> list[str]:
+    tag = "EverforgedIronTools"
+    commands = [
+        "fill -10 202 3525 11 207 3525 minecraft:smooth_stone",
+        f"execute positioned 0.5 204 3524.25 run kill @e[type=minecraft:item_display,tag={tag},distance=..10]",
+    ]
+    for index, item in enumerate(IRON_TOOLS):
+        commands.append(showcase_item(item, tag, 0.5 + 2.75 * (index - 3), 204.4, 3524.25, 2.05))
+    return commands + ["tp @s 0.5 202.78 3513.1 0 0"]
+
+
+def iron_tool_use() -> list[str]:
+    items = ",".join(
+        f'{{Slot:{slot}b,id:"minecraft:{item}",count:1}}'
+        for slot, item in enumerate(IRON_TOOLS)
+    )
+    return [
+        "fill -13 201 3540 13 201 3596 minecraft:smooth_stone",
+        "setblock 0 202 3547 minecraft:air",
+        f"setblock 0 202 3547 minecraft:chest[facing=north]{{Items:[{items}]}}",
+        "setblock -8 202 3562 minecraft:crafting_table",
+        "setblock -10 202 3580 minecraft:diamond_ore",
+        "setblock -6 202 3580 minecraft:spruce_log",
+        "setblock -2 202 3580 minecraft:grass_block",
+        "setblock 2 202 3580 minecraft:dirt",
+        "execute positioned 8.5 202 3580.5 run kill @e[tag=EverforgedIronToolTarget,distance=..4]",
+        'summon minecraft:husk 6.5 202 3580.5 {Tags:["EverforgedIronToolTarget","EverforgedIronHusk"],NoAI:1b,Silent:1b,PersistenceRequired:1b,Health:20.0f}',
+        'summon minecraft:sheep 10.5 202 3580.5 {Tags:["EverforgedIronToolTarget","EverforgedIronSheep"],NoAI:1b,Silent:1b,PersistenceRequired:1b,Color:12b,Sheared:0b}',
+        "setblock 10 202 3585 minecraft:oak_leaves[persistent=true]",
+        "fill 7 202 3590 10 206 3590 minecraft:air",
+        "fill 7 202 3590 10 202 3590 minecraft:obsidian",
+        "fill 7 206 3590 10 206 3590 minecraft:obsidian",
+        "fill 7 203 3590 7 205 3590 minecraft:obsidian",
+        "fill 10 203 3590 10 205 3590 minecraft:obsidian",
+        "tp @s 0.5 207.2 3543 facing 0.5 202.5 3547.5",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2696,6 +2737,21 @@ def main():
         "phase_3_starter_tools_use": starter_tool_use(),
     }
     for name, commands in phase_3_starter_tools_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_iron_tools_views = {
+        "phase_3_iron_tools_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3524.5",
+        ],
+        "phase_3_iron_tools_gallery": iron_tool_gallery(),
+        "phase_3_iron_tools_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3562",
+        ],
+        "phase_3_iron_tools_use": iron_tool_use(),
+    }
+    for name, commands in phase_3_iron_tools_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

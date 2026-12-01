@@ -5707,6 +5707,18 @@
     "source_sha256": "ed23497c8560cc7a3d5371abbe9c1d6eef7058d3e0c49307f13463e36628d9f4",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/flint_and_steel.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.30.0-dev, Fancy graphics. Reviewed seven inventory and held sprites. Crafted the iron pickaxe, shears and flint and steel. Harvested diamond, stripped spruce, made a path, tilled farmland, checked sword damage, sheared a sheep, harvested leaves and lit a Nether portal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1bce56928f114fa5936277a162d13de2df85d96395678ec92f548ef59f716c96",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (flint_and_steel)",
+    "source_sha256": "2877b55c8a0754397b28f8a098cfb6f5ac6fe5f7cbfbfd5ea951ea88e5722d53",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/glow_berries.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -5738,12 +5750,72 @@
     "source_sha256": "3217910b605eddb094fb4b6391ee06e16e1b6a1f38174b08b233233b8969d5e4",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/iron_axe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.30.0-dev, Fancy graphics. Reviewed seven inventory and held sprites. Crafted the iron pickaxe, shears and flint and steel. Harvested diamond, stripped spruce, made a path, tilled farmland, checked sword damage, sheared a sheep, harvested leaves and lit a Nether portal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3144c3b60ad45688232653b3b3d23ae5329f17a5c9ad69212772f9efc496f2b3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (iron_axe)",
+    "source_sha256": "fba0a3f17f001b33cffdd64cfdd8f7a5b97c4c84638ac511397d32fd66ed6bd9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/iron_hoe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.30.0-dev, Fancy graphics. Reviewed seven inventory and held sprites. Crafted the iron pickaxe, shears and flint and steel. Harvested diamond, stripped spruce, made a path, tilled farmland, checked sword damage, sheared a sheep, harvested leaves and lit a Nether portal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "476c079bbf15fb6ee5115d589b30dd57813406b4cc3f612e422c40f3ceb539c3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (iron_hoe)",
+    "source_sha256": "ed5457bacff28d80c67354d046028f6af98d397ffd8b04904c51975b4931cd94",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/iron_ingot.png": {
     "automated_validation": "passed",
     "seamless": false,
     "sha256": "78721bfb72304785df99ab5ae8fc1276ee17925403d1276d337a48583f3bc8b6",
     "source": "OpenAI ImageGen original for iron_ingot",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/iron_pickaxe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.30.0-dev, Fancy graphics. Reviewed seven inventory and held sprites. Crafted the iron pickaxe, shears and flint and steel. Harvested diamond, stripped spruce, made a path, tilled farmland, checked sword damage, sheared a sheep, harvested leaves and lit a Nether portal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7a3fcead0047a234cf6416d2479ddd0f01ea4469f5581b899a916e511de69697",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (iron_pickaxe)",
+    "source_sha256": "08dabda9e43d1be1b4ab9627744a9333f1f6f3a8356caa65c5e8cc90606b654b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/iron_shovel.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.30.0-dev, Fancy graphics. Reviewed seven inventory and held sprites. Crafted the iron pickaxe, shears and flint and steel. Harvested diamond, stripped spruce, made a path, tilled farmland, checked sword damage, sheared a sheep, harvested leaves and lit a Nether portal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "64f1c19a4743cc0e04add4772957d0b1c0fee2f6175df659af5c2cacc6363729",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (iron_shovel)",
+    "source_sha256": "5dc0019bad9b37d220cbe383d8885ef40628b6b6f18be3ec8a0798e16e659b78",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/iron_sword.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.30.0-dev, Fancy graphics. Reviewed seven inventory and held sprites. Crafted the iron pickaxe, shears and flint and steel. Harvested diamond, stripped spruce, made a path, tilled farmland, checked sword damage, sheared a sheep, harvested leaves and lit a Nether portal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6b417c94facba26dd17dea831fd9a78fe4784dc35d4f5ca1b9351d1cac4f57f0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (iron_sword)",
+    "source_sha256": "e425c7f80d01a86353002186c8c679550673d4be4832e0333cd31085789065ff",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/mangrove_propagule.png": {
     "automated_validation": "passed",
@@ -6067,6 +6139,18 @@
     "sha256": "23b3f012a4775bd941eb836b462753ca0cf9142d5f5ef29cccd36b40f81ddbd8",
     "source": "Original OpenAI ImageGen Phase 3 artwork (repeater_item)",
     "source_sha256": "13730e9289497802874987ff3fa4704cbe57d1b41efb9d4a23cb70c2d2ede9b7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/shears.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.30.0-dev, Fancy graphics. Reviewed seven inventory and held sprites. Crafted the iron pickaxe, shears and flint and steel. Harvested diamond, stripped spruce, made a path, tilled farmland, checked sword damage, sheared a sheep, harvested leaves and lit a Nether portal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3ddd28c7645e5516775be13a1e5e72ab4c8acfd384dcc5c21cd1a3d1ac05aec4",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (shears)",
+    "source_sha256": "dc2f6fabd04d29be17aa8347ef83ae6fcd14dd681ce76ea6637b0399adb3abfe",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/stone_axe.png": {
