@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.33.0-dev
+
+- Added a hardwood bow and steel-and-walnut crossbow with all three draw frames for each.
+- Added distinct loaded crossbow artwork for arrows and fireworks, plus new ordinary arrow inventory and projectile textures.
+- Added a ranged gallery and firing range to the 1.21.1 showcase.
+
 ## 0.32.0-dev
 
 - Added dark forged netherite pickaxes, axes, shovels, hoes and swords.

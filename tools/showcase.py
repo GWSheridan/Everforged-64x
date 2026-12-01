@@ -2322,6 +2322,42 @@ def netherite_use() -> list[str]:
     ]
 
 
+def ranged_gallery() -> list[str]:
+    tag = "EverforgedRanged"
+    commands = [
+        "fill -10 202 3890 11 207 3890 minecraft:smooth_stone",
+        f"execute positioned 0.5 204.4 3889.25 run kill @e[type=minecraft:item_display,tag={tag},distance=..16]",
+    ]
+    displays = (
+        ("bow", None),
+        ("arrow", None),
+        ("crossbow", None),
+        ("crossbow", "arrow"),
+        ("crossbow", "firework_rocket"),
+    )
+    for index, (item, projectile) in enumerate(displays):
+        x = 0.5 + 3.4 * (index - 2)
+        command = showcase_item(item, tag, x, 204.5, 3889.25, 2.8)
+        if projectile:
+            item_data = f'id:"minecraft:{item}",count:1'
+            load = f'{{id:"minecraft:{projectile}",count:1}}'
+            command = command.replace(item_data, item_data + f',components:{{"minecraft:charged_projectiles":[{load}]}}')
+        commands.append(command)
+    return commands + ["tp @s 0.5 202.88 3878.0 0 0"]
+
+
+def ranged_use() -> list[str]:
+    return [
+        "fill -7 201 3911 7 201 3941 minecraft:smooth_stone",
+        "fill -5 202 3939 5 207 3939 minecraft:smooth_stone",
+        "setblock 0 203 3938 minecraft:target",
+        "setblock -3 203 3938 minecraft:target",
+        "setblock 3 203 3938 minecraft:target",
+        "tp @s 0.5 202 3928.0 0 0",
+        "gamemode creative @s",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2857,6 +2893,21 @@ def main():
         "phase_3_netherite_use": netherite_use(),
     }
     for name, commands in phase_3_netherite_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_ranged_views = {
+        "phase_3_ranged_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3889",
+        ],
+        "phase_3_ranged_gallery": ranged_gallery(),
+        "phase_3_ranged_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3928",
+        ],
+        "phase_3_ranged_use": ranged_use(),
+    }
+    for name, commands in phase_3_ranged_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

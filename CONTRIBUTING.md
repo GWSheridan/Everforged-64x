@@ -103,6 +103,8 @@ Run `/function everforged:phase_3_gold_diamond_enter`, then `phase_3_gold_diamon
 
 Run `/function everforged:phase_3_netherite_enter`, then `phase_3_netherite_gallery` to see the tools and upgrade items. Run `/function everforged:phase_3_netherite_use_enter`, then `phase_3_netherite_use` to build the blast furnace, crafting and smithing fixtures in a disposable world.
 
+Run `/function everforged:phase_3_ranged_enter`, then `phase_3_ranged_gallery` to compare bows, arrows and crossbow loads. Run `/function everforged:phase_3_ranged_use_enter`, then `phase_3_ranged_use` to build the firing range in a disposable world.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

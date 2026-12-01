@@ -5590,12 +5590,36 @@
     "source_sha256": "6839c3f059c3f0e9f1785221c63723c6a13088b3f3fc0652da880f44f52b8474",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/projectiles/arrow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b61ade09978672f741f1e83f9bce71202b4d19386067e7ed3823665ee56c55a9",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (arrow), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "3fbafb05448c6628bb8b1fac27655d40b7af3cd50541fd37f3d87c769f6b4bdf",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/apple.png": {
     "automated_validation": "passed",
     "seamless": false,
     "sha256": "ae98cdb68bae88463f8d457d27b3a7fd5d99c0b50f2feae79b692c8adabe17ad",
     "source": "OpenAI ImageGen apple item sprite",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/arrow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d4ac3c191a552d3c645727f981a057d15883f50f4833de5011b0f3bb9078f270",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (arrow), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "3fbafb05448c6628bb8b1fac27655d40b7af3cd50541fd37f3d87c769f6b4bdf",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/bamboo.png": {
     "automated_validation": "passed",
@@ -5607,6 +5631,54 @@
     "sha256": "ee414bd310ca81ebff301030e0e700bd6319cce4189131748a904feb30bde494",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "c3fc6d2d2fe56747a77096e357503179abea8ad0816352b4e6235010a67a1136",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/bow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "02e5aef43b3c5ebc449ccf416568eb29d203cca93e8fbbc923fa90b3b2c59fde",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (bow, linen), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "7fa9d2959ee6cc489f9286f7c4b9c02c94ca2cd87bc9c75dfa4424defc88a9d4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/bow_pulling_0.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c079fcf7bdaf97561cba50197c89ba66f84c6382333d81c0a78424e318ae6f94",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (bow, linen, arrow), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "db4d162285160a4abaa89f297cad12b4458cd3f0efb2d04e776ef5f8af0f6836",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/bow_pulling_1.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "767e6ccd9a7852a72a88bc001dd717a8b86de0afabc798602f4fe22a669a6f1d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (bow, linen, arrow), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "db4d162285160a4abaa89f297cad12b4458cd3f0efb2d04e776ef5f8af0f6836",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/bow_pulling_2.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "dd9aa0549b3778cd0ebe5ff17878d7c786a8f181043472f670f3c9877caede8d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (bow, linen, arrow), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "db4d162285160a4abaa89f297cad12b4458cd3f0efb2d04e776ef5f8af0f6836",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/brewing_stand.png": {
@@ -5674,6 +5746,78 @@
     "sha256": "16524c855d6a1df1c73f110eded0cb5913f20b8e7c47e0e4db5e70d101bc4d58",
     "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
     "source_sha256": "b92e32b5813f19e9188e65e11215996d15da8ca84958a8e3790f476031baf130",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/crossbow_arrow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2018f57a9ec54e3fc5c34314b182976c16fd57290398e0ceac52130b214456a8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crossbow, linen, arrow), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "30215c8c9cc34a649bf410ed7e299302141d072a24b7422b6a33faa0694eed7b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/crossbow_firework.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "00c1a83e89b1c8c305313d7ca245ffb9bcacd47291ea563433c5ebbd8064661a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crossbow, linen, firework), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "38cd9f52ef5891326f783521969dbc29fc2a8273f6075d6130a05492f20b6b5d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/crossbow_pulling_0.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b82a2c464c2e0bb3feaa71b3cd382fd82367165dc910d5d0b3c8d32dc7054300",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crossbow, linen), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "2d4cafcb354dcb98e8210cad02864b12983147bb53c9ea32a588e1b2db865e23",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/crossbow_pulling_1.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f1ab729934273ea82433684017006141208e1eb4ca36b003793072d245a2fb0c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crossbow, linen), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "2d4cafcb354dcb98e8210cad02864b12983147bb53c9ea32a588e1b2db865e23",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/crossbow_pulling_2.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6347c6f371dca0feefb18f833312f0f64fa20b8205d8e3d81b54a52dbd134b97",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crossbow, linen), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "2d4cafcb354dcb98e8210cad02864b12983147bb53c9ea32a588e1b2db865e23",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/crossbow_standby.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b134ece9d7c7bf050310102e255a14a71e4e6258881154fe1b36fce9a30bc9c5",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (crossbow, linen), fitted to the 1.21.1 item and projectile frames",
+    "source_sha256": "2d4cafcb354dcb98e8210cad02864b12983147bb53c9ea32a588e1b2db865e23",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/diamond.png": {
