@@ -101,6 +101,8 @@ Run `/function everforged:phase_3_iron_tools_enter`, then `phase_3_iron_tools_ga
 
 Run `/function everforged:phase_3_gold_diamond_enter`, then `phase_3_gold_diamond_gallery` to inspect both tool sets. Run `/function everforged:phase_3_gold_diamond_use_enter`, then `phase_3_gold_diamond_use` to build the crafting and tool-use fixtures in a disposable world.
 
+Run `/function everforged:phase_3_netherite_enter`, then `phase_3_netherite_gallery` to see the tools and upgrade items. Run `/function everforged:phase_3_netherite_use_enter`, then `phase_3_netherite_use` to build the blast furnace, crafting and smithing fixtures in a disposable world.
+
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
 ```console

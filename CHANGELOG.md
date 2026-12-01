@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.32.0-dev
+
+- Added dark forged netherite pickaxes, axes, shovels, hoes and swords.
+- Added netherite scrap, the netherite ingot and the Netherite Upgrade smithing template.
+- Added showcase fixtures for refining the alloy, duplicating the template and upgrading diamond tools.
+
 ## 0.31.0-dev
 
 - Added golden and diamond pickaxes, axes, shovels, hoes and swords.

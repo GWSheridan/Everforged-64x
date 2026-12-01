@@ -6189,6 +6189,102 @@
     "source_sha256": "8da3237d00d8a7a7c64807ca53ad6e802421118f699a68368a7f88edd6d95bee",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/netherite_axe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.32.0-dev, Fancy graphics. Reviewed eight inventory and display sprites and all five held tools. Blasted ancient debris into scrap, crafted a netherite ingot, duplicated the upgrade template and upgraded all five diamond tools. The pickaxe kept its custom name, wear and Unbreaking III and harvested ancient debris.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d427f8edfd60651a6239ae38a4ef172df055c503fbf510a1a73a753205f4ae91",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (netherite_axe)",
+    "source_sha256": "356e7a996e1d63a8ce47154470ffb074cdcb8fa10ab684d2a426d1295e02b988",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/netherite_hoe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.32.0-dev, Fancy graphics. Reviewed eight inventory and display sprites and all five held tools. Blasted ancient debris into scrap, crafted a netherite ingot, duplicated the upgrade template and upgraded all five diamond tools. The pickaxe kept its custom name, wear and Unbreaking III and harvested ancient debris.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "50372912547745c8367bb8bfda33b18ffe49c7d6a3f9a089923a5e196b59751b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (netherite_hoe)",
+    "source_sha256": "54bc73e3c719fe6379437381a5cc0e79a726d65b5a0d48fdf5691cf8dcfef1fa",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/netherite_ingot.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.32.0-dev, Fancy graphics. Reviewed eight inventory and display sprites and all five held tools. Blasted ancient debris into scrap, crafted a netherite ingot, duplicated the upgrade template and upgraded all five diamond tools. The pickaxe kept its custom name, wear and Unbreaking III and harvested ancient debris.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7e6318ea2bf1a16c3f63c15430527886ac1f78a4c81a9476166405a12bf0549c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (netherite_ingot)",
+    "source_sha256": "c7bd9fb1ce52fca4928157c685f72090a680893f0d4a2b1053e20c0d5fa75875",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/netherite_pickaxe.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.32.0-dev, Fancy graphics. Reviewed eight inventory and display sprites and all five held tools. Blasted ancient debris into scrap, crafted a netherite ingot, duplicated the upgrade template and upgraded all five diamond tools. The pickaxe kept its custom name, wear and Unbreaking III and harvested ancient debris.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "fd20c66ad613eccea5d67f5da6d09518cb647811a1032776eebe27926da7734b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (netherite_pickaxe)",
+    "source_sha256": "05c7cc54fd95cc09c10c4607594037ff181ba3ee178b0c69d2cec7655b46135b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/netherite_scrap.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.32.0-dev, Fancy graphics. Reviewed eight inventory and display sprites and all five held tools. Blasted ancient debris into scrap, crafted a netherite ingot, duplicated the upgrade template and upgraded all five diamond tools. The pickaxe kept its custom name, wear and Unbreaking III and harvested ancient debris.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0ad1a99d127760a12224ec9eb7c5a0cbd1e62d417c8d022a0560c5caf63ed8a0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (netherite_scrap)",
+    "source_sha256": "a1d0e28bc370983bd7d5183381dedb3bd898d52c9adbd926e97b360d98ea049b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/netherite_shovel.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.32.0-dev, Fancy graphics. Reviewed eight inventory and display sprites and all five held tools. Blasted ancient debris into scrap, crafted a netherite ingot, duplicated the upgrade template and upgraded all five diamond tools. The pickaxe kept its custom name, wear and Unbreaking III and harvested ancient debris.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "591fc9dca53e790352a1540b38fc86a2c0230a38a40c627f0d2cace5f9f40cf0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (netherite_shovel)",
+    "source_sha256": "071d1ea43a5444ab17370c0c1485aad4de2d025b1ab56a9d1ed3af663afca623",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/netherite_sword.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.32.0-dev, Fancy graphics. Reviewed eight inventory and display sprites and all five held tools. Blasted ancient debris into scrap, crafted a netherite ingot, duplicated the upgrade template and upgraded all five diamond tools. The pickaxe kept its custom name, wear and Unbreaking III and harvested ancient debris.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1d898a6e973513d4d2aa24549a8de5aac53a751cea1fe668373bca629a8dbeaa",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (netherite_sword)",
+    "source_sha256": "a49b8d63705ebb6e684912d8603f4d3c3caec89f4e6e39f0131f2737d7829bfd",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/netherite_upgrade_smithing_template.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.32.0-dev, Fancy graphics. Reviewed eight inventory and display sprites and all five held tools. Blasted ancient debris into scrap, crafted a netherite ingot, duplicated the upgrade template and upgraded all five diamond tools. The pickaxe kept its custom name, wear and Unbreaking III and harvested ancient debris.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3ec766b2f6480457397106547605300cbf5d4a0981d6945a4df2f9c81e247097",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (netherite_upgrade_smithing_template)",
+    "source_sha256": "058baa61a9bde417228e68e2af6edc8e1c46af4b33967553a69b79961f5afdda",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/oxidized_copper_door.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",

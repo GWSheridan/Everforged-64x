@@ -2288,6 +2288,40 @@ def gold_diamond_tool_use() -> list[str]:
     return commands + ["tp @s 0.5 208 3655 facing 0.5 202.5 3661.5"]
 
 
+NETHERITE_TOOLS = tuple(f"netherite_{kind}" for kind in STARTER_TOOL_KINDS)
+NETHERITE_ITEMS = NETHERITE_TOOLS + ("netherite_ingot", "netherite_scrap", "netherite_upgrade_smithing_template")
+
+
+def netherite_gallery() -> list[str]:
+    tag = "EverforgedNetheriteTools"
+    commands = [
+        "fill -11 202 3755 12 207 3755 minecraft:smooth_stone",
+        f"execute positioned 0.5 204.4 3754.25 run kill @e[type=minecraft:item_display,tag={tag},distance=..12]",
+    ]
+    for index, item in enumerate(NETHERITE_ITEMS):
+        commands.append(showcase_item(item, tag, 0.5 + 2.55 * (index - 3.5), 204.4, 3754.25, 2.05))
+    return commands + ["tp @s 0.5 202.78 3742.1 0 0"]
+
+
+def netherite_use() -> list[str]:
+    items = ",".join(
+        f'{{Slot:{slot}b,id:"minecraft:{item}",count:1}}'
+        for slot, item in enumerate(NETHERITE_ITEMS)
+    )
+    return [
+        "fill -13 201 3780 13 201 3845 minecraft:smooth_stone",
+        "setblock 0 202 3789 minecraft:air",
+        f"setblock 0 202 3789 minecraft:chest[facing=north]{{Items:[{items}]}}",
+        "setblock -8 202 3800 minecraft:crafting_table",
+        "setblock 0 202 3800 minecraft:air",
+        "setblock 0 202 3800 minecraft:blast_furnace[facing=north]",
+        'data merge block 0 202 3800 {BurnTime:0s,CookTime:0s,CookTimeTotal:100s,Items:[{Slot:0b,id:"minecraft:ancient_debris",count:4},{Slot:1b,id:"minecraft:coal",count:1}]}',
+        "setblock 8 202 3800 minecraft:smithing_table",
+        "setblock -10 202 3830 minecraft:ancient_debris",
+        "tp @s 0.5 207.2 3785 facing 0.5 202.5 3789.5",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2808,6 +2842,21 @@ def main():
         "phase_3_gold_diamond_use": gold_diamond_tool_use(),
     }
     for name, commands in phase_3_gold_diamond_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_netherite_views = {
+        "phase_3_netherite_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3754.5",
+        ],
+        "phase_3_netherite_gallery": netherite_gallery(),
+        "phase_3_netherite_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3800",
+        ],
+        "phase_3_netherite_use": netherite_use(),
+    }
+    for name, commands in phase_3_netherite_views.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):
