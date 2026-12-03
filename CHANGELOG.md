@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.37.0-dev
+
+- Added seamless amethyst and budding amethyst, all three crystal bud stages, the mature cluster and the amethyst shard.
+- Added a copper and amethyst spyglass with an inventory sprite, complete held-model textures and a clear scope overlay.
+- Added a geode gallery, cluster harvesting fixture and spyglass target to the 1.21.1 showcase.
+
 ## 0.36.0-dev
 
 - Added 32 compass frames and 32 recovery compass frames with stable cases and rotating needles.

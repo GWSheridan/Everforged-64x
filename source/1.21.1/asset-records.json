@@ -363,6 +363,30 @@
     "source_sha256": "ca906f7b6d2f86135cbd4bafe5e1cc50ed99118a00962e99af09ccb55709448b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/amethyst_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "970bf268e46baf2eedbaf3ef29052b96c24e9b069ee22d84c8df84e79e66aba9",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (amethyst), prepared for native Minecraft 1.21.1",
+    "source_sha256": "e739e8e61696f837143c274f751b484742161eeeb044cc991d1d6ba67af83de7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/amethyst_cluster.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "812353411474108717fd0bc26f4054c782bd98f3db5ce5f6ab71802aafa037f8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (cluster), prepared for native Minecraft 1.21.1",
+    "source_sha256": "f640f2c5aceba106748a95ba952c112b3bab19a90fca5956f2317cac3f0a2958",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/ancient_debris_side.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.12.0-dev, Fancy review of Nether Wastes ore deposits, all Nether wart ages with growth confirmed by ticking, attached hanging and climbing vines, and quartz tops, undersides, and adjoining walls and floors",
@@ -895,6 +919,18 @@
     "sha256": "48b6d42d4e840790ecbbdc20ef57933906cf0c7239eb773e19a31fdf92786f81",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "3d78fedb943b3845328d9711591f10a33a3a318ffe1fa15f5c32d319abed3553",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/budding_amethyst.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "da0040cb9ba5b987ff1ed678c3109e76d84697d0ce3d669aea041d7666706831",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (budding, growth), prepared for native Minecraft 1.21.1",
+    "source_sha256": "0c6ee4e0d1f267be4035a52d5629b4618da1b2a9d2e3751de591a4c1e1966e09",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/calcite.png": {
@@ -2883,6 +2919,18 @@
     "source": "OpenAI ImageGen original lapis inclusions on Everforged stone artwork",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/large_amethyst_bud.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "95f00408fd65bece53c69f578884188360a76c04ba8582040e24c6b64e9cc96d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (growth), prepared for native Minecraft 1.21.1",
+    "source_sha256": "4c24c8da6af4fea29f68c96c3adc37969ddcbc1c793535759731d45b814a7263",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/lectern_base.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
@@ -3167,6 +3215,18 @@
     "sha256": "e1c846b30c1cbba92ea5efb617edfb67a0968581161b10e880a91e0960f21613",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "8525cff0a5f9eec9ba474fc4ca578606abaf6d5daec8aba5a9e13d0213d14f44",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/medium_amethyst_bud.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1cae35cd4eb71caf41e04bf76f7855648ad512d4d3849060793b2dd14fa9c5d8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (growth), prepared for native Minecraft 1.21.1",
+    "source_sha256": "4c24c8da6af4fea29f68c96c3adc37969ddcbc1c793535759731d45b814a7263",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/moss_block.png": {
@@ -4549,6 +4609,18 @@
     "source_sha256": "10b0382714320cfdfaf0fa26eae91b80547ba4e0341b1297c3fb9fa1d7af6ee0",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/small_amethyst_bud.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8e3aba568720f362909de8f0aa1eda5a9099dc6ee8370861f83a0332f2f860c8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (growth), prepared for native Minecraft 1.21.1",
+    "source_sha256": "4c24c8da6af4fea29f68c96c3adc37969ddcbc1c793535759731d45b814a7263",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/small_dripleaf_side.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
@@ -5636,6 +5708,18 @@
     "sha256": "13e7c31e57921dacc4e0fe56efd9651c17063130f4e258e2c34b71df3a35b353",
     "source": "Original OpenAI ImageGen Phase 3 artwork (tipped_arrow), prepared for native item and projectile UVs",
     "source_sha256": "c58a121ca3b8c2d05c9b1b82b34c254ac358502ff6c9b89943d518e9344b4dd9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/amethyst_shard.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c3acd9b66d35f0820590f7a7ccf07bdd504f774fa4bfd934410be3ed4333c37e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (shard), prepared for native Minecraft 1.21.1",
+    "source_sha256": "88f38197cbfda4a000bc0d0d9f5e77dbe9dc50704b87c0b56326b9f8b3885ebe",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/apple.png": {
@@ -7669,6 +7753,30 @@
     "source_sha256": "e84b4aad378d93cc885f9722dc90f49079f405fc705d0d294b41a726bdbccd51",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/spyglass.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Crafted the spyglass from harvested amethyst. Reviewed the inventory sprite, held model, clear scope, and verified zoom and return to normal view.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9ad0e41991331898c95150fbe10188a6d582c6942e86329407b36369ee62f375",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (spyglass), prepared for native Minecraft 1.21.1",
+    "source_sha256": "a186bc9a406ad87e1768a6edffcba7ad7424443964f783768dfa2de0524485b7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/spyglass_model.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Crafted the spyglass from harvested amethyst. Reviewed the inventory sprite, held model, clear scope, and verified zoom and return to normal view.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a2c77d2331abe137a9eae0349978eaa0615500eef3c9ebd15dd9b31f64b93ad4",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (spyglass, lens), prepared for native Minecraft 1.21.1",
+    "source_sha256": "a75b02fb58cde414a1d3e9a4fd7945b45c6a9dbb63ae32ee4e509c4c5c698d44",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/stone_axe.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
@@ -7835,6 +7943,18 @@
     "sha256": "56d8a5d71d5265b2b26b3a425ebc718e9f1d5e1dfb3ff9a5648b9f69819ac057",
     "source": "Original OpenAI ImageGen Phase 3 artwork (wooden_sword)",
     "source_sha256": "a38174eaa4f69b877e83e62e073377e351232134c99c7711f54316c66d05805a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/misc/spyglass_scope.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Crafted the spyglass from harvested amethyst. Reviewed the inventory sprite, held model, clear scope, and verified zoom and return to normal view.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c38a758aaf603cbbfb69846fb2b42f6b7f34501d31549889b8d2d01ec6045457",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (scope), prepared for native Minecraft 1.21.1",
+    "source_sha256": "824e4150b0c8380adaac1ec09c95e9f5f95ce12a721b0311d52e8fa0394ed98a",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/particle/note.png": {

@@ -111,6 +111,8 @@ Run `/function everforged:phase_3_fishing_enter`, then `phase_3_fishing_gallery`
 
 Run `/function everforged:phase_3_navigation_enter`, then `phase_3_navigation_gallery` to compare the compass, recovery compass and clock. The `phase_3_navigation_use_enter` and `phase_3_navigation_use` functions build a lodestone station in a disposable world.
 
+Run `/function everforged:phase_3_geode_enter`, then `phase_3_geode_gallery` to compare the amethyst tiles, buds, cluster and spyglass. The `phase_3_geode_use_enter` and `phase_3_geode_use` functions build the harvesting, crafting and zoom fixtures in a disposable world.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod or riding lure sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.

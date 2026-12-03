@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.36.0-dev ZIPs loaded. Standard received a Fancy graphics review of the navigation tools and their closed cases. The compass tracked spawn and a linked lodestone, the recovery compass tracked an actual death location, and the clock showed noon, sunset, midnight and sunrise. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.37.0-dev ZIPs loaded. Standard received a Fancy graphics review of the solid amethyst joins, wall and floor growth stages, and spyglass views. Survival testing harvested four shards, crafted a spyglass and verified native zoom and return to normal view. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

@@ -2448,6 +2448,47 @@ def navigation_use() -> list[str]:
     ]
 
 
+AMETHYST_GROWTH = ("small_amethyst_bud", "medium_amethyst_bud", "large_amethyst_bud", "amethyst_cluster")
+
+
+def geode_gallery() -> list[str]:
+    tag = "EverforgedGeode"
+    commands = [
+        "fill -12 201 4359 12 201 4377 minecraft:smooth_stone",
+        "fill -12 202 4375 -2 206 4375 minecraft:smooth_stone",
+        "fill -10 202 4374 -7 205 4374 minecraft:amethyst_block",
+        "fill -5 202 4374 -2 205 4374 minecraft:budding_amethyst",
+        "fill 0 202 4374 9 205 4374 minecraft:amethyst_block",
+        "fill 0 202 4372 9 202 4373 minecraft:budding_amethyst",
+        f"execute positioned 0.5 204 4372 run kill @e[type=minecraft:item_display,tag={tag},distance=..20]",
+    ]
+    for index, growth in enumerate(AMETHYST_GROWTH):
+        x = 1 + 2 * index
+        commands.append(f"setblock {x} 203 4373 minecraft:{growth}[facing=up]")
+        commands.append(f"setblock {x} 205 4373 minecraft:{growth}[facing=north]")
+    commands.extend([
+        showcase_item("amethyst_shard", tag, -8.5, 207.2, 4373.25, 1.8),
+        showcase_item("spyglass", tag, -3.5, 207.2, 4373.25, 2.1),
+        "tp @s 0 204.15 4359.5 0 0",
+    ])
+    return commands
+
+
+def geode_use() -> list[str]:
+    return [
+        "fill -10 201 4435 10 201 4485 minecraft:smooth_stone",
+        "setblock -5 201 4440 minecraft:budding_amethyst",
+        "setblock -5 202 4440 minecraft:air",
+        "setblock -5 202 4440 minecraft:amethyst_cluster[facing=up]",
+        "setblock 0 202 4450 minecraft:crafting_table",
+        "fill -7 202 4484 7 207 4484 minecraft:amethyst_block",
+        "fill -7 205 4483 7 205 4483 minecraft:budding_amethyst",
+        "setblock 0 203 4483 minecraft:target",
+        "tp @s -4.5 202 4438.25 0 31",
+        "gamemode creative @s",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -3043,6 +3084,21 @@ def main():
         "phase_3_navigation_use": navigation_use(),
     }
     for name, commands in phase_3_navigation.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_geode = {
+        "phase_3_geode_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4374",
+        ],
+        "phase_3_geode_gallery": geode_gallery(),
+        "phase_3_geode_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4450",
+        ],
+        "phase_3_geode_use": geode_use(),
+    }
+    for name, commands in phase_3_geode.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):
