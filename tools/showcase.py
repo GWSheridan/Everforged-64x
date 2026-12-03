@@ -2426,6 +2426,28 @@ def fishing_use() -> list[str]:
     ]
 
 
+def navigation_gallery() -> list[str]:
+    tag = "EverforgedNavigation"
+    commands = [
+        "fill -8 202 4232 9 207 4232 minecraft:smooth_stone",
+        f"execute positioned 0.5 204.5 4231.25 run kill @e[type=minecraft:item_display,tag={tag},distance=..15]",
+    ]
+    for index, item in enumerate(("compass", "recovery_compass", "clock")):
+        commands.append(showcase_item(item, tag, 0.5 + 4.5 * (index - 1), 204.5, 4231.25, 3.75))
+    return commands + ["tp @s 0.5 202.88 4221.25 0 0"]
+
+
+def navigation_use() -> list[str]:
+    return [
+        "fill -10 201 4258 13 201 4330 minecraft:smooth_stone",
+        "setblock 0 201 4282 minecraft:gold_block",
+        "setblock 7 202 4282 minecraft:lodestone",
+        "setblock 0 201 4318 minecraft:crying_obsidian",
+        "tp @s 0.5 202 4262.5 0 0",
+        "gamemode creative @s",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -3006,6 +3028,21 @@ def main():
         "phase_3_fishing_use": fishing_use(),
     }
     for name, commands in phase_3_fishing.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_navigation = {
+        "phase_3_navigation_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 4231",
+        ],
+        "phase_3_navigation_gallery": navigation_gallery(),
+        "phase_3_navigation_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 4282",
+        ],
+        "phase_3_navigation_use": navigation_use(),
+    }
+    for name, commands in phase_3_navigation.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

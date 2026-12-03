@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/everforged_clock_case",
+  "textures": {
+    "layer0": "minecraft:item/clock_13"
+  }
+}

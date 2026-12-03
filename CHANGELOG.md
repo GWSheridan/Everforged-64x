@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.36.0-dev
+
+- Added 32 compass frames and 32 recovery compass frames with stable cases and rotating needles.
+- Added all 64 clock frames with an animated sun, moon and twilight dial. Each instrument uses closed side faces.
+- Added a navigation gallery and lodestone test station to the 1.21.1 showcase.
+
 ## 0.35.0-dev
 
 - Added an oak and brass fishing rod with separate idle and cast artwork, plus a cork bobber.

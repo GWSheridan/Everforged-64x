@@ -31,7 +31,28 @@ class RangedSideFaceTest(unittest.TestCase):
                 with self.subTest(state=state):
                     self.check_model(state)
 
-    def check_model(self, state):
+    def test_navigation_frames_share_closed_case_geometry(self):
+        for family in ("compass", "recovery_compass", "clock"):
+            with self.subTest(family=family):
+                root = f"item/{family}"
+                base = json.loads((ASSETS / f"models/{root}.json").read_bytes())
+                shell = f"minecraft:item/everforged_{family}_case"
+                self.assertEqual(base["parent"], shell)
+                self.check_model(root, shell.removeprefix("minecraft:"))
+                mask = self.navigation_mask(base)
+                states = {override["model"] for override in base["overrides"]}
+                for state in states:
+                    model = json.loads((ASSETS / f"models/{state}.json").read_bytes())
+                    self.assertEqual(model["parent"], shell)
+                    self.assertEqual(self.navigation_mask(model), mask)
+
+    def navigation_mask(self, model):
+        layer = model["textures"]["layer0"].removeprefix("minecraft:")
+        with Image.open(ASSETS / f"textures/{layer}.png") as sprite:
+            self.assertEqual(sprite.size, (64, 64))
+            return sprite.getchannel("A").tobytes()
+
+    def check_model(self, state, geometry=None):
         model = json.loads((ASSETS / f"models/{state}.json").read_bytes())
         layer = model["textures"]["layer0"].removeprefix("minecraft:")
         with Image.open(ASSETS / f"textures/{layer}.png") as sprite:
@@ -48,7 +69,8 @@ class RangedSideFaceTest(unittest.TestCase):
                         for direction, (dx, dy) in SIDES.items() if (x + dx, y + dy) not in filled)
 
         actual = Counter()
-        for element in model["elements"]:
+        geometry = json.loads((ASSETS / f"models/{geometry}.json").read_bytes()) if geometry else model
+        for element in geometry["elements"]:
             left, bottom, back = element["from"]
             right, top, front = element["to"]
             self.assertEqual((back, front), (7.5, 8.5))

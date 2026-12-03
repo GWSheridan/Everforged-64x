@@ -5765,6 +5765,534 @@
     "source_sha256": "38d77e59abccf26d3060bd4a0d1cc2c4cfd1fc00e16a2df685de0b78c54b762d",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/clock_00.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. Noon, sunset, midnight and sunrise.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ada9081ede1695ed316cb5007af74d0f788d206d58b8eb08f8fcf5003ced1381",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 00",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/clock_01.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "a81713db49634e71a98a51d4024a8781b39ce9280123fb3b27282558b00f54c2",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 01",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_02.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "4eaeba747d9f1b13de41a240777d3144708f9b76c0fd49a5427ab070e3224908",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 02",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_03.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "dc9e14c9e1db81460088507e21f367556f748b14de4d2eccbfffd225a993b9d3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 03",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_04.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "bbe419c8b0636550d9c2f4229ab462c03d32993c8ceb5cb3d961d2409cb3e917",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 04",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_05.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "cf1da92627085fa73ba65a462d11bc22bf4b4d0cbd5381c18d2d8646ce278831",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 05",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_06.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "b70204253c5766c310dd9039773bd3cb082cde22c48b0a079126a585706118c6",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 06",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_07.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "a21119a2fce6bf17738296f337a6aa8f1c78b51599d2d9c09af737f2c4823e0b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 07",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_08.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "ad1e58639af16dcc722d7555c71788236e40c2174958e51441452c1c1c4ce5f4",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 08",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_09.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "e9964095f527536ad57b8d8e201c0dbd9adf8854808a7c84e23dca1847615688",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 09",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_10.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "3531bece519e70a64f1f7f6fcd6f3121c61c298a3e4d30da3b6d0c966feb2b0a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 10",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_11.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "21823e323f423c5657f30df48a55c1b682d1f194271e9d68f83763a415eb2555",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 11",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_12.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "05097b4a104a1c1303119222b2949bd28999f01d29f69769de3b723cb71b8668",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 12",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_13.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "e11494992ce244c1170978f38d9d77052902c2c4a2f6d8c342cc6459b448c79e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 13",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_14.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. Noon, sunset, midnight and sunrise.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "eea20eeda552eb1225a501be6f621654f2adaee5e683f609524a99a44e246fa5",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 14",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/clock_15.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "4ba6eafe19ffc2421b8fe2f8ce91bf584d2d86b1992453a5bdf857cbe797af1b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 15",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_16.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "ef1230ab76d3099f11b9e922454953e6657572c95288c4091782e0eb3e8cde94",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 16",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_17.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "bfea2ac93dfd0ec1bcf5c7f19b5c9834dd889a102749bd5401eb3d9992202cb7",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 17",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_18.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "19b376b5cbfd3e10140b02bc64a9a3d1e601ccf540255b2daea70546624abd69",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 18",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_19.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "db0a906aa008af93a2e28050869a30397bfecfb7977712cdf23d20afac3f1e7a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 19",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_20.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "f7c6abf584acc8f5af128875ea52beb259fc265c29cc04a05919c6d1ae7b1231",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 20",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_21.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "a2c97952e1a9846ea21ba3647c12a7057cdd83b7039117376fd0de1319aeac6b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 21",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_22.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "fe74fa78a8b2432781b3e24c29c04177140d2e2e854c18ea2216435d9f901fcf",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 22",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_23.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "952858b059da8fde074e41fb08e3bd6ffb27091319076c54344f382d3e53ef9f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 23",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_24.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "d79a4dc99a852dda9592f136aa2f676e0c1130e47dfae188026d947c584fc5c2",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 24",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_25.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "8a70723f0be914314772c0c92d9217579325809d3856454d474803f928043ac4",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 25",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_26.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "4110ad6558f41f167634b0fbde9d725fae04008e2f5aaa59ca316d3db757d30c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 26",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_27.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "9c593e0d58280ae05a871186aecb053759c51c4e9b5215bf74c53922d5ace981",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 27",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_28.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "b9f177034176fa5af384c5a46d300f5129278fb6629bb35498dca0f850512b05",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 28",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_29.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "59e71d52192ea51f48aee994a085377447d8e251e7ec7538ec7f73a34a349884",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 29",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_30.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "2d2c5cd20bfb01ad08fabe6c999a65237a8ea3a43f4105771d5575b8916da89f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 30",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_31.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "ebbfb09f8c85e4df9d267fdf531d307605fe4c28a2a847fcac08ab114121a1d0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 31",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_32.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. Noon, sunset, midnight and sunrise.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8990d89f7989b4b683fced6f370c7effd0083dcd7db5b9a3b119a50477e58134",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 32",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/clock_33.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "57d97f138008063a3683f2ef704eb5eaf4eae924d00c291a0b51bbd71c040422",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 33",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_34.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "12b4bf7e21fd1de1be4dfca324ead605088f768f6a92da0a48f7a9cd1729fcd0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 34",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_35.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "bfb4856e53312432abe6a93e83ccfc8a7d1c72980f1583be4d0b6af2ff95d866",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 35",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_36.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "acc8258a2d0eb859e7c23db26f02164e8a2e4cb2f519089c64be113bd21554bc",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 36",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_37.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "82c6d635f16d677b3480364a565275849e271a68560e9a84256dc2a328ad8769",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 37",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_38.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "c0dbd3f6e1c4820f1267442d568e5b0828e5ce28d94cbddb9976863348547a04",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 38",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_39.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "e096d8210622d32a6b90ad8cd04846f5b57112ab9643ec23b3cd5beb83869c44",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 39",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_40.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "e62ebc8b9593200a0e5724debb281cb56e2071ff4ce88de41b1b6ab3a39388f2",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 40",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_41.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "8cbb361b91d7f647ffda84d5d2271f5c15b2a3278ef72a51a127f964efd0cb03",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 41",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_42.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "4f56f5cb1806ff5d2059ebb48d8f0b9a13232b25b08330e8dfaf3140458e651f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 42",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_43.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "670f5bb895683c3db959302ee664969f908953e64ebec1a13e2f22ed0049ef8f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 43",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_44.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "24646b4212d68cf1ae5d8724a561a7488f153f4761398944cf049c1101fcdf32",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 44",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_45.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "ceb2a3bf21a7a23d6aca51e713adc84bd6e5dc85e10268e03ac811b0c10e208c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 45",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_46.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "7d6d2ed4d31c05830aaf021137bbf726b5adaa1c61ebca2fd2f10652b0bcc3c8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 46",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_47.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "24bba0c703ff1d3f00ad8e714c3033f8113811caf514187dd01864956a11cf28",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 47",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_48.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "a9979e686c36d117332ae642ff444f7facf6b5e8e39e2a28d4e353aebeae5fb8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 48",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_49.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "f5eda259b27f047de887a6430f2a44ae1babeb5eb9d6ae10939765efe4ffadf5",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 49",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_50.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. Noon, sunset, midnight and sunrise.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d6812cf1142e8a105f9154659eeb7a554b68704c6dd7566192dc0d63d61a0350",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 50",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/clock_51.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "e888ea427091960baa8cb985bab95d8e97cefe1742e928b353620d4f48b6c5b0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 51",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_52.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "6929ea9d4ae7de795f228e3f3a972e4050024d08974198a30bcd644230bcc628",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 52",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_53.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "16fc46923523a3d17c7b1bd18ea21aed4f21229590558f7841c5507bd0d96c37",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 53",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_54.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "3f324d14ef1c8aecad3005d0b5ee653e77d6a57ca563c2c925fe550de5837df4",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 54",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_55.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "1a3079bf4e485b021a145dd58635d3d89a4c7d75903f00fa1ae12168a332a8fa",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 55",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_56.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "563d46fbbb3b6a4ff33ad8678dfd0c4f9c909f059aaa3bbe9bbd8a5024d22f1b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 56",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_57.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "4a180ad859d2f6aca601e94c15b3cc603ed28eae0cd93b792bc2c049f668f7b3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 57",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_58.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "06e8bedcb5fb1fc61139afdd2c985bcdd62f99d340d7a34c9b0182fac7ace75d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 58",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_59.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "80ca84b6c167e1823e74f334c59e086f8fdef866e6c9d5ea7c3abf9b1e2d3ba2",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 59",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_60.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "8815a42271432ecf46d5aefa18568f904527a24f463f930211fe4a5ac041d790",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 60",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_61.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "d7aa992a54185a26dff6c098190eb4e803e29818b2c3d5b8f667db2b3dbb7532",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 61",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_62.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "bf838205accab83962e0b0bab7da70dfdbba3591a4c0184ed0fcd8ee19d08520",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 62",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/clock_63.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "6ee7f0f7b97661826d79342379f73e1f0dcfe17f344e1c792c5d040e7360a1c5",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clock-face, clock-disc), composited for native 1.21.1 model frame 63",
+    "source_sha256": "649fd1d1d13136fba29a1c808b99928a1e0b2eb09f1e15531561d203706dd087",
+    "stage": "under_refinement"
+  },
   "assets/minecraft/textures/item/coal.png": {
     "automated_validation": "passed",
     "seamless": false,
@@ -5783,6 +6311,278 @@
     "source": "Original OpenAI ImageGen Phase 3 artwork (comparator_item)",
     "source_sha256": "57c5d0b403b7ad42f3bc528075e80cfe796d7f7e6a4a94073bb0250df71aafb1",
     "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/compass_00.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. World spawn bearings and native lodestone binding.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5d1db90d780907560fd55ee4d65b62f64213e0c5ddb2cef21cacd30a7ca228b1",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 00",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/compass_01.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "2d9c9394621c5d65d3b2582c0db16f3cebc57ec58950c089a1bd3ad2c4e7459c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 01",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_02.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "a0b5809778d1562f5ca3a9975ad1d863c76d31824755e317f8cbed5cf12b7318",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 02",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_03.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "5ef2bafb6c62c0dae5c368931e14e7cf39e9545c52f7a54c2de7715725916015",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 03",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_04.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "cc3df286d7a5e90dafd8b16d4570bb5f7fe9a290d0c94d9cb066b2ca54571c60",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 04",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_05.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "cdec76f22c83b4443613c2af7ee22c09be07cc0a06010e512e84963366e3e9ea",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 05",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_06.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "037495aaa4f8ea38ca696bf84603264d3608bf3931fa1faa59ebc6e97a414505",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 06",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_07.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "7e70b6180b791d06f14d369369505338a249d4a97127c6ba4e1e71be4ca3ef80",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 07",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_08.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. World spawn bearings and native lodestone binding.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "96ad7e8e60c0a5f8bdb7e79765c2f90a2364827a57749ed08edb68c09ff76810",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 08",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/compass_09.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "97f58f5360f6015dadd73f4d2d62afb9132114166f23c43171e3c8576af695bc",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 09",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_10.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "41e0cb65d7acb8842a38a8f90afa1ac2b5bb14bf076a916387054afc65819d49",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 10",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_11.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "d0ad94abe245f6411051efbbe292018e6be1e76813ebf64e07c25b5e5f627eef",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 11",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_12.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "46658408b7460acffb1518b1e05192a660dd7254c04f80dd67e04499f21bd5cc",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 12",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_13.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "5ad4bb6686f38f06492933c9753caf068f3c335f5919b95bc59ac87c00b20188",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 13",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_14.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "4f8f4fd2b1e88822cba5f763f62fc19f906a00047fdf37cf3baedadd1ff28bce",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 14",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_15.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "f6057ce74cb92a5045c308e26018eabfa103876f11633ed0fa5274158d92a22b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 15",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_16.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. World spawn bearings and native lodestone binding.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "fb9683047d8a35bcecc14db789f31af58b7ec1d2c510e465d06c86ccbac40401",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 16",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/compass_17.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "c2eab219c9f34277e042f91f375a6df3224cd343d9538ada56d93b2a64ff4b2a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 17",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_18.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "29ab6de146306bf93eb7041d2e66c045901d1d91b8629a6b2a0b7543aea3100d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 18",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_19.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "e66b1eeb24d66860de5e0204ce83e02b2876749d4f3240a93a3587c05ff88571",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 19",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_20.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "295151de4eecbb21fd52c433eec2b0807111c0602938540195bd28cc2cdacceb",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 20",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_21.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "507e61b60801fbb2a944ac9d0d58335e3d45fe9b36818d1df150b9947c0c3081",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 21",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_22.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "de39d44fdb4076aaeeb18213969ed672f4ce31811541064bd88e3970feace7f3",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 22",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_23.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "00405657b807e300c84cc4114dadebd556913c399d7aebe2dadea0f032faff28",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 23",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_24.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. World spawn bearings and native lodestone binding.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f2e12ff8d4a9d1a934306475bc4aae26383dd390f4f28d7125fc26a37a5c82b7",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 24",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/compass_25.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "53a11e6400340ece8c6f962f6b010ade6e8daea1257e78c02a424e8b0e2478ab",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 25",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_26.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "d01c80f7c1cb7402e5c656be65474814c85511356eb6d0ed150d5c39d0de1cad",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 26",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_27.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "1a0600b2c38e53b79af0209d2c63764fb4889d16b70fd963c2c9f14f2e3a6a32",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 27",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_28.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "371d36ea0259218319addd610d6c041e67a612c963e265029a102c0aec34ce11",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 28",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_29.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "20350a22b261c5bac75738d9368b1692c58e7eae894dbf39e1187fabba6a3990",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 29",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_30.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "147c4c71e1eac42a31386c14ba4e699da27aad56e0d934c3c72b8390e340ab5a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 30",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/compass_31.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "5b11d90adbb10fbaf6e0883232c452bbb018f578c0821ede780f6573518c8c8d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (compass-face, compass-needle), composited for native 1.21.1 model frame 31",
+    "source_sha256": "c23d4f0adfd7118047bca568e743b6caa9a2745158a22bac37e10e5f20fafc29",
+    "stage": "under_refinement"
   },
   "assets/minecraft/textures/item/copper_door.png": {
     "automated_validation": "passed",
@@ -6548,6 +7348,278 @@
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "217ad3f1e2b2d59b693c5850941e72c46719ed04363ecb9148ffa7a89e0f84f4",
     "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/recovery_compass_00.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. Bearings to the actual player death location after respawn.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "592ab12faf12a0bfa403a0debc2c2c718187b0e1a765748bb467303a780f43c5",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 00",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/recovery_compass_01.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "8c7ebd88a180740ae7827fc87d92f2d072e9fcc4fddb67912365fac9c9087354",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 01",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_02.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "8d0ba40f57cccd5d5557ce22763b4bce2fd99e31947b13ceaeeefa19a27d1922",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 02",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_03.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "974ab66d08a983cea7a52a5cce058574c48527d9a0b2282ef40c37d2da01cc1e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 03",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_04.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "9218bde74d3db2c11ec03ed7067e657113c1a24593ea16f8410217e9aa24a587",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 04",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_05.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "771ec5573ae4c8d8485b0488e8a38f3f6e3b0c061b21b91cf87f2d6be4398c9a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 05",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_06.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "2c2e356a6079a1f9ceedd0bb88108e4e2f40a7c6de37bd8ee0e774be365f3ab5",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 06",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_07.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "0e4d4e1ea918360581d1cd17275db1e0fdfd0503467b041ad01427441b1dea15",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 07",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_08.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. Bearings to the actual player death location after respawn.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "51dfe87e3b58f0ca4d772306b67f2c1c560a304f461104e7f83a76d4cc281766",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 08",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/recovery_compass_09.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "b970f79e59103efb7c4a700a052b331dab2422f3ec5040a5fe038c6e26ea1f82",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 09",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_10.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "c36022e3a4997f4f624c7eb6f663c8afc36f7474d8f9a2bccedb1889e076e506",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 10",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_11.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "fbcd84fbd3b7668bd925dfc9fc536c817d22a6360e3b3d42741372e76604dd05",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 11",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_12.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "b8a0e1cafa32201565bb1ae9fe3b21521cf978ea4c3ba3a8c9b53590dc2a3801",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 12",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_13.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "bb2be00145c0f336d3e5a587dd17677c6a4d3395c895f7fde853ba703bb08a12",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 13",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_14.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "4ac80ffbba949213f98968c469d2fcc90b303c0aafcbd258e4829532d0ae7caa",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 14",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_15.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "fd515d0efc178bdfc16ee9b5bd606aba82ff07484c0b2387eb9b0183d7ed2531",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 15",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_16.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. Bearings to the actual player death location after respawn.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f0c3ff7ff211d8b25ca62c862b38753cafc6fbddac9617d9857cc4e05a1bc0d6",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 16",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/recovery_compass_17.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "6e8ee18c24d5a58e3fc97d2785bd0eb287d8f7af92357baa285679714e58222b",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 17",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_18.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "4ade132fde85696bba4865a80c581c3f229e3c011957b5960bba0c6710189611",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 18",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_19.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "39cb7db57260dbd1abc67090a45002ffae8e590817c47b73599210c9dc6a7f63",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 19",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_20.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "f481b8a3b9b56e81b901db35f2964cf0f2a5f2e3dcefbf91bd7dae6e96746b21",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 20",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_21.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "466ae3188c8761c5960ad0cb9a497bed5f29f5e0039b7e5a1b7e7a5e2ceaffd1",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 21",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_22.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "8dc1c462a5ed90381ebf5a5d6becd856047ca41e2793a7bba5777948d7f48a8d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 22",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_23.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "ed770e27c6f102e18d5c8ed1a16e196c5c59e403f939854adecccafb37042f0d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 23",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_24.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. Bearings to the actual player death location after respawn.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "97b900ed0b766a01bfa8bdb7e145a27335f23a5b03a30543b85c278a613c12e8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 24",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/recovery_compass_25.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "32513eedfe89cecee01989f08c38a464a48350db45849db692c382481229f288",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 25",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_26.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "e24f18278754c4366f6fa984eff85b683b670f1665e2f839770a39281fb95e71",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 26",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_27.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "80ef41f1246da83c7bae645bdfeede1203db812ddbd07839cd12c0e370ff14fb",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 27",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_28.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "18ed7c1e0cd936fcbbe7c0880d1579fcfac7bc61e201dd88e239b232a94bb5a6",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 28",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_29.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "8143223fd2945ac1799b65738c4879fa0965b1f710dc1c964be2b5e95e2bfa34",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 29",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_30.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "9d4d52030b16a7f0f73f1d26a4a9665c28fe206670112895708c1384e929c94c",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 30",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/recovery_compass_31.png": {
+    "automated_validation": "passed",
+    "seamless": false,
+    "sha256": "5e2e9cf3614f25d0949ed087067407c4392e1601a21e120966cd778067739b58",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 31",
+    "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
+    "stage": "under_refinement"
   },
   "assets/minecraft/textures/item/redstone.png": {
     "automated_validation": "passed",
