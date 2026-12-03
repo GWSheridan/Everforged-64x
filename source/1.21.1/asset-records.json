@@ -5602,6 +5602,30 @@
     "source_sha256": "3fbafb05448c6628bb8b1fac27655d40b7af3cd50541fd37f3d87c769f6b4bdf",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/projectiles/spectral_arrow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.34.0-dev, Fancy graphics. Reviewed spectral and tipped arrow items, healing, swiftness and poison tints, and both embedded projectiles. Survival bow shots consumed the expected arrows and applied Glowing and Slowness to separate test mobs.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d2719ec072e2a6f3e6b54b8245d018f5a3b0b063b338e3dd35744635bf95d0eb",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (spectral_arrow), prepared for native item and projectile UVs",
+    "source_sha256": "e84b4aad378d93cc885f9722dc90f49079f405fc705d0d294b41a726bdbccd51",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/projectiles/tipped_arrow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.34.0-dev, Fancy graphics. Reviewed spectral and tipped arrow items, healing, swiftness and poison tints, and both embedded projectiles. Survival bow shots consumed the expected arrows and applied Glowing and Slowness to separate test mobs.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "13e7c31e57921dacc4e0fe56efd9651c17063130f4e258e2c34b71df3a35b353",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (tipped_arrow), prepared for native item and projectile UVs",
+    "source_sha256": "c58a121ca3b8c2d05c9b1b82b34c254ac358502ff6c9b89943d518e9344b4dd9",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/apple.png": {
     "automated_validation": "passed",
     "seamless": false,
@@ -6513,6 +6537,18 @@
     "source_sha256": "dc2f6fabd04d29be17aa8347ef83ae6fcd14dd681ce76ea6637b0399adb3abfe",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/spectral_arrow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.34.0-dev, Fancy graphics. Reviewed spectral and tipped arrow items, healing, swiftness and poison tints, and both embedded projectiles. Survival bow shots consumed the expected arrows and applied Glowing and Slowness to separate test mobs.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b105be5039a5f467779e7696189ff6c8cacfbcc8fb8dad6fc57b4265e8951c24",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (spectral_arrow), prepared for native item and projectile UVs",
+    "source_sha256": "e84b4aad378d93cc885f9722dc90f49079f405fc705d0d294b41a726bdbccd51",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/stone_axe.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.29.0-dev, Fancy graphics. Reviewed all ten tools in inventory and first-person. Crafted both pickaxe tiers, harvested cobblestone and raw iron, stripped oak, made dirt paths, tilled soil and checked hits and durability against husks in the disposable world.",
@@ -6571,6 +6607,30 @@
     "sha256": "5940aa0f1f00545128fcbca01b123a1fd95bc459e4359318434e68c3a897a90d",
     "source": "Original OpenAI ImageGen Phase 3 artwork (stone_sword)",
     "source_sha256": "a91d181acce34896bda8376380861611b33e7bb11377aa326cd039d52ca386f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/tipped_arrow_base.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.34.0-dev, Fancy graphics. Reviewed spectral and tipped arrow items, healing, swiftness and poison tints, and both embedded projectiles. Survival bow shots consumed the expected arrows and applied Glowing and Slowness to separate test mobs.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c04fe976948a0e2101638964b276795ffc6a181c774608cc544c7759591611db",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (tipped_arrow), prepared for native item and projectile UVs",
+    "source_sha256": "c58a121ca3b8c2d05c9b1b82b34c254ac358502ff6c9b89943d518e9344b4dd9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/tipped_arrow_head.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.34.0-dev, Fancy graphics. Reviewed spectral and tipped arrow items, healing, swiftness and poison tints, and both embedded projectiles. Survival bow shots consumed the expected arrows and applied Glowing and Slowness to separate test mobs.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f1b6d09598ba2aa88216b0936f87db2b463b587dc06fc2283a0fe9c0bb2f4e13",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (tipped_arrow), prepared for native item and projectile UVs",
+    "source_sha256": "c58a121ca3b8c2d05c9b1b82b34c254ac358502ff6c9b89943d518e9344b4dd9",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/weathered_copper_door.png": {

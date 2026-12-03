@@ -2358,6 +2358,40 @@ def ranged_use() -> list[str]:
     ]
 
 
+def special_arrows_gallery() -> list[str]:
+    tag = "EverforgedSpecialArrows"
+    variants = (("arrow", None), ("spectral_arrow", None), ("tipped_arrow", "healing"),
+                ("tipped_arrow", "swiftness"), ("tipped_arrow", "poison"))
+    commands = [
+        "fill -10 202 3998 11 207 3998 minecraft:smooth_stone",
+        f"execute positioned 0.5 204.4 3997.25 run kill @e[type=minecraft:item_display,tag={tag},distance=..16]",
+    ]
+    for index, (item, potion) in enumerate(variants):
+        x = 0.5 + 3.4 * (index - 2)
+        display = showcase_item(item, tag, x, 204.5, 3997.25, 3.2)
+        if potion:
+            stack = f'id:"minecraft:{item}",count:1'
+            contents = f',components:{{"minecraft:potion_contents":{{potion:"minecraft:{potion}"}}}}'
+            display = display.replace(stack, stack + contents)
+        commands.append(display)
+    return commands + ["tp @s 0.5 202.88 3986.0 0 0"]
+
+
+def special_arrows_use() -> list[str]:
+    return [
+        "fill -8 201 4022 8 201 4055 minecraft:smooth_stone",
+        "fill -3 202 4039 5 206 4039 minecraft:smooth_stone",
+        "setblock 0 203 4038 minecraft:target",
+        "setblock 3 203 4038 minecraft:target",
+        "execute positioned 0.5 202 4050.5 run kill @e[tag=EverforgedArrowTarget,distance=..9]",
+        'summon minecraft:cow -4.5 202 4050.5 {NoAI:1b,PersistenceRequired:1b,Tags:["EverforgedArrowTarget","EverforgedSpectralTrial"]}',
+        'summon minecraft:cow 4.5 202 4050.5 {NoAI:1b,PersistenceRequired:1b,Tags:["EverforgedArrowTarget","EverforgedTippedTrial"]}',
+        "effect give @e[tag=EverforgedArrowTarget] minecraft:resistance 120 2 true",
+        "tp @s 0.5 202 4028 0 0",
+        "gamemode creative @s",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2908,6 +2942,21 @@ def main():
         "phase_3_ranged_use": ranged_use(),
     }
     for name, commands in phase_3_ranged_views.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_special_arrows = {
+        "phase_3_special_arrows_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 3997",
+        ],
+        "phase_3_special_arrows_gallery": special_arrows_gallery(),
+        "phase_3_special_arrows_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 4028",
+        ],
+        "phase_3_special_arrows_use": special_arrows_use(),
+    }
+    for name, commands in phase_3_special_arrows.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

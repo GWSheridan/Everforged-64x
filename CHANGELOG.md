@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.34.0-dev
+
+- Added golden spectral arrows and alchemical tipped arrows with original inventory and projectile artwork.
+- Preserved potion-dependent tinting on the tipped arrowhead and added a showcase for the variants.
+
 ## 0.33.1-dev
 
 - Closed see-through side gaps on the bow and crossbow in every draw and loaded state.
