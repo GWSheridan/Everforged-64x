@@ -2392,6 +2392,40 @@ def special_arrows_use() -> list[str]:
     ]
 
 
+def fishing_gallery() -> list[str]:
+    tag = "EverforgedFishing"
+    commands = [
+        "fill -8 202 4090 9 207 4090 minecraft:smooth_stone",
+        f"execute positioned 0.5 204.5 4089.25 run kill @e[type=minecraft:item_display,tag={tag},distance=..15]",
+    ]
+    for index, item in enumerate(("fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick")):
+        commands.append(showcase_item(item, tag, 0.5 + 4.5 * (index - 1), 204.5, 4089.25, 3.5))
+    return commands + ["tp @s 0.5 202.88 4079.25 0 0"]
+
+
+def fishing_use() -> list[str]:
+    return [
+        "fill -10 199 4118 10 199 4156 minecraft:smooth_stone",
+        "fill -10 200 4115 10 201 4119 minecraft:smooth_stone",
+        "fill -10 200 4120 -9 201 4156 minecraft:smooth_stone",
+        "fill 9 200 4120 10 201 4156 minecraft:smooth_stone",
+        "fill -10 200 4156 10 201 4157 minecraft:smooth_stone",
+        "fill -8 200 4120 8 201 4155 minecraft:water",
+        "fill -7 201 4171 -2 201 4210 minecraft:smooth_stone",
+        "fill 2 200 4171 7 200 4210 minecraft:smooth_stone",
+        "fill 2 201 4171 2 202 4210 minecraft:smooth_stone",
+        "fill 7 201 4171 7 202 4210 minecraft:smooth_stone",
+        "fill 2 201 4171 7 201 4171 minecraft:smooth_stone",
+        "fill 2 201 4210 7 201 4210 minecraft:smooth_stone",
+        "fill 3 201 4172 6 201 4209 minecraft:lava",
+        "execute positioned 0.5 202 4180.5 run kill @e[tag=EverforgedFishingMount,distance=..50]",
+        'summon minecraft:pig -4.5 202 4177.5 {Saddle:1b,NoAI:1b,PersistenceRequired:1b,Tags:["EverforgedFishingMount","EverforgedPigTrial"]}',
+        'summon minecraft:strider 4.5 202 4177.5 {Saddle:1b,NoAI:1b,PersistenceRequired:1b,Tags:["EverforgedFishingMount","EverforgedStriderTrial"]}',
+        "tp @s 0.5 202 4118.75 0 17",
+        "gamemode creative @s",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -2957,6 +2991,21 @@ def main():
         "phase_3_special_arrows_use": special_arrows_use(),
     }
     for name, commands in phase_3_special_arrows.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_fishing = {
+        "phase_3_fishing_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 4089",
+        ],
+        "phase_3_fishing_gallery": fishing_gallery(),
+        "phase_3_fishing_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 4127",
+        ],
+        "phase_3_fishing_use": fishing_use(),
+    }
+    for name, commands in phase_3_fishing.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

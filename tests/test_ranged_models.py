@@ -7,7 +7,7 @@ import unittest
 from PIL import Image
 
 ASSETS = Path(__file__).resolve().parents[1] / "source/1.21.1/shared/assets/minecraft"
-ROOT_MODELS = ("bow", "crossbow")
+ROOT_MODELS = ("bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick")
 SIDES = {"west": (-1, 0), "east": (1, 0), "up": (0, -1), "down": (0, 1)}
 
 
@@ -23,17 +23,18 @@ def covered_cells(direction, x0, y0, x1, y1):
 
 
 class RangedSideFaceTest(unittest.TestCase):
-    def test_all_bow_and_crossbow_surfaces_are_closed_and_opaque(self):
+    def test_all_ranged_item_surfaces_are_closed_and_opaque(self):
         for root in ROOT_MODELS:
             base = json.loads((ASSETS / f"models/item/{root}.json").read_bytes())
-            states = [f"item/{root}", *(override["model"] for override in base["overrides"])]
+            states = [f"item/{root}", *(override["model"] for override in base.get("overrides", []))]
             for state in states:
                 with self.subTest(state=state):
                     self.check_model(state)
 
     def check_model(self, state):
         model = json.loads((ASSETS / f"models/{state}.json").read_bytes())
-        with Image.open(ASSETS / f"textures/{model['textures']['layer0']}.png") as sprite:
+        layer = model["textures"]["layer0"].removeprefix("minecraft:")
+        with Image.open(ASSETS / f"textures/{layer}.png") as sprite:
             alpha = sprite.getchannel("A")
         width, height = alpha.size
         texels_per_unit = width / 16

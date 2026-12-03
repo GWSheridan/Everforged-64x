@@ -1,4 +1,4 @@
-"""Bake closed side faces for the Everforged bow and crossbow from their sprites."""
+"""Bake closed side faces for Everforged bows, rods and lures from their sprites."""
 
 import argparse
 from hashlib import file_digest
@@ -14,6 +14,7 @@ from packlib import ROOT, target_config
 VERSION = "1.21.1"
 ASSETS = ROOT / "source" / VERSION / "shared" / "assets" / "minecraft"
 DEPTH = (7.5, 8.5)
+ROOT_MODELS = ("bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick")
 
 
 def runs(indices):
@@ -97,18 +98,29 @@ def main():
             return json.loads(client.read(f"assets/minecraft/models/item/{name}.json"))
 
         default = read_model("generated")
-        for name in ("bow", "crossbow"):
+        def display_transforms(model):
+            parent = model.get("parent", "").removeprefix("minecraft:")
+            if not parent.startswith("item/"):
+                return model.get("display", {})
+            return display_transforms(read_model(parent.removeprefix("item/"))) | model.get("display", {})
+
+        for name in ROOT_MODELS:
             root = read_model(name)
             # Preserve the native display transforms and all item-state predicates.
+            display = display_transforms(root)
             root.pop("parent")
             root["gui_light"] = default["gui_light"]
-            root["display"] = default["display"] | root["display"]
+            root["display"] = display
+            if name == "fishing_rod":
+                # Align the narrow eyelet with the native first-person line origin.
+                for hand in ("firstperson_righthand", "firstperson_lefthand"):
+                    display[hand]["translation"][0] -= 0.18
             states = {name: root}
-            for override in root["overrides"]:
+            for override in root.get("overrides", []):
                 state = override["model"].removeprefix("item/")
                 states[state] = read_model(state)
             for state, model in states.items():
-                layer = model["textures"]["layer0"]
+                layer = model["textures"]["layer0"].removeprefix("minecraft:")
                 model["textures"]["particle"] = "#layer0"
                 with Image.open(ASSETS / "textures" / f"{layer}.png") as image:
                     elements = list(model_elements(image))

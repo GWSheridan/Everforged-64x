@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.35.0-dev
+
+- Added an oak and brass fishing rod with separate idle and cast artwork, plus a cork bobber.
+- Added carrot and warped fungus riding lures. All four held models have closed side faces.
+- Added a fishing pond and two riding trials to the 1.21.1 showcase.
+
 ## 0.34.0-dev
 
 - Added golden spectral arrows and alchemical tipped arrows with original inventory and projectile artwork.

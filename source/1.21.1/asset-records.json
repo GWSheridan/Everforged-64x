@@ -5590,6 +5590,18 @@
     "source_sha256": "6839c3f059c3f0e9f1785221c63723c6a13088b3f3fc0652da880f44f52b8474",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/fishing_hook.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.35.0-dev, Fancy graphics. Reviewed the held and cast rod, bobber and two mounted lures. Cast, waited for a bite and caught loot in Survival. The carrot lure boosted a saddled pig and the warped fungus lure boosted a saddled strider.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ede0e80f5b54672f03d0d0372a7318bd70c7217d6607fcdce1f8b14546db021e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (float) prepared for native fishing and lure models",
+    "source_sha256": "838209a30529d766d6489e75f8cf4d9728eb802363fa9b85b0b4bb40cc7b8092",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/projectiles/arrow.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
@@ -5715,6 +5727,18 @@
     "sha256": "0f3f75f2876ebbf06a5f35d7fcb9485c54b4b2f33b5685a69935c58246c38cf1",
     "source": "Original OpenAI ImageGen Phase 3 artwork (brewing_stand_item)",
     "source_sha256": "7733706393ac62d2fa0f0865444b8533c7baea811ff088bd7f3a121585f305db",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/carrot_on_a_stick.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.35.0-dev, Fancy graphics. Reviewed the held and cast rod, bobber and two mounted lures. Cast, waited for a bite and caught loot in Survival. The carrot lure boosted a saddled pig and the warped fungus lure boosted a saddled strider.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "055fbc4e99e5d9e1fbe9f958d3389cb0c194ad5d8a901fb8dfd6c8261e2a3250",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (rod, carrot) prepared for native fishing and lure models",
+    "source_sha256": "822a8b6c1f4b41b6cde89aca0fb9365fb2374dbba2abb551c0fd252d7e07421a",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/cauldron.png": {
@@ -5933,6 +5957,30 @@
     "sha256": "184bb3466bacdc28d552c829d764434629a6d55247497ee4af6ca19ffedaf8e6",
     "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
     "source_sha256": "ed23497c8560cc7a3d5371abbe9c1d6eef7058d3e0c49307f13463e36628d9f4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/fishing_rod.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.35.0-dev, Fancy graphics. Reviewed the held and cast rod, bobber and two mounted lures. Cast, waited for a bite and caught loot in Survival. The carrot lure boosted a saddled pig and the warped fungus lure boosted a saddled strider.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ce049897c7b911bd8d1e925de2e34ecf3b1f6cd8cd10a091970c07110076129d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (rod, float) prepared for native fishing and lure models",
+    "source_sha256": "724b6856280862dc105b7fa8a7a94e3292614be0eb2ac395d406ad821c958d93",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/fishing_rod_cast.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.35.0-dev, Fancy graphics. Reviewed the held and cast rod, bobber and two mounted lures. Cast, waited for a bite and caught loot in Survival. The carrot lure boosted a saddled pig and the warped fungus lure boosted a saddled strider.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b7a7de3b00a709081c9a04a7045947482bc9244c35c5a71ab0289e5f62307ae9",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (rod) prepared for native fishing and lure models",
+    "source_sha256": "da92fe5d221205283c08cd65a56cc82cfa03229abe3e138e939364cd5fff2248",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/flint_and_steel.png": {
@@ -6631,6 +6679,18 @@
     "sha256": "f1b6d09598ba2aa88216b0936f87db2b463b587dc06fc2283a0fe9c0bb2f4e13",
     "source": "Original OpenAI ImageGen Phase 3 artwork (tipped_arrow), prepared for native item and projectile UVs",
     "source_sha256": "c58a121ca3b8c2d05c9b1b82b34c254ac358502ff6c9b89943d518e9344b4dd9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/warped_fungus_on_a_stick.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.35.0-dev, Fancy graphics. Reviewed the held and cast rod, bobber and two mounted lures. Cast, waited for a bite and caught loot in Survival. The carrot lure boosted a saddled pig and the warped fungus lure boosted a saddled strider.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "087e3140f09902009b5978a206a94952c04fd1cd9ec567b558023c87499dbaf0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (rod, fungus) prepared for native fishing and lure models",
+    "source_sha256": "a7f819127e214ef02f4bf88c650177a793b4fae8065778778168c1225d659bec",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/weathered_copper_door.png": {

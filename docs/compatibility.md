@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.34.0-dev ZIPs loaded. Standard received a Fancy graphics review of spectral and tipped arrow items, three potion tints and both embedded projectiles. Survival bow shots consumed the expected arrows and applied Glowing or Slowness. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.35.0-dev ZIPs loaded. Standard received a Fancy graphics review of the idle and cast rod, bobber and riding lures. Survival fishing produced loot, and the carrot and warped fungus lures boosted their respective mounts. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

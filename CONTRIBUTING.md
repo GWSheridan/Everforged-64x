@@ -107,7 +107,9 @@ Run `/function everforged:phase_3_ranged_enter`, then `phase_3_ranged_gallery` t
 
 Run `/function everforged:phase_3_special_arrows_enter`, then `phase_3_special_arrows_gallery` to compare ordinary, spectral and potion-tipped arrows. The `phase_3_special_arrows_use_enter` and `phase_3_special_arrows_use` functions set up two target lanes and two mob effect trials in a disposable world.
 
-If you edit a bow or crossbow sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+Run `/function everforged:phase_3_fishing_enter`, then `phase_3_fishing_gallery` to see the rod and riding lures. The `phase_3_fishing_use_enter` and `phase_3_fishing_use` functions build the pond and riding lanes in a disposable world.
+
+If you edit a bow, crossbow, rod or riding lure sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
