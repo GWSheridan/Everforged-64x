@@ -5770,6 +5770,30 @@
     "source_sha256": "4a6496fd5b75693d7ea065a5ba9b2bcd049018ee8c2a55c970d0dc6c536f17ca",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/decorated_pot/arms_up_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e318dea8c9bbb3fd7e9d813d486de1746ac53c37fdb87568d72aa1f168ccbea8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (arms_up motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "126e4192adf4fabd0c529d2c39f7deacdb1c867dc78499476a33201b21bf6dc0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/brewer_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "eae42a9f800013d8a8f24e26f80a3ff3534577c83d69719cbc8d433545b0e94e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (brewer motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "9f548a42094039394b12501eb52886ca01f4e5a59d524c19543c5dea101c61e9",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/decorated_pot/burn_pottery_pattern.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -5890,6 +5914,30 @@
     "source_sha256": "0bf2c44a520e443900cf6b0216a1616e8f0562359709193357f1fb6df1df0267",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/decorated_pot/miner_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e378383b0a2fc90d2f12bbc1a95ec718cc7a6064afac8c866622277ddb84f4a5",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (miner motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "4196da8e54218a94e6dc2b00c633d2e5518f8fb228bec635de20361421fff3bc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/prize_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "101e2a9b2b0cadf0cd72a0abb99df53d54a1f912d4edef0c537e2dd9256cc2fa",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (prize motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "4f087f50fd9538af13761c24506251bd372d452899c7716bb429a8ae3de22b9d",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/decorated_pot/sheaf_pottery_pattern.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -5900,6 +5948,18 @@
     "sha256": "f3873162465b093188778a2195793f95b4e0a124fa16eb14e14986486e4910f9",
     "source": "Original OpenAI ImageGen Phase 3 artwork (sheaf motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
     "source_sha256": "45d3195502c8c66c04dbd3434b6749ff1e9dbceaeef43649e2a4891ded2db94f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/skull_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0b2dcf3e2f6a7b33337a9a09adf1e27adcc46048f7fd0c7216d51374dd29ddab",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (skull motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "1b999e0909cb20c289387f9e5837a050046a287c0f0d2f7b76e16f359a35068c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/enchanting_table_book.png": {
@@ -6005,6 +6065,18 @@
     "source_sha256": "38987ac0c39a0df6b6f08919acd5c7d93ee0253ea789d4fb4d26943ae111f082",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/arms_up_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f7f426f0871f6042a27af85d06bc3097462183636f92a40be91134b2f81272a9",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (arms_up motif on ImageGen desert sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "b46f11186097da79011f8f45d2d4280f586c63be8fd3657e3661b3a43c7e4620",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/arrow.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
@@ -6075,6 +6147,18 @@
     "sha256": "dd9aa0549b3778cd0ebe5ff17878d7c786a8f181043472f670f3c9877caede8d",
     "source": "Original OpenAI ImageGen Phase 3 artwork (bow, linen, arrow), fitted to the 1.21.1 item and projectile frames",
     "source_sha256": "db4d162285160a4abaa89f297cad12b4458cd3f0efb2d04e776ef5f8af0f6836",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/brewer_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "04a4e3b9f0d34120ed2d892d5b38e7cea9a1e68fbafe00c5c9bcc167aa9c9f7f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (brewer motif on ImageGen desert sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "0aa96a3aa2f19e6679065f630941e91a8480eeb0d66c6f31cf6076a0cd657f65",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/brewing_stand.png": {
@@ -7433,6 +7517,18 @@
     "source_sha256": "df10e0491c666309f8e14bb663d25efec786df2c0d9efd4e5ed5d2772b786e39",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/miner_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ff7f76bbf6774bff93ff7bb43d02d40e2a0875dbc1be8bc42889e6d0a0b21df8",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (miner motif on ImageGen desert sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "f523ddf2f57a43c0a445b18e54bf20c366ac2ee2bef7b465cff998c18a765073",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/music_disc_11.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.28.0-dev, Fancy graphics. Reviewed the collection display and inventory icons for all 19 discs and the fragment. Crafted Disc 5 from nine fragments, then played and ejected all 14 new discs with active client audio, their native comparator strengths and cleanup after ejection.",
@@ -7817,6 +7913,18 @@
     "source_sha256": "217ad3f1e2b2d59b693c5850941e72c46719ed04363ecb9148ffa7a89e0f84f4",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/prize_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ebdcbd305d69e0b517fb6780bffbec8141874337b68b98cc191bbcb724da58b0",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (prize motif on ImageGen desert sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "4eb472f6a906644ac71a85fce3bd5f36b7ce5917f98915df6025a26e0dae1bb9",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/recovery_compass_00.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.36.0-dev, Fancy graphics. Bearings to the actual player death location after respawn.",
@@ -8135,6 +8243,18 @@
     "sha256": "3ddd28c7645e5516775be13a1e5e72ab4c8acfd384dcc5c21cd1a3d1ac05aec4",
     "source": "Original OpenAI ImageGen Phase 3 artwork (shears)",
     "source_sha256": "dc2f6fabd04d29be17aa8347ef83ae6fcd14dd681ce76ea6637b0399adb3abfe",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/skull_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d27362492f85db8ea862ec508fcbb3db32861f74975c86065e835e60cccd0e81",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (skull motif on ImageGen desert sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "d3a32f379610caa9d67b0d84580e4b1d969029f401754cf93912e1f990b64acb",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/spectral_arrow.png": {

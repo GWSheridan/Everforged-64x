@@ -119,6 +119,8 @@ Run `/function everforged:phase_3_pottery_enter`, then `phase_3_pottery_gallery`
 
 Run `/function everforged:phase_3_trail_ruins_enter`, then `phase_3_trail_ruins_gallery` to compare all seven Trail Ruins sherds and their pot motifs. The `phase_3_trail_ruins_use_enter` and `phase_3_trail_ruins_use` functions set up seven seeded vanilla loot-table digs and a crafting table.
 
+Run `/function everforged:phase_3_desert_pottery_enter`, then `phase_3_desert_pottery_gallery` to compare the six desert sherds and pots. The `phase_3_desert_pottery_use_enter` and `phase_3_desert_pottery_use` functions set up Survival digs with the native desert pyramid and desert well loot tables.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure or brush sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.

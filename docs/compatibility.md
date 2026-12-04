@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.40.0-dev ZIPs loaded. Standard received a Fancy graphics review of the seven Trail Ruins pot-and-sherd pairs. The native rare Trail Ruins loot table yielded all seven sherds in seeded Survival digs, and a crafted pot retained four excavated patterns after placement. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.41.0-dev ZIPs loaded. Standard received a Fancy graphics review of all six desert sherds and matching pots. Seeded Survival digs recovered all six sherds from the native pyramid and well loot tables. A crafted pot retained four excavated patterns when placed. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

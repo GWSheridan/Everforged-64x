@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.41.0-dev
+
+- Added Arms Up, Brewer, Miner, Prize and Skull sherds and matching decorated pot motifs.
+- Added desert archaeology showcases and seeded excavations from the vanilla pyramid and desert well loot tables.
+
 ## 0.40.0-dev
 
 - Added the seven Trail Ruins sherds and matching Burn, Danger, Friend, Heart, Heartbreak, Howl and Sheaf pottery patterns.

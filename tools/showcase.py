@@ -2573,36 +2573,46 @@ TRAIL_RUINS_SHERDS = (
 )
 
 
-def trail_ruins_gallery() -> list[str]:
-    tag = "EverforgedTrailRuins"
+# These seeds select the indicated sherd in each native 1.21.1 loot table.
+DESERT_POTTERY_SHERDS = (
+    ("archer", "desert_pyramid", 4096), ("arms_up", "desert_well", 4480),
+    ("miner", "desert_pyramid", 4480), ("brewer", "desert_well", 6144),
+    ("prize", "desert_pyramid", 6144), ("skull", "desert_pyramid", 12416),
+)
+
+
+def sherd_gallery(tag: str, wall_z: int, names: tuple[str, ...]) -> list[str]:
+    pot_z = wall_z - 2
     commands = [
-        "fill -12 201 4720 12 201 4744 minecraft:smooth_stone",
-        "fill -11 202 4741 11 206 4741 minecraft:smooth_stone",
-        f"execute positioned 0.5 204 4739 run kill @e[type=minecraft:item_display,tag={tag},distance=..18]",
+        f"fill -12 201 {wall_z - 21} 12 201 {wall_z + 3} minecraft:smooth_stone",
+        f"fill -11 202 {wall_z} 11 206 {wall_z} minecraft:smooth_stone",
+        f"execute positioned 0.5 204 {pot_z} run kill @e[type=minecraft:item_display,tag={tag},distance=..18]",
     ]
-    for index, (name, _) in enumerate(TRAIL_RUINS_SHERDS):
+    for index, name in enumerate(names):
         x = -9 + 3 * index
         sherd = f'"minecraft:{name}_pottery_sherd"'
         decorations = ",".join([sherd] * 4)
-        commands.append(f"setblock {x} 202 4739 minecraft:decorated_pot[facing=north]{{sherds:[{decorations}]}}")
-        commands.append(showcase_item(f"{name}_pottery_sherd", tag, x + 0.5, 204.35, 4739.25, 1.4))
-    return commands + ["tp @s 0.5 203.22 4726.2 0 4"]
+        commands.append(f"setblock {x} 202 {pot_z} minecraft:decorated_pot[facing=north]{{sherds:[{decorations}]}}")
+        commands.append(showcase_item(f"{name}_pottery_sherd", tag, x + 0.5, 204.35, pot_z + 0.25, 1.4))
+    camera_x = -8.5 + 1.5 * (len(names) - 1)
+    return commands + [f"tp @s {camera_x} 203.22 {wall_z - 14.8:.1f} 0 4"]
 
 
-def trail_ruins_use() -> list[str]:
+def sherd_excavation_lane(crafting_z: int, sediment: str, seeds: tuple[tuple[str, int], ...]) -> list[str]:
+    dig_z = crafting_z + 10
     commands = [
-        "fill -11 201 4796 11 201 4826 minecraft:smooth_stone",
-        "setblock -8 202 4803 minecraft:crafting_table",
-        "setblock 0 202 4823 minecraft:air",
+        f"fill -11 201 {crafting_z - 7} 11 201 {dig_z + 13} minecraft:smooth_stone",
+        f"setblock -8 202 {crafting_z} minecraft:crafting_table",
+        f"setblock 0 202 {dig_z + 10} minecraft:air",
     ]
-    for index, (_, seed) in enumerate(TRAIL_RUINS_SHERDS):
+    for index, (table, seed) in enumerate(seeds):
         x = -9 + 3 * index
-        commands.append(f"setblock {x} 202 4813 minecraft:air")
+        commands.append(f"setblock {x} 202 {dig_z} minecraft:air")
         commands.append(
-            f'setblock {x} 202 4813 minecraft:suspicious_gravel'
-            f'{{LootTable:"minecraft:archaeology/trail_ruins_rare",LootTableSeed:{seed}L}}'
+            f'setblock {x} 202 {dig_z} minecraft:suspicious_{sediment}'
+            f'{{LootTable:"minecraft:archaeology/{table}",LootTableSeed:{seed}L}}'
         )
-    return commands + ["tp @s -8.5 202 4810.75 0 28", "gamemode creative @s"]
+    return commands + [f"tp @s -8.5 202 {dig_z - 2.25:.2f} 0 28", "gamemode creative @s"]
 
 
 def main():
@@ -3253,14 +3263,37 @@ def main():
             "gamemode spectator @s",
             "execute in minecraft:overworld run tp @s 0 215 4739",
         ],
-        "phase_3_trail_ruins_gallery": trail_ruins_gallery(),
+        "phase_3_trail_ruins_gallery": sherd_gallery(
+            "EverforgedTrailRuins", 4741, tuple(name for name, _ in TRAIL_RUINS_SHERDS),
+        ),
         "phase_3_trail_ruins_use_enter": [
             "gamemode spectator @s",
             "execute in minecraft:overworld run tp @s 0 215 4812",
         ],
-        "phase_3_trail_ruins_use": trail_ruins_use(),
+        "phase_3_trail_ruins_use": sherd_excavation_lane(
+            4803, "gravel", tuple(("trail_ruins_rare", seed) for _, seed in TRAIL_RUINS_SHERDS),
+        ),
     }
     for name, commands in phase_3_trail_ruins.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_desert_pottery = {
+        "phase_3_desert_pottery_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4875",
+        ],
+        "phase_3_desert_pottery_gallery": sherd_gallery(
+            "EverforgedDesertPottery", 4877, tuple(name for name, _, _ in DESERT_POTTERY_SHERDS),
+        ),
+        "phase_3_desert_pottery_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4935",
+        ],
+        "phase_3_desert_pottery_use": sherd_excavation_lane(
+            4926, "sand", tuple((table, seed) for _, table, seed in DESERT_POTTERY_SHERDS),
+        ),
+    }
+    for name, commands in phase_3_desert_pottery.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):
