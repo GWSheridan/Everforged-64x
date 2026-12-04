@@ -5770,6 +5770,30 @@
     "source_sha256": "4a6496fd5b75693d7ea065a5ba9b2bcd049018ee8c2a55c970d0dc6c536f17ca",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/decorated_pot/burn_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7eb563a261a4676096881519384d5b334fc164ecf86b5f1b60caf00ccf804322",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (burn motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "bfa7b2916c85c6c330b77dd92571b1a8e1daed819ba12fc14f6a343c21b33188",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/danger_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "38d3118b3a0248b1d0cf51a3a2a96a0ff988ee75aa0e13cdad81dd64cb6e3459",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (danger motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "2667091da8f8af43353ca48f9c99ebaaf6a3ee079cbd5031a48121d12c7ea504",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/decorated_pot/decorated_pot_base.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
@@ -5806,6 +5830,18 @@
     "source_sha256": "6b8a8c5908aa383a0c184eaff4c1e4a06ddf820b17084be2fd89c7e4b7fe93f0",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/decorated_pot/friend_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a3450f2a4c7fa8cde4971f43cc77bc6b02f4aa5af64dce739e9ef18f35017a89",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (friend motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "2e0b7721b81228f419fabce21933b17b9c166646cbcedf324468d75f530c3de0",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/decorated_pot/guster_pottery_pattern.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
@@ -5816,6 +5852,54 @@
     "sha256": "dd9a1e547f74fc3937918d31a0a042a1a4ceea22a33b5d0a4e684443577d9eec",
     "source": "Original OpenAI ImageGen Phase 3 artwork (clay, guster), fitted to Minecraft 1.21.1",
     "source_sha256": "104c3659ee3076f751d39a7867ec392c9c117ae6b2d6eb94311fcc8c75bb3f61",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/heart_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2247f3643e946f7300f41745fb83bb13448356f3404a441a2f28216b30c6ef8e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (heart motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "ad60d7cd036b70581abe1f740269e9142e7e7bde07b2c06d721563755a0e41d7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/heartbreak_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8fd40671fecf8fa2de3f79c76baeb9303f95159c334ee07710ba5fbef2384380",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (heartbreak motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "af6af5d7353530a55b7d69a5b6e88a377fc6e7c860ab41f4c23d975c0a19a197",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/howl_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c4bf7ad88cfe9ff77b69195494fc7934caed709620eb6364d4932b5a2cca3603",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (howl motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "0bf2c44a520e443900cf6b0216a1616e8f0562359709193357f1fb6df1df0267",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/sheaf_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f3873162465b093188778a2195793f95b4e0a124fa16eb14e14986486e4910f9",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (sheaf motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "45d3195502c8c66c04dbd3434b6749ff1e9dbceaeef43649e2a4891ded2db94f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/enchanting_table_book.png": {
@@ -6015,6 +6099,18 @@
     "sha256": "bba76c324d2c5c859dc9632529643f26e1489bc5d48ed010102e13fd2eacfeef",
     "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (brush), fitted to Minecraft 1.21.1",
     "source_sha256": "d12181f569966c9b227fcee0763f799f22e6d347a60d5e0871b2783fb0232561",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/burn_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0ae2d573ebee9ff06da203231a6146a2650d9158721ddfff24071ee5c05a66da",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (burn motif on existing Everforged sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "7c6c9c5e5a81feae9532333e8ef486ebe0ecbc042942e941950ed7a34e92fa3a",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/carrot_on_a_stick.png": {
@@ -6956,6 +7052,18 @@
     "source_sha256": "2d4cafcb354dcb98e8210cad02864b12983147bb53c9ea32a588e1b2db865e23",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/danger_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ec547d775c89e31fe76093d56af32dc0d6f28d0dc1bc2e3bbed46bceae48fbea",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (danger motif on existing Everforged sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "3c05cc105244e3e426cdd2b1812988eb82fff22cf5ee28bafafabc776524f25f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/diamond.png": {
     "automated_validation": "passed",
     "seamless": false,
@@ -7095,6 +7203,18 @@
     "source_sha256": "0db467758fd472f16142a8c811d08fffd57edb9ebea184822459ec81d8f9127b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/friend_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ed40098de5ac3ed9b22206d1cb19eb394b65b3dca6f5e6caffcf32995e71ca0d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (friend motif on existing Everforged sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "aa833c234e3c56bde197215793c22163be5c93aaf9d44765aad8effcc9d233cf",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/glow_berries.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -7186,6 +7306,30 @@
     "source_sha256": "7594ab7cb3a7f1ab9469905e347d6fb8c972991518831d786f189c0dc408a977",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/heart_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "df6d2d3426bbfc8856698ee1f50099f4923ea1e4b52b3c041b191728d87eb2f1",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (heart motif on existing Everforged sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "99b92d5afdf72ead888d3cf61dd25d25b3cff18ad57680a483d0041eb572be63",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/heartbreak_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "061692f0866c7e04a2671afcf2360b62e17c337e72fb55005ca0988a0bc3414a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (heartbreak motif on existing Everforged sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "6967cd7c7b12cab27e08d1afd0c1bb6779aa28ddf1b30406de96e85637fd7801",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/hopper.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
@@ -7196,6 +7340,18 @@
     "sha256": "bb45b82b49fe698d2bec74ff0d99fc4d790eb7c2af3db8bc4b9f70719769d3c2",
     "source": "Original OpenAI ImageGen Phase 3 artwork (hopper_item)",
     "source_sha256": "3217910b605eddb094fb4b6391ee06e16e1b6a1f38174b08b233233b8969d5e4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/howl_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9164f0ba4c7a67c82729ff2434d9a74ef646c599dd9459425727499f83a36eef",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (howl motif on existing Everforged sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "c505a24505fb1714ac2a546ffe302b3fdb49eeae234ff7e29d26520fd5e66123",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/iron_axe.png": {
@@ -7955,6 +8111,18 @@
     "sha256": "23b3f012a4775bd941eb836b462753ca0cf9142d5f5ef29cccd36b40f81ddbd8",
     "source": "Original OpenAI ImageGen Phase 3 artwork (repeater_item)",
     "source_sha256": "13730e9289497802874987ff3fa4704cbe57d1b41efb9d4a23cb70c2d2ede9b7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/sheaf_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4b175c7cf745ade56f38fe0b9a1ebf695fbbb73c2a2aebc2003bad9ee6e7580a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (sheaf motif on existing Everforged sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "d59b4d2367828879c7268e57a0b84f77b0910887d3cc6cc85e0a71b45a816765",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/shears.png": {

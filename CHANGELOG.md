@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.40.0-dev
+
+- Added the seven Trail Ruins sherds and matching Burn, Danger, Friend, Heart, Heartbreak, Howl and Sheaf pottery patterns.
+- Added a gallery and seeded excavation lane using the vanilla rare Trail Ruins loot table.
+
 ## 0.39.0-dev
 
 - Added wheel-thrown decorated pot textures for the body, rim and underside, with Archer, Angler, Flow and Guster designs.

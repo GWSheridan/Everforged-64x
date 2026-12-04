@@ -2566,6 +2566,45 @@ def crystal_growth() -> list[str]:
     ]
 
 
+# Seeds select the corresponding sherd from the native 1.21.1 rare loot table.
+TRAIL_RUINS_SHERDS = (
+    ("burn", 17), ("danger", 9), ("friend", 3), ("heart", 16),
+    ("heartbreak", 2), ("howl", 19), ("sheaf", 11),
+)
+
+
+def trail_ruins_gallery() -> list[str]:
+    tag = "EverforgedTrailRuins"
+    commands = [
+        "fill -12 201 4720 12 201 4744 minecraft:smooth_stone",
+        "fill -11 202 4741 11 206 4741 minecraft:smooth_stone",
+        f"execute positioned 0.5 204 4739 run kill @e[type=minecraft:item_display,tag={tag},distance=..18]",
+    ]
+    for index, (name, _) in enumerate(TRAIL_RUINS_SHERDS):
+        x = -9 + 3 * index
+        sherd = f'"minecraft:{name}_pottery_sherd"'
+        decorations = ",".join([sherd] * 4)
+        commands.append(f"setblock {x} 202 4739 minecraft:decorated_pot[facing=north]{{sherds:[{decorations}]}}")
+        commands.append(showcase_item(f"{name}_pottery_sherd", tag, x + 0.5, 204.35, 4739.25, 1.4))
+    return commands + ["tp @s 0.5 203.22 4726.2 0 4"]
+
+
+def trail_ruins_use() -> list[str]:
+    commands = [
+        "fill -11 201 4796 11 201 4826 minecraft:smooth_stone",
+        "setblock -8 202 4803 minecraft:crafting_table",
+        "setblock 0 202 4823 minecraft:air",
+    ]
+    for index, (_, seed) in enumerate(TRAIL_RUINS_SHERDS):
+        x = -9 + 3 * index
+        commands.append(f"setblock {x} 202 4813 minecraft:air")
+        commands.append(
+            f'setblock {x} 202 4813 minecraft:suspicious_gravel'
+            f'{{LootTable:"minecraft:archaeology/trail_ruins_rare",LootTableSeed:{seed}L}}'
+        )
+    return commands + ["tp @s -8.5 202 4810.75 0 28", "gamemode creative @s"]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -3207,6 +3246,21 @@ def main():
         "phase_3_crystal_growth": crystal_growth(),
     }
     for name, commands in phase_3_pottery.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_trail_ruins = {
+        "phase_3_trail_ruins_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4739",
+        ],
+        "phase_3_trail_ruins_gallery": trail_ruins_gallery(),
+        "phase_3_trail_ruins_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4812",
+        ],
+        "phase_3_trail_ruins_use": trail_ruins_use(),
+    }
+    for name, commands in phase_3_trail_ruins.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):
