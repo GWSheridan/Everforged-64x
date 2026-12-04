@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.38.0-dev
+
+- Added a copper-ferruled archaeology brush with closed sides in all four poses.
+- Added all four excavation stages for suspicious sand and gravel, with matching edges against the ordinary blocks.
+- Added Archer and Angler pottery sherds and a showcase for crafting and excavating.
+
 ## 0.37.0-dev
 
 - Added seamless amethyst and budding amethyst, all three crystal bud stages, the mature cluster and the amethyst shard.

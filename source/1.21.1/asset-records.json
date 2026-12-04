@@ -5266,6 +5266,102 @@
     "source_sha256": "8129bee3b224383abe5922334e29fa66361dabfdbcc41b93940759eadd093337",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/suspicious_gravel_0.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "94fa4bfe7932b3fde1a6b200b2bdd3e276949c1b3d962bdf4e4d63dd325a5386",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (gravel, existing Everforged gravel), fitted to Minecraft 1.21.1",
+    "source_sha256": "be709e2fdb9ed45df53c9fac070b2d5d23497bf9d6dedace391f92f89b9a41ca",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/suspicious_gravel_1.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f5ce850cfff76e10cf6527f86af76903e699b0cba9d479d10845380929bbca9f",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (gravel, dust, existing Everforged gravel), fitted to Minecraft 1.21.1",
+    "source_sha256": "6ca1645df35726e2e8114ada0c454d3f05e5a0b4efce14962532e04861888136",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/suspicious_gravel_2.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "22f7092b1fbc406af1b23ea91b63466115c593bc3b704eaeee0550771a05229f",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (gravel, dust, existing Everforged gravel), fitted to Minecraft 1.21.1",
+    "source_sha256": "6ca1645df35726e2e8114ada0c454d3f05e5a0b4efce14962532e04861888136",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/suspicious_gravel_3.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "3f73ed6cf52ce0e9e7cea47cd9cf9c42acfbf80fff0e4950ebab130287e2cc30",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (gravel, dust, existing Everforged gravel), fitted to Minecraft 1.21.1",
+    "source_sha256": "6ca1645df35726e2e8114ada0c454d3f05e5a0b4efce14962532e04861888136",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/suspicious_sand_0.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "1acd102fd21e928ac6cb04f6e9ba49d88a24857e55c0b95e2dc6938b200c1f0f",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (sand, existing Everforged sand), fitted to Minecraft 1.21.1",
+    "source_sha256": "ae0d472b2dd2a3b155e61c300011bc9f3d3c992709bd6ddd080ece8a9fdf0f4e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/suspicious_sand_1.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "74cf1d0cad43b0a8230aaaa894981ab5fe45891da548d9867436733a84e874a1",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (sand, dust, existing Everforged sand), fitted to Minecraft 1.21.1",
+    "source_sha256": "3e491dcd1c5186f9ff7547359df6f94ff532b863e2050be54b4c2f36b1ad458e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/suspicious_sand_2.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "137e7c188fbdd9ade8b7d2bcce4be4ffe42fa20af04d0569ecef66d2721861c0",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (sand, dust, existing Everforged sand), fitted to Minecraft 1.21.1",
+    "source_sha256": "3e491dcd1c5186f9ff7547359df6f94ff532b863e2050be54b4c2f36b1ad458e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/suspicious_sand_3.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7a0b0fc846f850f40bff479163a2ee96d8290aca4367d67c40b9f5e4dee1227b",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (sand, dust, existing Everforged sand), fitted to Minecraft 1.21.1",
+    "source_sha256": "3e491dcd1c5186f9ff7547359df6f94ff532b863e2050be54b4c2f36b1ad458e",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/tall_grass_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
@@ -5722,12 +5818,36 @@
     "source_sha256": "88f38197cbfda4a000bc0d0d9f5e77dbe9dc50704b87c0b56326b9f8b3885ebe",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/angler_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bcae20053aa208dcbf38af49d181abd8b162f294c6ebd2b36a6f017440f6e76a",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (angler), fitted to Minecraft 1.21.1",
+    "source_sha256": "bfd867a4e7ccf12b06b6989d764eca4ad00d975c3fc3d3f09fb46c826a1801ce",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/apple.png": {
     "automated_validation": "passed",
     "seamless": false,
     "sha256": "ae98cdb68bae88463f8d457d27b3a7fd5d99c0b50f2feae79b692c8adabe17ad",
     "source": "OpenAI ImageGen apple item sprite",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/archer_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "457dfc40d40c4341e8b60a663ddd7a9e85a3fb20c523308e95b1e51b721781e8",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (archer), fitted to Minecraft 1.21.1",
+    "source_sha256": "38987ac0c39a0df6b6f08919acd5c7d93ee0253ea789d4fb4d26943ae111f082",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/arrow.png": {
     "automated_validation": "passed",
@@ -5811,6 +5931,18 @@
     "sha256": "0f3f75f2876ebbf06a5f35d7fcb9485c54b4b2f33b5685a69935c58246c38cf1",
     "source": "Original OpenAI ImageGen Phase 3 artwork (brewing_stand_item)",
     "source_sha256": "7733706393ac62d2fa0f0865444b8533c7baea811ff088bd7f3a121585f305db",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/brush.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bba76c324d2c5c859dc9632529643f26e1489bc5d48ed010102e13fd2eacfeef",
+    "source": "Original OpenAI ImageGen Phase 3 archaeology artwork (brush), fitted to Minecraft 1.21.1",
+    "source_sha256": "d12181f569966c9b227fcee0763f799f22e6d347a60d5e0871b2783fb0232561",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/carrot_on_a_stick.png": {

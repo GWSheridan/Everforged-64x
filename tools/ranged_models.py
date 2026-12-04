@@ -1,4 +1,4 @@
-"""Bake closed side faces for Everforged bows, rods and lures from their sprites."""
+"""Bake closed side faces for Everforged held item sprites from their sprites."""
 
 import argparse
 from hashlib import file_digest
@@ -14,7 +14,7 @@ from packlib import ROOT, target_config
 VERSION = "1.21.1"
 ASSETS = ROOT / "source" / VERSION / "shared" / "assets" / "minecraft"
 DEPTH = (7.5, 8.5)
-ROOT_MODELS = ("bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick")
+ROOT_MODELS = ("bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick", "brush")
 
 
 def runs(indices):
@@ -120,6 +120,11 @@ def main():
                 state = override["model"].removeprefix("item/")
                 states[state] = read_model(state)
             for state, model in states.items():
+                if model.get("parent") == "item/generated":
+                    # Brush poses define their own transforms on a generated parent.
+                    model["display"] = display_transforms(model)
+                    model.pop("parent")
+                    model["gui_light"] = default["gui_light"]
                 layer = model["textures"]["layer0"].removeprefix("minecraft:")
                 model["textures"]["particle"] = "#layer0"
                 with Image.open(ASSETS / "textures" / f"{layer}.png") as image:

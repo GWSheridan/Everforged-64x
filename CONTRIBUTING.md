@@ -113,9 +113,11 @@ Run `/function everforged:phase_3_navigation_enter`, then `phase_3_navigation_ga
 
 Run `/function everforged:phase_3_geode_enter`, then `phase_3_geode_gallery` to compare the amethyst tiles, buds, cluster and spyglass. The `phase_3_geode_use_enter` and `phase_3_geode_use` functions build the harvesting, crafting and zoom fixtures in a disposable world.
 
+Run `/function everforged:phase_3_archaeology_enter`, then `phase_3_archaeology_gallery` for the excavation stages and pottery. The `phase_3_archaeology_use_enter` and `phase_3_archaeology_use` functions set up a brush crafting table and two seeded excavation blocks in a disposable world.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
-If you edit a bow, crossbow, rod or riding lure sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure or brush sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 

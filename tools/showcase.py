@@ -2489,6 +2489,43 @@ def geode_use() -> list[str]:
     ]
 
 
+def archaeology_gallery() -> list[str]:
+    tag = "EverforgedArchaeology"
+    commands = [
+        "fill -12 201 4525 12 201 4544 minecraft:smooth_stone",
+        "fill -10 202 4541 -1 206 4541 minecraft:sand",
+        "fill 1 202 4541 10 206 4541 minecraft:gravel",
+        f"execute positioned 0.5 205 4540 run kill @e[type=minecraft:item_display,tag={tag},distance=..20]",
+    ]
+    for material, start in (("sand", -9), ("gravel", 2)):
+        for stage in range(4):
+            x = start + 2 * stage
+            commands.extend([
+                f"setblock {x} 202 4540 minecraft:{material}",
+                f"setblock {x} 203 4540 minecraft:suspicious_{material}[dusted={stage}]",
+                f"setblock {x} 204 4540 minecraft:suspicious_{material}[dusted={stage}]",
+            ])
+    return commands + [
+        showcase_item("archer_pottery_sherd", tag, -5.5, 207.55, 4540.15, 2.25),
+        showcase_item("brush", tag, 0.5, 206.7, 4540.15, 2.50),
+        showcase_item("angler_pottery_sherd", tag, 5.5, 207.55, 4540.15, 2.25),
+        "tp @s 0.5 203.2 4527.35 0 0",
+    ]
+
+
+def archaeology_use() -> list[str]:
+    return [
+        "fill -10 201 4560 10 201 4590 minecraft:smooth_stone",
+        "setblock 0 202 4578 minecraft:crafting_table",
+        "setblock -5 202 4587 minecraft:air",
+        "setblock 5 202 4587 minecraft:air",
+        'setblock -5 202 4587 minecraft:suspicious_sand{item:{id:"minecraft:archer_pottery_sherd",count:1}}',
+        'setblock 5 202 4587 minecraft:suspicious_gravel{item:{id:"minecraft:angler_pottery_sherd",count:1}}',
+        "tp @s 0.5 202 4575.25 0 23",
+        "gamemode creative @s",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -3099,6 +3136,21 @@ def main():
         "phase_3_geode_use": geode_use(),
     }
     for name, commands in phase_3_geode.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_archaeology = {
+        "phase_3_archaeology_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4540",
+        ],
+        "phase_3_archaeology_gallery": archaeology_gallery(),
+        "phase_3_archaeology_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4582",
+        ],
+        "phase_3_archaeology_use": archaeology_use(),
+    }
+    for name, commands in phase_3_archaeology.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):
