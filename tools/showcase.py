@@ -2526,6 +2526,46 @@ def archaeology_use() -> list[str]:
     ]
 
 
+POT_SHERDS = ("archer", "angler", "flow", "guster")
+
+
+def pottery_gallery() -> list[str]:
+    tag = "EverforgedPottery"
+    commands = [
+        "fill -10 201 4619 11 201 4640 minecraft:smooth_stone",
+        "fill -8 202 4635 9 206 4635 minecraft:smooth_stone",
+        f"execute positioned 0.5 204 4634 run kill @e[type=minecraft:item_display,tag={tag},distance=..18]",
+        "setblock -7 202 4633 minecraft:decorated_pot[facing=north]",
+    ]
+    for index, name in enumerate(POT_SHERDS):
+        x = -4 + index * 3
+        sherd = f'"minecraft:{name}_pottery_sherd"'
+        decorations = ",".join([sherd] * 4)
+        commands.append(f"setblock {x} 202 4633 minecraft:decorated_pot[facing=north]{{sherds:[{decorations}]}}")
+        commands.append(showcase_item(f"{name}_pottery_sherd", tag, x + .5, 204.35, 4633.25, 1.45))
+    return commands + ["tp @s 0.5 203.7 4624 0 7"]
+
+
+def pottery_use() -> list[str]:
+    return [
+        "fill -9 201 4654 10 201 4670 minecraft:smooth_stone",
+        "setblock -4 202 4658 minecraft:crafting_table",
+        "setblock 0 202 4660 minecraft:air",
+        "tp @s -3.5 202 4655.25 0 23",
+        "gamemode creative @s",
+    ]
+
+
+def crystal_growth() -> list[str]:
+    return [
+        "fill -8 201 4691 8 201 4713 minecraft:smooth_stone",
+        "fill -1 202 4701 1 202 4703 minecraft:amethyst_block",
+        "setblock 0 202 4702 minecraft:budding_amethyst",
+        "setblock 0 203 4702 minecraft:air",
+        "execute in minecraft:overworld run tp @s 2.8 203.12 4698.8 32 20",
+    ]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datapack", type=Path, help="folder to create inside this QA world's datapacks")
@@ -3151,6 +3191,22 @@ def main():
         "phase_3_archaeology_use": archaeology_use(),
     }
     for name, commands in phase_3_archaeology.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_pottery = {
+        "phase_3_pottery_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4634",
+        ],
+        "phase_3_pottery_gallery": pottery_gallery(),
+        "phase_3_pottery_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 4660",
+        ],
+        "phase_3_pottery_use": pottery_use(),
+        "phase_3_crystal_growth": crystal_growth(),
+    }
+    for name, commands in phase_3_pottery.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

@@ -2921,14 +2921,14 @@
   },
   "assets/minecraft/textures/block/large_amethyst_bud.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Observed naturally growing small, medium, large and mature crystals on the same budding face.",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": false,
-    "sha256": "95f00408fd65bece53c69f578884188360a76c04ba8582040e24c6b64e9cc96d",
-    "source": "Original OpenAI ImageGen Phase 3 artwork (growth), prepared for native Minecraft 1.21.1",
-    "source_sha256": "4c24c8da6af4fea29f68c96c3adc37969ddcbc1c793535759731d45b814a7263",
+    "sha256": "72587e310c24fc1c64ba816a4c315f9f597d8aab097a2e5ac73fb356afd129a0",
+    "source": "Existing Everforged ImageGen mature amethyst cluster artwork, resized for this growth stage",
+    "source_sha256": "f640f2c5aceba106748a95ba952c112b3bab19a90fca5956f2317cac3f0a2958",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/lectern_base.png": {
@@ -3219,14 +3219,14 @@
   },
   "assets/minecraft/textures/block/medium_amethyst_bud.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Observed naturally growing small, medium, large and mature crystals on the same budding face.",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": false,
-    "sha256": "1cae35cd4eb71caf41e04bf76f7855648ad512d4d3849060793b2dd14fa9c5d8",
-    "source": "Original OpenAI ImageGen Phase 3 artwork (growth), prepared for native Minecraft 1.21.1",
-    "source_sha256": "4c24c8da6af4fea29f68c96c3adc37969ddcbc1c793535759731d45b814a7263",
+    "sha256": "30ca9e28cc4fd11e0dd7f1ca6f384777681de3f207ef0688bc2d395b86a440a9",
+    "source": "Existing Everforged ImageGen mature amethyst cluster artwork, resized for this growth stage",
+    "source_sha256": "f640f2c5aceba106748a95ba952c112b3bab19a90fca5956f2317cac3f0a2958",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/moss_block.png": {
@@ -4611,14 +4611,14 @@
   },
   "assets/minecraft/textures/block/small_amethyst_bud.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Observed naturally growing small, medium, large and mature crystals on the same budding face.",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": false,
-    "sha256": "8e3aba568720f362909de8f0aa1eda5a9099dc6ee8370861f83a0332f2f860c8",
-    "source": "Original OpenAI ImageGen Phase 3 artwork (growth), prepared for native Minecraft 1.21.1",
-    "source_sha256": "4c24c8da6af4fea29f68c96c3adc37969ddcbc1c793535759731d45b814a7263",
+    "sha256": "613e3d142834d21d520a087f0623eb80b3a0d17cc9a0e4014c194f99c510ae51",
+    "source": "Existing Everforged ImageGen mature amethyst cluster artwork, resized for this growth stage",
+    "source_sha256": "f640f2c5aceba106748a95ba952c112b3bab19a90fca5956f2317cac3f0a2958",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/small_dripleaf_side.png": {
@@ -5744,6 +5744,78 @@
     "sha256": "cab6e8827c07f96686229e715bf686f9dbe0f054698438ebd59c4f60ffe760c8",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "83b7cd8a25c7d36028fd8be48069e92d51884bb1b31997a6f9278f07aa46782f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/angler_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3500c2029adf6d6b78587f25a2eb40aaeedbf8cf582c7fd76d7cdb2ed0d86c45",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clay, angler), fitted to Minecraft 1.21.1",
+    "source_sha256": "2a4220353c47d73905782a3eabdd109ea788dd2e7cc08295afdb6a9925448ccc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/archer_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d2f501d079d3a6ea382a9d9c24eaf5e017cc2a3f72a4a2054f92b24318325dcd",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clay, archer), fitted to Minecraft 1.21.1",
+    "source_sha256": "4a6496fd5b75693d7ea065a5ba9b2bcd049018ee8c2a55c970d0dc6c536f17ca",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/decorated_pot_base.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "17095e0d260f697fb427190c7d7fc49ea6e688f6c64370d1290c0a8153030c23",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clay, cap), fitted to Minecraft 1.21.1",
+    "source_sha256": "4e753031e2043e484e829b5a87046530a492ecaad29f75f6d095298e300743c6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/decorated_pot_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bb2eeb7db1889a1a51e07b5b1a30b0be0cec05aba91fc02e503719f34802e033",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clay), fitted to Minecraft 1.21.1",
+    "source_sha256": "f24fb3cc9ec9a358092679fbde51581c6c96c0a86bb8227cc461417ed0250d19",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/flow_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9aa73b7a6f9710a751d3f794587516f4b29e76ffab2a021612dca6e5c36ff7d6",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clay, flow), fitted to Minecraft 1.21.1",
+    "source_sha256": "6b8a8c5908aa383a0c184eaff4c1e4a06ddf820b17084be2fd89c7e4b7fe93f0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/guster_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "dd9a1e547f74fc3937918d31a0a042a1a4ceea22a33b5d0a4e684443577d9eec",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (clay, guster), fitted to Minecraft 1.21.1",
+    "source_sha256": "104c3659ee3076f751d39a7867ec392c9c117ae6b2d6eb94311fcc8c75bb3f61",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/enchanting_table_book.png": {
@@ -7011,6 +7083,18 @@
     "source_sha256": "2877b55c8a0754397b28f8a098cfb6f5ac6fe5f7cbfbfd5ea951ea88e5722d53",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/flow_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8f79d23452004b7bca00bb67d6ed261824a56b1f4fa33f7eef5a9d606ce38e7a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (shard, flow), fitted to Minecraft 1.21.1",
+    "source_sha256": "0db467758fd472f16142a8c811d08fffd57edb9ebea184822459ec81d8f9127b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/glow_berries.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -7088,6 +7172,18 @@
     "sha256": "df7a48f566efc1ef755cb04bb7ec269cbb7e453797dbe21cfc41be0aed067174",
     "source": "Original OpenAI ImageGen Phase 3 artwork (golden_sword)",
     "source_sha256": "05b156201dc9a74f52a4e6ed39134bee1a53bccedd0333d435c0920381b2f052",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/guster_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cdba84de8a18c09ef150eb3cec6f1f45408488dbd8d0d4653f6e9f763c307c50",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (shard, guster), fitted to Minecraft 1.21.1",
+    "source_sha256": "7594ab7cb3a7f1ab9469905e347d6fb8c972991518831d786f189c0dc408a977",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/hopper.png": {

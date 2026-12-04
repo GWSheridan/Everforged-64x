@@ -115,6 +115,8 @@ Run `/function everforged:phase_3_geode_enter`, then `phase_3_geode_gallery` to 
 
 Run `/function everforged:phase_3_archaeology_enter`, then `phase_3_archaeology_gallery` for the excavation stages and pottery. The `phase_3_archaeology_use_enter` and `phase_3_archaeology_use` functions set up a brush crafting table and two seeded excavation blocks in a disposable world.
 
+Run `/function everforged:phase_3_pottery_enter`, then `phase_3_pottery_gallery` to compare plain and patterned pots. Use `phase_3_pottery_use_enter` and `phase_3_pottery_use` for the crafting and placement area, or `phase_3_crystal_growth` for the isolated budding amethyst fixture.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure or brush sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.

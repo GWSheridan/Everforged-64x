@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.39.0-dev
+
+- Added wheel-thrown decorated pot textures for the body, rim and underside, with Archer, Angler, Flow and Guster designs.
+- Added matching Flow and Guster pottery sherds.
+- Matched all three amethyst buds to the colour, facets and highlights of the mature cluster.
+
 ## 0.38.0-dev
 
 - Added a copper-ferruled archaeology brush with closed sides in all four poses.

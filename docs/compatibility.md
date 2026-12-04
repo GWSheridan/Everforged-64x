@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.38.0-dev ZIPs loaded. Standard received a Fancy graphics review of the sediment joins and four dust states for suspicious sand and gravel. Survival testing crafted a brush, recovered the seeded Archer and Angler sherds, and verified brush wear and both sediment resets. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.39.0-dev ZIPs loaded. Standard received a Fancy graphics review of the plain and patterned pots, including all four sides, rim and underside. Survival testing crafted and placed a four-pattern pot and stored an ingot. A single budding amethyst block naturally progressed through all four crystal stages. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |
