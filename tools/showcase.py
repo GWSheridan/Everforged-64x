@@ -3629,6 +3629,63 @@ def main():
     for name, commands in phase_3_sculk.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    phase_3_sculk_growth = {
+        "phase_3_sculk_growth_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5886",
+        ],
+        "phase_3_sculk_growth_gallery": [
+            "fill -12 201 5871 12 201 5920 minecraft:smooth_stone",
+            "fill -12 202 5889 12 209 5889 minecraft:polished_deepslate",
+            "setblock -6 204 5885 minecraft:sculk_catalyst[bloom=false]",
+            "setblock -2 204 5885 minecraft:sculk_catalyst[bloom=true]",
+            "setblock 2 204 5885 minecraft:sculk",
+            "setblock 6 204 5885 minecraft:deepslate",
+            "setblock 6 205 5885 minecraft:sculk_vein[down=true]",
+            "setblock 6 203 5885 minecraft:sculk_vein[up=true]",
+            "setblock 6 204 5884 minecraft:sculk_vein[south=true]",
+            "setblock 6 204 5886 minecraft:sculk_vein[north=true]",
+            "setblock 5 204 5885 minecraft:sculk_vein[east=true]",
+            "setblock 7 204 5885 minecraft:sculk_vein[west=true]",
+            "tp @s 0.5 203.55 5877.35 0 0",
+        ],
+        "phase_3_sculk_growth_below": [
+            "tp @s -2.1 201.7 5879.35 facing 0.5 203 5885.5",
+        ],
+        "phase_3_sculk_growth_joins": [
+            "fill -8 202 5911 -4 202 5915 minecraft:sculk",
+            "fill -8 203 5915 -4 207 5915 minecraft:sculk",
+            "fill -3 202 5911 -1 202 5915 minecraft:sculk_catalyst",
+            "fill -1 202 5912 -1 202 5914 minecraft:sculk_catalyst[bloom=true]",
+            "fill 2 202 5911 7 202 5915 minecraft:deepslate",
+            "fill 2 203 5911 7 203 5913 minecraft:sculk_vein[down=true]",
+            "fill 2 203 5915 7 207 5915 minecraft:deepslate",
+            "fill 2 203 5914 7 203 5914 minecraft:sculk_vein[down=true,south=true]",
+            "fill 2 204 5914 7 207 5914 minecraft:sculk_vein[south=true]",
+            "tp @s 4.45 207.2 5904.35 facing -0.5 202.65 5914",
+        ],
+        "phase_3_sculk_growth_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5970",
+        ],
+        "phase_3_sculk_growth_use": [
+            "difficulty normal",
+            "fill -10 201 5957 10 201 5982 minecraft:smooth_stone",
+            "fill -8 202 5962 8 206 5978 minecraft:air",
+            "fill -8 202 5962 8 202 5978 minecraft:smooth_stone",
+            "fill -7 202 5963 0 202 5977 minecraft:stone",
+            "fill 1 202 5963 7 202 5977 minecraft:deepslate",
+            "setblock 0 203 5970 minecraft:sculk_catalyst",
+            "execute positioned 0.5 204 5970.5 run kill @e[type=minecraft:blaze,tag=EverforgedSculkCharge,distance=..12]",
+            'summon minecraft:blaze -3.5 203 5967.5 {NoAI:1b,Health:1.0f,Silent:1b,PersistenceRequired:1b,Tags:["EverforgedSculkCharge"]}',
+            'summon minecraft:blaze 3.5 203 5972.5 {NoAI:1b,Health:1.0f,Silent:1b,PersistenceRequired:1b,Tags:["EverforgedSculkCharge"]}',
+            "tp @s -3.5 203 5965.25 0 15",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_sculk_growth.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

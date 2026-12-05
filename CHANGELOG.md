@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.49.0-dev
+
+- Added animated sculk blocks and veins with matching repeat edges, including veins that wrap from the floor onto a wall.
+- Added all faces for the sculk catalyst and synchronized top and side bloom animations.
+- Added a sculk growth gallery and a Survival test tray for catalyst blooms and spreading across stone and deepslate.
+
 ## 0.48.0-dev
 
 - Added sculk sensor and calibrated sculk sensor faces, input markings and active and idle tendril animations.

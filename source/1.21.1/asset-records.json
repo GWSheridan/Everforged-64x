@@ -4633,6 +4633,78 @@
     "source_sha256": "6953777b829c1ea7227c44284ed106f856af5304865c6fc44cfbff6512571ea5",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/sculk.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.49.0-dev, Fancy graphics. Reviewed catalyst faces, both bloom states and assembled sculk and vein joins, including veins around all six faces and floor-to-wall corners. In Survival, defeating two blazes bloomed the catalyst twice. Native sculk converted stone and deepslate and grew new veins in the fresh tray.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ecfa858833db0ed8067e6ec1b5e2a53af89cca7f23a90b7a4ed1b59d03b7c28f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (animated sculk cube), fitted to Minecraft 1.21.1",
+    "source_sha256": "d97d18dc6cf775977aeebde4c55e5e6e6bd66f982ef6ee3f838e2f907f611f51",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/sculk_catalyst_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.49.0-dev, Fancy graphics. Reviewed catalyst faces, both bloom states and assembled sculk and vein joins, including veins around all six faces and floor-to-wall corners. In Survival, defeating two blazes bloomed the catalyst twice. Native sculk converted stone and deepslate and grew new veins in the fresh tray.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7c6305ec3be18bf5fa9c9e0ff5142a324228f3118aebbb893dc51cae24266a32",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (catalyst underside), fitted to Minecraft 1.21.1",
+    "source_sha256": "f2207d4818d006bb86e603f7145624f0f16f465963a1ef6cedd2de2b72e84434",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/sculk_catalyst_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.49.0-dev, Fancy graphics. Reviewed catalyst faces, both bloom states and assembled sculk and vein joins, including veins around all six faces and floor-to-wall corners. In Survival, defeating two blazes bloomed the catalyst twice. Native sculk converted stone and deepslate and grew new veins in the fresh tray.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f66ee5dda048686989a5d9a30c38b70563c2e4efc43e048c03b1f91f10d1d155",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (catalyst sides), fitted to Minecraft 1.21.1",
+    "source_sha256": "4627e9802724f2e10a26e0dfadbf5ac7f81f1f97bde2f15bc4d765cf55ceba40",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/sculk_catalyst_side_bloom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.49.0-dev, Fancy graphics. Reviewed catalyst faces, both bloom states and assembled sculk and vein joins, including veins around all six faces and floor-to-wall corners. In Survival, defeating two blazes bloomed the catalyst twice. Native sculk converted stone and deepslate and grew new veins in the fresh tray.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "e861f14b4f52dad4d8538c301907fcaeed2844a9982380987e7ea619644f1cbc",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (catalyst side bloom), fitted to Minecraft 1.21.1",
+    "source_sha256": "90a5b9fcd0d50a74597ca45bfb8ed2e599c69aa9560f79f392b33dc8d4e52908",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/sculk_catalyst_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.49.0-dev, Fancy graphics. Reviewed catalyst faces, both bloom states and assembled sculk and vein joins, including veins around all six faces and floor-to-wall corners. In Survival, defeating two blazes bloomed the catalyst twice. Native sculk converted stone and deepslate and grew new veins in the fresh tray.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5afc2d8cbe1a017207156c58d783fdd8b81009a5fe4cfb784ef7a461bf560565",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (catalyst top), fitted to Minecraft 1.21.1",
+    "source_sha256": "c7a3820fa33357751fc058136f33178f0164387b828a033c6aca9770a0360463",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/sculk_catalyst_top_bloom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.49.0-dev, Fancy graphics. Reviewed catalyst faces, both bloom states and assembled sculk and vein joins, including veins around all six faces and floor-to-wall corners. In Survival, defeating two blazes bloomed the catalyst twice. Native sculk converted stone and deepslate and grew new veins in the fresh tray.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "01d803849af3963dbddb89e4898beaff7e7a55894fadabc8e2f618671fb15191",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (catalyst top bloom), fitted to Minecraft 1.21.1",
+    "source_sha256": "dff1d5fd95e6d03bf2a1a166b354091087196170d35d292386e4e5d6a992a6a5",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/sculk_sensor_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.48.0-dev, Fancy graphics. Reviewed ordinary and calibrated sensors by phase, both shrieker interiors, and solid faces and joins from above and below. A lever triggered the ordinary sensor. At calibration strength 10, the calibrated sensor rejected frequency 9 and responded to frequency 10. Both powered lamps, entered cooldown, and reset. A placed shrieker activated under a Survival player and reset.",
@@ -4751,6 +4823,18 @@
     "sha256": "ac1b717510e6ce92e919392b2b40959c276a5d348e1a411d10f08cc1703a8c04",
     "source": "Original Everforged OpenAI ImageGen Phase 3 artwork (bone rim above the resonator), fitted to Minecraft 1.21.1",
     "source_sha256": "e673a44367cd788fc480594ade7c5a68241c3c3a71581ea31367adf69deb4c09",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/sculk_vein.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.49.0-dev, Fancy graphics. Reviewed catalyst faces, both bloom states and assembled sculk and vein joins, including veins around all six faces and floor-to-wall corners. In Survival, defeating two blazes bloomed the catalyst twice. Native sculk converted stone and deepslate and grew new veins in the fresh tray.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "e58e5714694755fa1d592f77a785dcd764a01aa28f800994d2db0bd13dde3785",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (surface sculk vein decal), fitted to Minecraft 1.21.1",
+    "source_sha256": "98b0559a68750081a7cd8e350d564eb2809d6cbcd9077c696d5a5f32114d3fed",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/short_grass.png": {
