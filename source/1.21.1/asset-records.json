@@ -5386,6 +5386,138 @@
     "source_sha256": "d8b19ad4322fbd8b46cf4f0330d678f47cba9b927c628f841b4e0274240565e6",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/trial_spawner_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "431184ed79a4d3c0f3baa702abaa6e1636800fcf14fc5ce895478dc43d6816fe",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (shared cage underside), fitted to 1.21.1 face coverage",
+    "source_sha256": "b9416325ad54309283e2be4ac83223b1d0f4222fd4b82350dbfe5b31e51091fa",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_side_active.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ad466b2a1b1ef085b9dad6bee8cbc9690e386ae2be0a0e632a5d32db204dd18c",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (regular side active), fitted to 1.21.1 face coverage",
+    "source_sha256": "6371847e02741e8c4ca8de7d4b938457a15222122268c242cb000219cd50df33",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_side_active_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "666f001f04225f49a1133c2b8593b8e433a455fc8b0853331fc0f34cbd6401a1",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (ominous side active), fitted to 1.21.1 face coverage",
+    "source_sha256": "c36770886523ad5cfae59c4d3b4c5f3cf22ecf4cd43d3abb6c1be731f5c861ee",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_side_inactive.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9d310ca5739c7b5d3e79307156fb6233a9d2c3455d0b13d0d16f859875bd7706",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (regular side inactive), fitted to 1.21.1 face coverage",
+    "source_sha256": "6371847e02741e8c4ca8de7d4b938457a15222122268c242cb000219cd50df33",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_side_inactive_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0b50e940b00a71e66be15dbd220eb6adc23b9289f00137ab67c5a74b7a95b250",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (ominous side inactive), fitted to 1.21.1 face coverage",
+    "source_sha256": "c36770886523ad5cfae59c4d3b4c5f3cf22ecf4cd43d3abb6c1be731f5c861ee",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_top_active.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "75c9e4bbfcdb8e3065d712b5afd1f46bbe5c0aed4bed591b68dec897859104f6",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (regular top active), fitted to 1.21.1 face coverage",
+    "source_sha256": "e12648a5147c6e82e7b8ceb45b7b9ad81a553c5297515b5798c975eb2576db4b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_top_active_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "76ae09b13124e495a1f509fb15fe0dd7ece6d4bee423cd693b562df1b8da9f66",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (ominous top active), fitted to 1.21.1 face coverage",
+    "source_sha256": "70100ce47323c59d6f5cf3a5f16ea6f62b2c5c0a27579bd4bbb3fddd4065ef7d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_top_ejecting_reward.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "056dd33245c1223f2b0678e5e6f5966d18b2db3b64cf4004ba560868130f9cd1",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (regular top ejecting reward), fitted to 1.21.1 face coverage",
+    "source_sha256": "e12648a5147c6e82e7b8ceb45b7b9ad81a553c5297515b5798c975eb2576db4b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_top_ejecting_reward_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "49967bfaf8da8909faaf353290b3af424171af853c9188aaf9f8351e4f924a20",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (ominous top ejecting reward), fitted to 1.21.1 face coverage",
+    "source_sha256": "70100ce47323c59d6f5cf3a5f16ea6f62b2c5c0a27579bd4bbb3fddd4065ef7d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_top_inactive.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ce723c21c0a44906e6192001a96baf975900fa6def0afc9a5b5c5c21e77fcbf3",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (regular top inactive), fitted to 1.21.1 face coverage",
+    "source_sha256": "e12648a5147c6e82e7b8ceb45b7b9ad81a553c5297515b5798c975eb2576db4b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/trial_spawner_top_inactive_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "741200a6af71826dbe2c8d4ed06a4e1df21ccb68e8e36efa39e1ab78c2886987",
+    "source": "Original OpenAI ImageGen Phase 3 trial spawner artwork (ominous top inactive), fitted to 1.21.1 face coverage",
+    "source_sha256": "70100ce47323c59d6f5cf3a5f16ea6f62b2c5c0a27579bd4bbb3fddd4065ef7d",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/tuff.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",

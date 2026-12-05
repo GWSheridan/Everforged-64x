@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.45.0-dev
+
+- Added regular and ominous trial spawner cages, solid covers and reward-ejection art, including the shared underside.
+- Added a trial spawner gallery and two one-mob Survival test stations using the native key loot tables.
+
 ## 0.44.0-dev
 
 - Added matching faces for regular and ominous vaults in their inactive, active, unlocking and reward-ejecting states.

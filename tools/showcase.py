@@ -3394,6 +3394,78 @@ def main():
     for name, commands in phase_3_vaults.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    trial_spawner_states = (
+        "inactive", "waiting_for_players", "active", "waiting_for_reward_ejection", "ejecting_reward", "cooldown",
+    )
+    spawner_gallery = [
+        "fill -14 201 5318 14 201 5356 minecraft:smooth_stone",
+        "fill -14 202 5334 14 210 5334 minecraft:tuff_bricks",
+    ]
+    spawner_joins = []
+    for ominous, height, start_x in (("false", 204, -5), ("true", 207, 1)):
+        for index, state in enumerate(trial_spawner_states):
+            spawner_gallery.append(
+                f"setblock {-8 + index * 3} {height} 5330 "
+                f"minecraft:trial_spawner[ominous={ominous},trial_spawner_state={state}]"
+            )
+        spawner_joins.append(
+            f"fill {start_x} 202 5350 {start_x + 2} 202 5352 "
+            f"minecraft:trial_spawner[ominous={ominous},trial_spawner_state=active]"
+        )
+    spawner_fixture = [
+        "difficulty normal",
+        "fill -25 201 5374 25 201 5394 minecraft:smooth_stone",
+        "fill -25 202 5389 25 207 5389 minecraft:tuff_bricks",
+    ]
+    for x in (-18, 18):
+        # Both test spawners begin regular. Bad Omen converts the second upon player detection.
+        lane = f"{x} 202 5384"
+        spawn = (
+            'spawn_potentials:[{weight:1,data:{entity:{id:"minecraft:silverfish",NoAI:1b,Health:3.0f,'
+            f'Pos:[{x + 0.5}d,202.0d,5381.5d],'
+            'Tags:["EverforgedTrialTarget"]},custom_spawn_rules:{}}}]'
+        )
+        settings = "total_mobs:1.0f,simultaneous_mobs:1.0f,total_mobs_added_per_player:0.0f,ticks_between_spawn:20"
+        regular_reward = 'loot_tables_to_eject:[{weight:1,data:"minecraft:spawners/trial_chamber/key"}]'
+        ominous_reward = 'loot_tables_to_eject:[{weight:1,data:"minecraft:spawners/ominous/trial_chamber/key"}]'
+        spawner_fixture.extend([
+            f"setblock {lane} minecraft:air",
+            f"setblock {lane} minecraft:trial_spawner[trial_spawner_state=waiting_for_players]"
+            f"{{normal_config:{{{settings},{spawn},{regular_reward}}},"
+            f"ominous_config:{{{settings},{spawn},{ominous_reward}}}}}",
+        ])
+    phase_3_trial_spawners = {
+        "phase_3_trial_spawners_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5330",
+        ],
+        "phase_3_trial_spawners_gallery": [
+            *spawner_gallery,
+            "tp @s 0 204.6 5319 facing 0 205.9 5330.5",
+        ],
+        "phase_3_trial_spawners_top": [
+            "tp @s 6.4 212.45 5323 facing 0 205.9 5330.5",
+        ],
+        "phase_3_trial_spawners_under": [
+            "tp @s -5.9 201.6 5323.9 facing 0 205.3 5330.5",
+        ],
+        "phase_3_trial_spawners_joins": [
+            *spawner_joins,
+            "tp @s 4.0 206.0 5345 facing 0 202.7 5351.5",
+        ],
+        "phase_3_trial_spawners_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5384",
+        ],
+        "phase_3_trial_spawners_use": [
+            *spawner_fixture,
+            "tp @s -17.5 202 5375.0 facing -17.5 202.6 5384.5",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_trial_spawners.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

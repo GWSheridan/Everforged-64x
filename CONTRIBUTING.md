@@ -127,6 +127,8 @@ Run `/function everforged:phase_3_trial_relics_enter`, then `phase_3_trial_relic
 
 Run `/function everforged:phase_3_vaults_enter`, then `/tick freeze` and `/function everforged:phase_3_vaults_gallery` to hold both vault variants in all four states. Use `phase_3_vaults_top`, `phase_3_vaults_under` and `phase_3_vaults_joins` to inspect covers, bases and touching blocks. Run `/tick unfreeze` to resume normal ticks before opening vaults in `phase_3_trial_relics_use`.
 
+Run `/function everforged:phase_3_trial_spawners_enter`, then `/tick freeze` and `/function everforged:phase_3_trial_spawners_gallery` to compare all six states for regular and ominous trial spawners. The `phase_3_trial_spawners_top`, `phase_3_trial_spawners_under` and `phase_3_trial_spawners_joins` functions show the covers, grilles and touching blocks. Run `/tick unfreeze`, then `phase_3_trial_spawners_use_enter` and `phase_3_trial_spawners_use` to set up two one-mob trials on Normal difficulty at X −18 and 18, Z 5384. Switch to Survival to activate the first, and enter the second with Bad Omen to test its conversion.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure, brush or trial key sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
