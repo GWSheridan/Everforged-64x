@@ -131,9 +131,11 @@ Run `/function everforged:phase_3_trial_spawners_enter`, then `/tick freeze` and
 
 Run `/function everforged:phase_3_trial_rewards_enter`, then `phase_3_trial_rewards_gallery` to see the Breeze Rod, Wind Charge, Heavy Core and Mace. Use `phase_3_trial_rewards_core_above` and `phase_3_trial_rewards_core_below` to inspect the core faces. The `phase_3_trial_rewards_use_enter` and `phase_3_trial_rewards_use` functions set up the recipe, wind switch and smash tests in the QA world.
 
+Run `/function everforged:phase_3_trial_trims_enter`, then `phase_3_trial_trims_gallery` to compare Bolt and Flow on complete armor sets. Run `phase_3_trial_trims_rotate` to turn the stands a quarter turn. The `phase_3_trial_trims_use_enter` and `phase_3_trial_trims_use` functions set up the smithing table and a trial spawner for checking the Ominous Bottle in Survival.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
-If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge or mace sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, trial trim template or ominous bottle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 

@@ -6545,6 +6545,18 @@
     "source_sha256": "a60fb217531bdee68ea7a019c61993ced9a25d0c101a34bf47219f89aa98de27",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/bolt_armor_trim_smithing_template.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.47.0-dev, Fancy graphics. Reviewed both armor trim designs from four angles on full copper, gold, amethyst and quartz suits. In Survival, crafted and equipped the copper Bolt chestplate and amethyst Flow leggings. Drinking the Ominous Bottle applied Bad Omen, which became Trial Omen at the trial spawner.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6d44d372282c1096b6bcd0f86451069cf143c08fa43ed9d54d42536253d5fd7f",
+    "source": "Original OpenAI ImageGen Phase 3 Bolt smithing template artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "4b4eb7daa3bdab7845e442a9951009dcc76aa3ee060e1066a39a9353c786870b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/bow.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.1-dev, Fancy graphics. Reviewed the solid side faces on the idle and three draw states for both weapons and the two loaded crossbow states in the first-person view. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
@@ -7743,6 +7755,18 @@
     "source_sha256": "2877b55c8a0754397b28f8a098cfb6f5ac6fe5f7cbfbfd5ea951ea88e5722d53",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/flow_armor_trim_smithing_template.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.47.0-dev, Fancy graphics. Reviewed both armor trim designs from four angles on full copper, gold, amethyst and quartz suits. In Survival, crafted and equipped the copper Bolt chestplate and amethyst Flow leggings. Drinking the Ominous Bottle applied Bad Omen, which became Trial Omen at the trial spawner.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "385f1ca264b278e1a4e354eecdcd0972ba56c23ef894b5b55f4c332c1a7c462e",
+    "source": "Original OpenAI ImageGen Phase 3 Flow smithing template artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "074f07b1857d5ad2574346bef2e80608e05ad4a550711bf1bf797ee75a73b1a2",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/flow_pottery_sherd.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
@@ -8355,6 +8379,18 @@
     "sha256": "3ec766b2f6480457397106547605300cbf5d4a0981d6945a4df2f9c81e247097",
     "source": "Original OpenAI ImageGen Phase 3 artwork (netherite_upgrade_smithing_template)",
     "source_sha256": "058baa61a9bde417228e68e2af6edc8e1c46af4b33967553a69b79961f5afdda",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/ominous_bottle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.47.0-dev, Fancy graphics. Reviewed both armor trim designs from four angles on full copper, gold, amethyst and quartz suits. In Survival, crafted and equipped the copper Bolt chestplate and amethyst Flow leggings. Drinking the Ominous Bottle applied Bad Omen, which became Trial Omen at the trial spawner.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bcdd36f949981a8a7ca5d4c7dddbdb9c33ff2f6a0df68d5584494969d82c12d8",
+    "source": "Original OpenAI ImageGen Phase 3 Ominous Bottle artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "8a50d6045b698a330d99a1e0e454ffb0da0be1602b13a0ac4fc7b8bff56857d0",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/ominous_trial_key.png": {
@@ -9059,6 +9095,54 @@
     "sha256": "8b2ae5b3f2717b5cc93a0c7ed3dd04b24f07dfc74f029082085a15053ff39fd8",
     "source": "Original OpenAI ImageGen Phase 3 artwork (note)",
     "source_sha256": "798c15cafd9839df408e2e22d0f7fd4cf5fb855c512fade2926ee8498dbd2e85",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/trims/models/armor/bolt.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.47.0-dev, Fancy graphics. Reviewed both armor trim designs from four angles on full copper, gold, amethyst and quartz suits. In Survival, crafted and equipped the copper Bolt chestplate and amethyst Flow leggings. Drinking the Ominous Bottle applied Bad Omen, which became Trial Omen at the trial spawner.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "437e0a63c602625ebf196c829a38a7f759da134643de81c1cb55d5ab8f50e7eb",
+    "source": "Original OpenAI ImageGen Phase 3 Bolt fitted trim layer 1 artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "a2a132547af84d00c1b41dcedda5f986e4d3d7f0bb094b2b9d729121aaf54abd",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/trims/models/armor/bolt_leggings.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.47.0-dev, Fancy graphics. Reviewed both armor trim designs from four angles on full copper, gold, amethyst and quartz suits. In Survival, crafted and equipped the copper Bolt chestplate and amethyst Flow leggings. Drinking the Ominous Bottle applied Bad Omen, which became Trial Omen at the trial spawner.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e6b1f989b6726a0aa0aae5031cda3d9f2bd6303910124e01c8024a1536886a85",
+    "source": "Original OpenAI ImageGen Phase 3 Bolt fitted trim layer 2 artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "a2a132547af84d00c1b41dcedda5f986e4d3d7f0bb094b2b9d729121aaf54abd",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/trims/models/armor/flow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.47.0-dev, Fancy graphics. Reviewed both armor trim designs from four angles on full copper, gold, amethyst and quartz suits. In Survival, crafted and equipped the copper Bolt chestplate and amethyst Flow leggings. Drinking the Ominous Bottle applied Bad Omen, which became Trial Omen at the trial spawner.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "666db96b78ca3ac718ebe9a78041b5d5e6db087528f43b1397bf8849df355115",
+    "source": "Original OpenAI ImageGen Phase 3 Flow fitted trim layer 1 artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "0163780af00f528a6a92c12b435e09ffd19072f3e22ca21896e50aef84192e7c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/trims/models/armor/flow_leggings.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.47.0-dev, Fancy graphics. Reviewed both armor trim designs from four angles on full copper, gold, amethyst and quartz suits. In Survival, crafted and equipped the copper Bolt chestplate and amethyst Flow leggings. Drinking the Ominous Bottle applied Bad Omen, which became Trial Omen at the trial spawner.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "936f962616c5efc33ea219f2ab2db0dd99a7c1abb93fe281264039627495ecaa",
+    "source": "Original OpenAI ImageGen Phase 3 Flow fitted trim layer 2 artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "0163780af00f528a6a92c12b435e09ffd19072f3e22ca21896e50aef84192e7c",
     "stage": "in_game_tested"
   },
   "icons/pbr.png": {

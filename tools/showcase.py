@@ -3508,6 +3508,67 @@ def main():
     for name, commands in phase_3_trial_rewards.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    trim_tag = "EverforgedTrialTrims"
+    trim_gallery = [
+        "fill -12 201 5595 12 201 5620 minecraft:smooth_stone",
+        "fill -12 202 5614 12 207 5614 minecraft:tuff_bricks",
+        f"execute positioned 0 204 5610 run kill @e[tag={trim_tag},distance=..12]",
+    ]
+    for x, pattern, metal, armor, rotation in (
+        (-6.5, "bolt", "copper", "iron", 180),
+        (-2.5, "bolt", "gold", "netherite", 0),
+        (2.5, "flow", "amethyst", "iron", 180),
+        (6.5, "flow", "quartz", "netherite", 0),
+    ):
+        equipment = [
+            f'{{id:"minecraft:{armor}_{piece}",count:1,components:'
+            f'{{"minecraft:trim":{{material:"minecraft:{metal}",pattern:"minecraft:{pattern}"}}}}}}'
+            for piece in ("boots", "leggings", "chestplate", "helmet")
+        ]
+        trim_gallery.append(
+            f'summon minecraft:armor_stand {x} 202 5610.5 {{Tags:["{trim_tag}"],'
+            f'NoGravity:1b,NoBasePlate:1b,ShowArms:1b,Rotation:[{rotation}f,0f],ArmorItems:[{",".join(equipment)}]}}'
+        )
+    trim_gallery.extend([
+        showcase_item("bolt_armor_trim_smithing_template", trim_tag, -4.5, 204.9, 5610.5, 1.5),
+        showcase_item("ominous_bottle", trim_tag, 0, 204.6, 5610.5, 1.55),
+        showcase_item("flow_armor_trim_smithing_template", trim_tag, 4.5, 204.9, 5610.5, 1.5),
+    ])
+    trial_trim_spawner = (
+        'setblock 4 202 5710 minecraft:trial_spawner[trial_spawner_state=waiting_for_players]'
+        '{normal_config:{total_mobs:1.0f,spawn_potentials:[{weight:1,data:'
+        '{entity:{id:"minecraft:silverfish",NoAI:1b,Tags:["EverforgedOmenTarget"]}}}]}}'
+    )
+    phase_3_trial_trims = {
+        "phase_3_trial_trims_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5610",
+        ],
+        "phase_3_trial_trims_gallery": [
+            *trim_gallery,
+            "tp @s 0 202.25 5602.4 0 0",
+        ],
+        "phase_3_trial_trims_rotate": [
+            f"execute positioned 0 204 5610 as @e[type=minecraft:armor_stand,tag={trim_tag},distance=..13] "
+            "at @s run tp @s ~ ~ ~ ~90 ~",
+        ],
+        "phase_3_trial_trims_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5684",
+        ],
+        "phase_3_trial_trims_use": [
+            "fill -11 201 5675 11 201 5716 minecraft:smooth_stone",
+            "fill -11 202 5714 11 207 5714 minecraft:tuff_bricks",
+            "setblock -5 202 5684 minecraft:smithing_table",
+            "setblock 4 202 5710 minecraft:air",
+            trial_trim_spawner,
+            "tp @s -4.5 202 5681.5 0 24",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_trial_trims.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

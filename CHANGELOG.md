@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.47.0-dev
+
+- Added Bolt and Flow smithing templates and matching trim artwork for all four armor pieces, with the native material colors.
+- Added Ominous Bottle artwork and closed held-item edges for the bottle and both templates.
+- Added a trim gallery and a Survival test lane for smithing and Bad Omen conversion.
+
 ## 0.46.0-dev
 
 - Added Breeze Rod, Wind Charge and Mace artwork with closed held-item edges, plus the Wind Charge projectile and all Heavy Core faces.
