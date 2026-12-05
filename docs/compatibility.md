@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.47.0-dev ZIPs loaded. Standard received a Fancy graphics review of Bolt and Flow on all four armor pieces using copper, gold, amethyst and quartz. Survival testing applied and equipped both trims, then used an Ominous Bottle to trigger Bad Omen and its conversion to Trial Omen at a trial spawner. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.48.0-dev ZIPs loaded. Standard received a Fancy graphics review of sculk sensor and calibrated sensor phases, both shrieker interiors, underside views and adjoining faces. In Survival, both sensors powered lamps and reset. At signal strength 10, the calibrated sensor rejected frequency 9 and accepted frequency 10. A placed shrieker responded when stepped on and reset. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

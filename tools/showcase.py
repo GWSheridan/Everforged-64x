@@ -3569,6 +3569,66 @@ def main():
     for name, commands in phase_3_trial_trims.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    sculk_gallery = [
+        "fill -12 201 5743 12 201 5791 minecraft:smooth_stone",
+        "fill -12 202 5763 12 211 5763 minecraft:polished_deepslate",
+    ]
+    for offset, phase in enumerate(("inactive", "active", "cooldown")):
+        x = -8 + 4 * offset
+        sculk_gallery.extend([
+            f"setblock {x} 205 5758 minecraft:sculk_sensor[sculk_sensor_phase={phase}]",
+            f"setblock {x} 208 5758 minecraft:calibrated_sculk_sensor[sculk_sensor_phase={phase},facing=south]",
+        ])
+    sculk_gallery.extend([
+        "setblock 4 208 5758 minecraft:calibrated_sculk_sensor[facing=west]",
+        "setblock 8 208 5758 minecraft:calibrated_sculk_sensor[facing=east]",
+        "setblock 4 205 5758 minecraft:sculk_shrieker[can_summon=false]",
+        "setblock 8 205 5758 minecraft:sculk_shrieker[can_summon=true]",
+    ])
+    phase_3_sculk = {
+        "phase_3_sculk_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5758",
+        ],
+        "phase_3_sculk_gallery": [
+            *sculk_gallery,
+            "tp @s 0.5 205.5 5745.5 0 0",
+        ],
+        "phase_3_sculk_above": [
+            "tp @s 4.85 212.3 5749.1 facing 0.5 205.6 5758.5",
+        ],
+        "phase_3_sculk_below": [
+            "tp @s -4.6 201.85 5750.4 facing 0.5 205.4 5758.5",
+        ],
+        "phase_3_sculk_joins": [
+            "fill -7 202 5784 -5 202 5786 minecraft:sculk_sensor",
+            "fill -4 202 5784 -2 202 5786 minecraft:calibrated_sculk_sensor[facing=south]",
+            "fill 2 202 5784 4 202 5786 minecraft:sculk_shrieker",
+            "tp @s 3.75 206 5777.25 facing -0.8 201.6 5785.5",
+        ],
+        "phase_3_sculk_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5825",
+        ],
+        "phase_3_sculk_use": [
+            "fill -24 201 5813 24 201 5840 minecraft:smooth_stone",
+            "fill -23 202 5836 23 207 5836 minecraft:polished_deepslate",
+            "setblock -16 202 5819 minecraft:lever[face=floor,facing=north,powered=false]",
+            "setblock -16 202 5825 minecraft:sculk_sensor",
+            "setblock -15 202 5825 minecraft:redstone_lamp",
+            "setblock 0 202 5819 minecraft:lever[face=floor,facing=north,powered=true]",
+            "setblock 0 202 5825 minecraft:calibrated_sculk_sensor[facing=north]",
+            "setblock 1 202 5825 minecraft:redstone_lamp",
+            "fill 0 202 5826 0 202 5831 minecraft:redstone_wire",
+            "setblock 0 202 5832 minecraft:redstone_block",
+            "setblock 16 202 5825 minecraft:sculk_shrieker[can_summon=false]",
+            "tp @s -15.5 202 5817.5 0 35",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_sculk.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

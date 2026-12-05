@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.48.0-dev
+
+- Added sculk sensor and calibrated sculk sensor faces, input markings and active and idle tendril animations.
+- Added sculk shrieker faces and animated interiors for both summoning settings.
+- Added sculk gallery views and test lanes for vibration detection, frequency filtering and shrieker activation.
+
 ## 0.47.0-dev
 
 - Added Bolt and Flow smithing templates and matching trim artwork for all four armor pieces, with the native material colors.

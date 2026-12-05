@@ -133,6 +133,8 @@ Run `/function everforged:phase_3_trial_rewards_enter`, then `phase_3_trial_rewa
 
 Run `/function everforged:phase_3_trial_trims_enter`, then `phase_3_trial_trims_gallery` to compare Bolt and Flow on complete armor sets. Run `phase_3_trial_trims_rotate` to turn the stands a quarter turn. The `phase_3_trial_trims_use_enter` and `phase_3_trial_trims_use` functions set up the smithing table and a trial spawner for checking the Ominous Bottle in Survival.
 
+Run `/function everforged:phase_3_sculk_enter`, then `/tick freeze` and `phase_3_sculk_gallery` to compare both sensor types and shrieker interiors. Use `phase_3_sculk_above`, `phase_3_sculk_below` and `phase_3_sculk_joins` to inspect the faces. Run `/tick unfreeze` before `phase_3_sculk_use_enter` and `phase_3_sculk_use`. The first lever drives the ordinary sensor, the second tests both frequencies at the calibrated sensor, and the placed shrieker at the far end responds when stepped on in Survival.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, trial trim template or ominous bottle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
