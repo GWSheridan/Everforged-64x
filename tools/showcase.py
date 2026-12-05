@@ -3686,7 +3686,58 @@ def main():
     for name, commands in phase_3_sculk_growth.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
-    for value in (4, 8, 12, 14, 15):
+    phase_3_ancient_lighting = {
+        "phase_3_ancient_lighting_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 6048",
+        ],
+        "phase_3_ancient_lighting_gallery": [
+            "fill -12 201 6034 12 201 6102 minecraft:smooth_stone",
+            "fill -11 202 6054 11 209 6054 minecraft:polished_deepslate",
+            "setblock -6 203 6048 minecraft:reinforced_deepslate",
+            "setblock -6 204 6048 minecraft:soul_lantern[hanging=false]",
+            "setblock -2 206 6048 minecraft:reinforced_deepslate",
+            "setblock -2 205 6048 minecraft:soul_lantern[hanging=true]",
+            "setblock 2 203 6048 minecraft:reinforced_deepslate",
+            "setblock 2 204 6048 minecraft:soul_torch",
+            "setblock 6 204 6049 minecraft:reinforced_deepslate",
+            "setblock 6 204 6048 minecraft:soul_wall_torch[facing=north]",
+            "tp @s -0.4 203.05 6039.55 0 2",
+        ],
+        "phase_3_ancient_lighting_above": [
+            "tp @s 4.6 208.1 6041.55 facing 0.25 203.0 6048.5",
+        ],
+        "phase_3_ancient_lighting_below": [
+            "tp @s -5.15 201.65 6043.35 facing 0.25 203.05 6048.5",
+        ],
+        "phase_3_ancient_lighting_joins": [
+            "fill -8 202 6081 2 202 6087 minecraft:reinforced_deepslate",
+            "fill -8 203 6087 2 207 6087 minecraft:reinforced_deepslate",
+            "fill 3 202 6081 6 202 6087 minecraft:sculk",
+            "fill 3 203 6087 6 207 6087 minecraft:sculk",
+            "setblock -7 203 6084 minecraft:soul_lantern",
+            "setblock -3 203 6084 minecraft:soul_torch",
+            "setblock 1 205 6086 minecraft:soul_wall_torch[facing=north]",
+            "tp @s 5.5 207.9 6074.75 facing -0.5 202.9 6084.5",
+        ],
+        "phase_3_ancient_lighting_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 6150",
+        ],
+        "phase_3_ancient_lighting_use": [
+            "fill -14 201 6140 14 209 6159 minecraft:reinforced_deepslate hollow",
+            "setblock -9 202 6150 minecraft:reinforced_deepslate",
+            "setblock -3 204 6150 minecraft:reinforced_deepslate",
+            "setblock 3 202 6150 minecraft:reinforced_deepslate",
+            "setblock 9 203 6150 minecraft:reinforced_deepslate",
+            "tp @s -8.5 202 6147.35 0 13",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_ancient_lighting.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    for value in (0, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
             "predicate": {"light": {"light": value}},

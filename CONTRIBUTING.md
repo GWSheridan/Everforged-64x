@@ -137,9 +137,11 @@ Run `/function everforged:phase_3_sculk_enter`, then `/tick freeze` and `phase_3
 
 Run `/function everforged:phase_3_sculk_growth_enter`, then `/tick freeze` and `phase_3_sculk_growth_gallery` to compare catalyst states and vein orientations. Use `phase_3_sculk_growth_below` and `phase_3_sculk_growth_joins` to inspect undersides, repeated sculk and veins across floor and wall corners. Run `/tick unfreeze` before `phase_3_sculk_growth_use_enter` and `phase_3_sculk_growth_use`. In the QA world on Normal difficulty, defeat the two test blazes in Survival to feed the catalyst and watch it spread over stone and deepslate.
 
+Run `/function everforged:phase_3_ancient_lighting_enter`, then `phase_3_ancient_lighting_gallery` to review reinforced deepslate and soul lights. Use `phase_3_ancient_lighting_above`, `phase_3_ancient_lighting_below` and `phase_3_ancient_lighting_joins` for the other faces and repeated blocks. The `phase_3_ancient_lighting_use_enter` and `phase_3_ancient_lighting_use` functions set up a dark room for placing the lanterns and torches and measuring their light.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
-If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, trial trim template or ominous bottle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, trial trim template, ominous bottle, soul lantern or soul torch sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 

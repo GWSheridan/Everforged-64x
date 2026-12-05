@@ -11,6 +11,7 @@ ROOT_MODELS = (
     "bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick", "brush",
     "breeze_rod", "wind_charge", "mace",
     "bolt_armor_trim_smithing_template", "flow_armor_trim_smithing_template", "ominous_bottle",
+    "soul_lantern", "soul_torch",
 )
 SIDES = {"west": (-1, 0), "east": (1, 0), "up": (0, -1), "down": (0, 1)}
 

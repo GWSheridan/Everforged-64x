@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.49.0-dev ZIPs loaded. Standard received a Fancy graphics review of the solid sculk and catalyst faces, synchronized blooms and veins on all six orientations and at floor-to-wall joins. In Survival, a catalyst bloomed twice after nearby mob defeats, converted stone and deepslate and grew veins in a fresh tray. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.50.0-dev ZIPs loaded. Standard received a Fancy graphics review of reinforced deepslate faces and joins, soul lantern caps and links, and the standing and wall torch mounts. Both lantern mounts and both torch mounts were placed in Survival and measured light level 10 from darkness. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

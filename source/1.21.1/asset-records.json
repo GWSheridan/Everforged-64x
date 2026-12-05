@@ -4514,6 +4514,42 @@
     "source_sha256": "3bc4e395d166a9e3322c6d3ef917db7b12aca52210e08e91c9cfe7e8cc381325",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/reinforced_deepslate_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.50.0-dev, Fancy graphics. Reviewed reinforced deepslate faces and floor-to-wall joins, the soul lantern caps and hanging links, and both soul torch mounts. In a sealed room in Survival, all four player-placed variants raised the light level at the source from zero to ten.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "307bd1b23fc9e20687839586b45e6a281f847118e43ed38d149af80f0c74984d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (reinforced deepslate underside), fitted to Minecraft 1.21.1",
+    "source_sha256": "4d02d32b9286d928b35c2d18e0599881733e333e332f91e8c233eaeea39e2dba",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/reinforced_deepslate_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.50.0-dev, Fancy graphics. Reviewed reinforced deepslate faces and floor-to-wall joins, the soul lantern caps and hanging links, and both soul torch mounts. In a sealed room in Survival, all four player-placed variants raised the light level at the source from zero to ten.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "95cb8b4102c77ab74ba8abc6412989531edaa45d6cdeb9896bf8eee3001ca52f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (reinforced deepslate sides), fitted to Minecraft 1.21.1",
+    "source_sha256": "8fa4893d1aad9b4070727e604e2f3775e26ffa4041f326f4f652e582369fbd94",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/reinforced_deepslate_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.50.0-dev, Fancy graphics. Reviewed reinforced deepslate faces and floor-to-wall joins, the soul lantern caps and hanging links, and both soul torch mounts. In a sealed room in Survival, all four player-placed variants raised the light level at the source from zero to ten.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "2c22cdbf269cdc520cf0e235685cfb6734572c6217194bafff5bcbc2f76eb891",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (reinforced deepslate top), fitted to Minecraft 1.21.1",
+    "source_sha256": "4d02d32b9286d928b35c2d18e0599881733e333e332f91e8c233eaeea39e2dba",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/repeater.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
@@ -5089,6 +5125,18 @@
     "source_sha256": "9f37f62645ff6bfaf7011e57817001ebbfd76142440da05ef97ca1f2dd1634ac",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/soul_lantern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.50.0-dev, Fancy graphics. Reviewed reinforced deepslate faces and floor-to-wall joins, the soul lantern caps and hanging links, and both soul torch mounts. In a sealed room in Survival, all four player-placed variants raised the light level at the source from zero to ten.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b6163cab87f2ab95029435167496a92dc300dfa0cd1cd7a55873e080f34b0871",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (opaque lantern body, caps and hanging links), fitted to Minecraft 1.21.1",
+    "source_sha256": "5a33d2021e5079bde1f0703e4b0a7a6c837431eb3348ea53dba896e11a27ce0d",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/soul_sand.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
@@ -5111,6 +5159,18 @@
     "sha256": "eb527a6017cb070faffbd686345cf8cf8ac5192cea6a3b5d902b347d1aac63d4",
     "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
     "source_sha256": "c8f5cf5c5dc1220ac05bf673d844c4b52ed5cf273609baf16c30b8e469cd3a08",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/soul_torch.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.50.0-dev, Fancy graphics. Reviewed reinforced deepslate faces and floor-to-wall joins, the soul lantern caps and hanging links, and both soul torch mounts. In a sealed room in Survival, all four player-placed variants raised the light level at the source from zero to ten.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "eac150763c3e39b26b644ecbf1854fc8c1f00af2b7841a3fdd84cce32c1a105f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (soul torch shaft and tip), fitted to Minecraft 1.21.1",
+    "source_sha256": "81fd4258ed425056e6138ac0711f5567c7459ac5cf05e47cb52c53dfb1ad5c62",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/spore_blossom.png": {
@@ -9085,6 +9145,18 @@
     "source_sha256": "4510e18b493f7e979629e93e8bfafae4b1c2d74dcd87547691a30248faa7d168",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/soul_lantern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.50.0-dev, Fancy graphics. Reviewed reinforced deepslate faces and floor-to-wall joins, the soul lantern caps and hanging links, and both soul torch mounts. In a sealed room in Survival, all four player-placed variants raised the light level at the source from zero to ten.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "42718cf9b7736969886f78abec1675f03c1311b7badacef4cd4a35608d0686fd",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (soul lantern item), fitted to Minecraft 1.21.1",
+    "source_sha256": "40fa93e48333395271d3f453ce5c32de9348a79338c2bba3e4e8b4b092b48827",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/spectral_arrow.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.34.0-dev, Fancy graphics. Reviewed spectral and tipped arrow items, healing, swiftness and poison tints, and both embedded projectiles. Survival bow shots consumed the expected arrows and applied Glowing and Slowness to separate test mobs.",
@@ -9335,6 +9407,18 @@
     "sha256": "8b2ae5b3f2717b5cc93a0c7ed3dd04b24f07dfc74f029082085a15053ff39fd8",
     "source": "Original OpenAI ImageGen Phase 3 artwork (note)",
     "source_sha256": "798c15cafd9839df408e2e22d0f7fd4cf5fb855c512fade2926ee8498dbd2e85",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/particle/soul_fire_flame.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.50.0-dev, Fancy graphics. Reviewed reinforced deepslate faces and floor-to-wall joins, the soul lantern caps and hanging links, and both soul torch mounts. In a sealed room in Survival, all four player-placed variants raised the light level at the source from zero to ten.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "09876b0a20d9528d2e19cfa933210b7a10ebf14579d7acddec9833e578800d0e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (matching soul flame particle), fitted to Minecraft 1.21.1",
+    "source_sha256": "81fd4258ed425056e6138ac0711f5567c7459ac5cf05e47cb52c53dfb1ad5c62",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/trims/models/armor/bolt.png": {

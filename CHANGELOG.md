@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.50.0-dev
+
+- Added reinforced deepslate sides, top and underside with matching edges.
+- Added soul lantern block and item textures, soul torch art and a matching flame particle.
+- Added Ancient City face, join and placement showcases for the two soul lights.
+
 ## 0.49.0-dev
 
 - Added animated sculk blocks and veins with matching repeat edges, including veins that wrap from the floor onto a wall.
