@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.50.0-dev ZIPs loaded. Standard received a Fancy graphics review of reinforced deepslate faces and joins, soul lantern caps and links, and the standing and wall torch mounts. Both lantern mounts and both torch mounts were placed in Survival and measured light level 10 from darkness. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.51.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for adjoining soul fire, flame motion, and lit and unlit campfire faces in all four orientations. Survival tests covered ignition on soul soil and soul sand, light level 10, campfire placement, extinguishing with a shovel, relighting, and cooking steak. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

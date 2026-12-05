@@ -3737,6 +3737,65 @@ def main():
     for name, commands in phase_3_ancient_lighting.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    hearth_gallery = [
+        "fill -13 201 6194 13 201 6250 minecraft:smooth_stone",
+        "fill -12 202 6213 12 209 6213 minecraft:polished_deepslate",
+        "setblock -9 202 6207 minecraft:soul_soil",
+        "setblock -9 203 6207 minecraft:soul_fire",
+        "setblock -6 202 6207 minecraft:soul_sand",
+        "setblock -6 203 6207 minecraft:soul_fire",
+    ]
+    for index, facing in enumerate(("north", "east", "south", "west")):
+        x = -3 + 4 * index
+        hearth_gallery.extend([
+            f"setblock {x} 205 6207 minecraft:soul_campfire[facing={facing},lit=true]",
+            f"setblock {x} 203 6207 minecraft:soul_campfire[facing={facing},lit=false]",
+        ])
+    phase_3_soul_hearth = {
+        "phase_3_soul_hearth_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 6207",
+        ],
+        "phase_3_soul_hearth_gallery": [
+            *hearth_gallery,
+            "tp @s 0 203.4 6196.5 0 5",
+        ],
+        "phase_3_soul_hearth_below": [
+            "tp @s -5.25 201.45 6201.1 facing 0.5 202.2 6207.5",
+        ],
+        "phase_3_soul_hearth_joins": [
+            "fill -7 202 6238 -3 202 6242 minecraft:soul_soil",
+            "fill -7 203 6238 -3 203 6242 minecraft:soul_fire",
+            "fill 0 202 6238 5 202 6242 minecraft:reinforced_deepslate",
+            "fill 0 203 6239 2 203 6240 minecraft:soul_campfire[facing=north,lit=true]",
+            "fill 3 203 6239 5 203 6240 minecraft:soul_campfire[facing=west,lit=false]",
+            "tp @s 4.8 208.1 6230.65 facing -0.45 202.3 6241",
+        ],
+        "phase_3_soul_hearth_animation": [
+            "fill -5 201 6261 5 201 6272 minecraft:reinforced_deepslate",
+            "fill -5 202 6271 5 207 6271 minecraft:reinforced_deepslate",
+            "setblock -2 202 6268 minecraft:soul_soil",
+            "setblock -2 203 6268 minecraft:soul_fire",
+            "setblock 1 202 6268 minecraft:reinforced_deepslate",
+            "setblock 1 203 6268 minecraft:soul_campfire[facing=north,lit=true]",
+            "tp @s 0 202.95 6264.8 0 8",
+        ],
+        "phase_3_soul_hearth_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 6310",
+        ],
+        "phase_3_soul_hearth_use": [
+            "fill -13 201 6301 13 209 6320 minecraft:reinforced_deepslate hollow",
+            "setblock -8 202 6310 minecraft:soul_soil",
+            "setblock -4 202 6310 minecraft:soul_sand",
+            "setblock 2 202 6310 minecraft:reinforced_deepslate",
+            "tp @s -7.5 202 6307.35 0 13",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_soul_hearth.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.51.0-dev
+
+- Added connected soul fire with two offset flame loops.
+- Added a soul campfire item, opaque charred logs and embers, and an eight-frame flame animation.
+- Added a showcase for flame joins, campfire orientations, ignition, extinguishing and cooking.
+
 ## 0.50.0-dev
 
 - Added reinforced deepslate sides, top and underside with matching edges.

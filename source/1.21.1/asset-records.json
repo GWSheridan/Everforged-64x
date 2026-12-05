@@ -2396,6 +2396,18 @@
     "source_sha256": "70e49ed9851db50d46d958a325d29b0b1bc065031e7276d10521cd1660f22616",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/everforged_soul_campfire_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.51.0-dev, Fancy graphics. Soul fire flame loops and adjoining bases, all four campfire rotations and visible log faces, and Survival ignition on soul soil and soul sand, placing, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3f58b3178989023e3a0149a56498e97503608dde677760712e2464cb71110965",
+    "source": "Original OpenAI ImageGen artwork fitted and animated for Minecraft Java 1.21.1",
+    "source_sha256": "6af5a57dc8a4d9cd29c46ae38da085b857df26d71dd020f8fab1fa56b5e49248",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/exposed_chiseled_copper.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
@@ -5123,6 +5135,70 @@
     "sha256": "5f632cff312196c2546739d697719016050e06b242a6f697b6b85b444588bd52",
     "source": "OpenAI ImageGen original for snow, finished for a 64x64 tile",
     "source_sha256": "9f37f62645ff6bfaf7011e57817001ebbfd76142440da05ef97ca1f2dd1634ac",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/soul_campfire_fire.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.51.0-dev, Fancy graphics. Soul fire flame loops and adjoining bases, all four campfire rotations and visible log faces, and Survival ignition on soul soil and soul sand, placing, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5f5a5f8f0d0a48ba7f7d8eaa9662043b17d7b93006226df4a627bca8ff72df83",
+    "source": "Original OpenAI ImageGen artwork fitted and animated for Minecraft Java 1.21.1",
+    "source_sha256": "c2eb82e23539334b531f1afcd0bd2d85c7e1c2046081fd70cd1dfaf892745ece",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/soul_campfire_log_lit.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.51.0-dev, Fancy graphics. Soul fire flame loops and adjoining bases, all four campfire rotations and visible log faces, and Survival ignition on soul soil and soul sand, placing, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "85871ce12616f0eb39b75c303d3382355e409812eecb978b734e943e7d9847bc",
+    "source": "Original OpenAI ImageGen artwork fitted and animated for Minecraft Java 1.21.1",
+    "source_sha256": "6af7d0591fa9fdbfe3937c7fd87a317e10fb6eba41f33c4cead98df60999c5ea",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/soul_fire_0.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.51.0-dev, Fancy graphics. Soul fire flame loops and adjoining bases, all four campfire rotations and visible log faces, and Survival ignition on soul soil and soul sand, placing, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "748b42217e4fd2b751bc2eccf3459cfb7a61812a71bd1ac630d0371632bd46a9",
+    "source": "Original OpenAI ImageGen artwork fitted and animated for Minecraft Java 1.21.1",
+    "source_sha256": "f4c0a42a52475bf81a55287b92447dffdf3e5291708a834c6c0c65ba4059dcd6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/soul_fire_1.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.51.0-dev, Fancy graphics. Soul fire flame loops and adjoining bases, all four campfire rotations and visible log faces, and Survival ignition on soul soil and soul sand, placing, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "586ecafb0c74384aece6090f07b6ea8c4f097064360df9a8983a3e75d7dec8e5",
+    "source": "Original OpenAI ImageGen artwork fitted and animated for Minecraft Java 1.21.1",
+    "source_sha256": "f4c0a42a52475bf81a55287b92447dffdf3e5291708a834c6c0c65ba4059dcd6",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/soul_lantern.png": {
@@ -9143,6 +9219,18 @@
     "sha256": "a204bc9a739edc36df66e6263ecfd4f7721a33e48fa5c6a88add2af096c0ca1f",
     "source": "Original OpenAI ImageGen Phase 3 artwork (snort motif on ImageGen salt-worn ocean sherd clay), fitted for Minecraft 1.21.1",
     "source_sha256": "4510e18b493f7e979629e93e8bfafae4b1c2d74dcd87547691a30248faa7d168",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/soul_campfire.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.51.0-dev, Fancy graphics. Soul fire flame loops and adjoining bases, all four campfire rotations and visible log faces, and Survival ignition on soul soil and soul sand, placing, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1c67103f1b079351ed1cc297b05676b86622170c171a272dbd258e0ea93f3084",
+    "source": "Original OpenAI ImageGen artwork fitted and animated for Minecraft Java 1.21.1",
+    "source_sha256": "290ae41cf6dde139d43bb10bf1c216276b4e5bdf05a079e0fabb5a3adb059c5d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/soul_lantern.png": {
