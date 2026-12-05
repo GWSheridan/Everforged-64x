@@ -129,9 +129,11 @@ Run `/function everforged:phase_3_vaults_enter`, then `/tick freeze` and `/funct
 
 Run `/function everforged:phase_3_trial_spawners_enter`, then `/tick freeze` and `/function everforged:phase_3_trial_spawners_gallery` to compare all six states for regular and ominous trial spawners. The `phase_3_trial_spawners_top`, `phase_3_trial_spawners_under` and `phase_3_trial_spawners_joins` functions show the covers, grilles and touching blocks. Run `/tick unfreeze`, then `phase_3_trial_spawners_use_enter` and `phase_3_trial_spawners_use` to set up two one-mob trials on Normal difficulty at X −18 and 18, Z 5384. Switch to Survival to activate the first, and enter the second with Bad Omen to test its conversion.
 
+Run `/function everforged:phase_3_trial_rewards_enter`, then `phase_3_trial_rewards_gallery` to see the Breeze Rod, Wind Charge, Heavy Core and Mace. Use `phase_3_trial_rewards_core_above` and `phase_3_trial_rewards_core_below` to inspect the core faces. The `phase_3_trial_rewards_use_enter` and `phase_3_trial_rewards_use` functions set up the recipe, wind switch and smash tests in the QA world.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
-If you edit a bow, crossbow, rod, riding lure, brush or trial key sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge or mace sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 

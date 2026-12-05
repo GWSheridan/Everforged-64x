@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.46.0-dev
+
+- Added Breeze Rod, Wind Charge and Mace artwork with closed held-item edges, plus the Wind Charge projectile and all Heavy Core faces.
+- Added a Trial Chambers reward gallery and a gameplay lane for Heavy Core placement, both recipes, wind-activated buttons and mace smash attacks.
+
 ## 0.45.0-dev
 
 - Added regular and ominous trial spawner cages, solid covers and reward-ejection art, including the shared underside.

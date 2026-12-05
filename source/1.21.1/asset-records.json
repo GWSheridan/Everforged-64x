@@ -2776,6 +2776,18 @@
     "source_sha256": "b1603faed6e60f170773206a25cc2ff26f6a3b0cf4eff2e4b02ad0b3f00ba743",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/heavy_core.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.46.0-dev, Fancy graphics. Checked the item models and all Heavy Core faces. Standard Survival placed a Heavy Core, crafted four wind charges from a Breeze Rod, and crafted the Mace from a Breeze Rod and Heavy Core. A thrown Wind Charge activated a wooden button, and a falling Mace strike defeated the test husk.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7fef77abefe2542867058e56c4257a26f2ac61e4714c8c2a005a846bda1812dd",
+    "source": "Original OpenAI ImageGen Phase 3 Heavy Core sides, top and underside artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "b80f8d81d5d66c4f1b882548c9681ef8e563d641b1073316f1285b025dce354b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/hopper_inside.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
@@ -6430,6 +6442,18 @@
     "source_sha256": "c58a121ca3b8c2d05c9b1b82b34c254ac358502ff6c9b89943d518e9344b4dd9",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/projectiles/wind_charge.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.46.0-dev, Fancy graphics. Checked the item models and all Heavy Core faces. Standard Survival placed a Heavy Core, crafted four wind charges from a Breeze Rod, and crafted the Mace from a Breeze Rod and Heavy Core. A thrown Wind Charge activated a wooden button, and a falling Mace strike defeated the test husk.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1fd990a175116526bdefa8fcdea4bd52417e5452b89d58c83bc135be85a0c9ec",
+    "source": "Original OpenAI ImageGen Phase 3 Wind Charge projectile UV atlas artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "b796b44d70b7cd68912c121f642f749ab1f7089719c6a5c993eb05a33b490adf",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/amethyst_shard.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
@@ -6567,6 +6591,18 @@
     "sha256": "dd9aa0549b3778cd0ebe5ff17878d7c786a8f181043472f670f3c9877caede8d",
     "source": "Original OpenAI ImageGen Phase 3 artwork (bow, linen, arrow), fitted to the 1.21.1 item and projectile frames",
     "source_sha256": "db4d162285160a4abaa89f297cad12b4458cd3f0efb2d04e776ef5f8af0f6836",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/breeze_rod.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.46.0-dev, Fancy graphics. Checked the item models and all Heavy Core faces. Standard Survival placed a Heavy Core, crafted four wind charges from a Breeze Rod, and crafted the Mace from a Breeze Rod and Heavy Core. A thrown Wind Charge activated a wooden button, and a falling Mace strike defeated the test husk.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a4ac1a423915d159f07a2e44464538963d549438a63e283abf3de6b54cbaf73c",
+    "source": "Original OpenAI ImageGen Phase 3 Breeze Rod icon artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "00d584fad55b6f8b144dc4dab3e67ebbdeef171933e5fd3bc0fc406f40b9630c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/brewer_pottery_sherd.png": {
@@ -7937,6 +7973,18 @@
     "source_sha256": "e425c7f80d01a86353002186c8c679550673d4be4832e0333cd31085789065ff",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/mace.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.46.0-dev, Fancy graphics. Checked the item models and all Heavy Core faces. Standard Survival placed a Heavy Core, crafted four wind charges from a Breeze Rod, and crafted the Mace from a Breeze Rod and Heavy Core. A thrown Wind Charge activated a wooden button, and a falling Mace strike defeated the test husk.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e0612fa2cdb01889b944505318048347e4eda781f7a2f08343097756825f819e",
+    "source": "Original OpenAI ImageGen Phase 3 Mace icon artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "112b1f65d4833d77f32cc8ee8374fac4162cb6cba3dc775a53279359176290ac",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/mangrove_propagule.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
@@ -8915,6 +8963,18 @@
     "sha256": "673ef3f77aa89a4c891b7674aa4801fd521cb43d24b20f2aa7997a8d1f9c577b",
     "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
     "source_sha256": "eb4db1438c6d6384e2557dd920ce90a97d4badf99f6d53e9623def2fb43670ec",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/wind_charge.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.46.0-dev, Fancy graphics. Checked the item models and all Heavy Core faces. Standard Survival placed a Heavy Core, crafted four wind charges from a Breeze Rod, and crafted the Mace from a Breeze Rod and Heavy Core. A thrown Wind Charge activated a wooden button, and a falling Mace strike defeated the test husk.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f87267017907be0baf138d4c1f27de2408cc7b17042c0f02399f537caba6ec0f",
+    "source": "Original OpenAI ImageGen Phase 3 Wind Charge icon artwork, fitted to Minecraft 1.21.1",
+    "source_sha256": "7c375d5428a2a11d9ed5bdc5a0d92a760690bb2c62f5fab786aa0d48c5ada932",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/wooden_axe.png": {

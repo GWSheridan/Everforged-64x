@@ -3466,6 +3466,48 @@ def main():
     for name, commands in phase_3_trial_spawners.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    reward_tag = "EverforgedTrialRewards"
+    phase_3_trial_rewards = {
+        "phase_3_trial_rewards_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5454",
+        ],
+        "phase_3_trial_rewards_gallery": [
+            "fill -11 201 5439 11 201 5461 minecraft:smooth_stone",
+            "fill -11 202 5458 11 208 5458 minecraft:tuff_bricks",
+            f"execute positioned 0.5 204 5455 run kill @e[type=minecraft:item_display,tag={reward_tag},distance=..10]",
+            "setblock 0 205 5454 minecraft:heavy_core",
+            showcase_item("breeze_rod", reward_tag, -4.4, 205.2, 5454.5, 2.1),
+            showcase_item("wind_charge", reward_tag, -1.9, 205.2, 5454.5, 2.1),
+            showcase_item("mace", reward_tag, 3.4, 205.2, 5454.5, 2.1),
+            "tp @s 0.15 203.85 5446.8 facing 0 205 5454",
+        ],
+        "phase_3_trial_rewards_core_above": [
+            "tp @s 2.25 206.15 5452.65 facing 0.5 203.68 5454.5",
+        ],
+        "phase_3_trial_rewards_core_below": [
+            "tp @s -1.05 202.55 5456.05 facing 0.5 203.60 5454.5",
+        ],
+        "phase_3_trial_rewards_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5512",
+        ],
+        "phase_3_trial_rewards_use": [
+            "fill -12 201 5504 14 201 5550 minecraft:smooth_stone",
+            "fill 1 202 5545 7 206 5545 minecraft:tuff_bricks",
+            "setblock -5 202 5512 minecraft:crafting_table",
+            "setblock -9 202 5512 minecraft:smooth_stone",
+            "setblock -9 203 5512 minecraft:air",
+            "setblock 4 203 5544 minecraft:oak_button[face=wall,facing=north]",
+            "execute positioned 11.5 202 5535.5 run kill @e[type=minecraft:husk,tag=EverforgedSmashTarget,distance=..5]",
+            'summon minecraft:husk 11.5 202 5535.5 {NoAI:1b,Silent:1b,PersistenceRequired:1b,Tags:["EverforgedSmashTarget"]}',
+            "tp @s -4.5 202 5509.4 0 24",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_trial_rewards.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
