@@ -5434,6 +5434,198 @@
     "source_sha256": "3be05a02cfdcdc9ad0cfaf17cb027da89ef11bbf165a0f38ab58497b0dfaace1",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/vault_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6b2a4f71a958a045e3e5765ecc72e620eb7dd47e4a5966ea8d3ad547407bb0f2",
+    "source": "Original OpenAI ImageGen Phase 3 regular vault artwork (reinforced underside), fitted to native 1.21.1 face coverage",
+    "source_sha256": "619e6ad1112dcff4c180490ec955799ebca2a1a8439b76bb6a07868e548ea02b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_bottom_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "60a4c703488c41d55b6144650ce3097dfad8f894e1b9c5bee551313ee17cad14",
+    "source": "Original OpenAI ImageGen Phase 3 ominous vault artwork (reinforced underside), fitted to native 1.21.1 face coverage",
+    "source_sha256": "061913cf3ac537fc347e3b04516f274d7ff6dd8542befeea2195de1a28f86cce",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_front_ejecting.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "0ab4de9d959a70905a8ab4393d9a22daed4d08c3a8100659905e37ec6fec9153",
+    "source": "Original OpenAI ImageGen Phase 3 regular vault artwork (lock released), fitted to native 1.21.1 face coverage",
+    "source_sha256": "ffed561746ab46ad67275e9e9f66417d2974038b220ccf818001051b42bfb079",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_front_ejecting_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "aee949171b65aaf65e86cb6e2ff502f920f0997d33d61b8be444bce3c6f4da7b",
+    "source": "Original OpenAI ImageGen Phase 3 ominous vault artwork (lock released), fitted to native 1.21.1 face coverage",
+    "source_sha256": "0df72124a3524e3bc89dd2e46421b2f1160d8496d2f3b21a49ddbb6d5583484b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_front_off.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6d3413a97c8542da9f2277017fc811bd71cada262f50471f3cf7f4eb2ed2a6bc",
+    "source": "Original OpenAI ImageGen Phase 3 regular vault artwork (lock closed and unlit), fitted to native 1.21.1 face coverage",
+    "source_sha256": "ffed561746ab46ad67275e9e9f66417d2974038b220ccf818001051b42bfb079",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_front_off_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e27c5ca716ee3b950fccd44016712af2f56ffecb2a55ca34b267f263f4d4ae88",
+    "source": "Original OpenAI ImageGen Phase 3 ominous vault artwork (lock closed and unlit), fitted to native 1.21.1 face coverage",
+    "source_sha256": "0df72124a3524e3bc89dd2e46421b2f1160d8496d2f3b21a49ddbb6d5583484b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_front_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "020f7bcc3a20731bc77414255756963d81eb3e55159a6057b26ccde3eb674db8",
+    "source": "Original OpenAI ImageGen Phase 3 regular vault artwork (lock active), fitted to native 1.21.1 face coverage",
+    "source_sha256": "ffed561746ab46ad67275e9e9f66417d2974038b220ccf818001051b42bfb079",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_front_on_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cc492d910fbd755109d45d2f520399b9d8d6af40de4b6d9f178f9d9a243fea76",
+    "source": "Original OpenAI ImageGen Phase 3 ominous vault artwork (lock active), fitted to native 1.21.1 face coverage",
+    "source_sha256": "0df72124a3524e3bc89dd2e46421b2f1160d8496d2f3b21a49ddbb6d5583484b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_side_off.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6ced8be3bcfd2d9c5e0254f517c7fc3df1293b86ed5891be0fa40bc8073c8fe5",
+    "source": "Original OpenAI ImageGen Phase 3 regular vault artwork (unlit cage), fitted to native 1.21.1 face coverage",
+    "source_sha256": "d900c3c3ae3e9721996636ee984b38529d4b4ac8c3b0f912ab70302178ccb4ca",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_side_off_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "17a561664f007041ecbca7c62be3b077a0de3d60716318d1e368bb49b8057216",
+    "source": "Original OpenAI ImageGen Phase 3 ominous vault artwork (unlit cage), fitted to native 1.21.1 face coverage",
+    "source_sha256": "291ea5191a64f4e09ce968006e7c5fc5d86813834d3f44d2d2085d2889b927b7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_side_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6dd2179ee55bfee4a07276b732bef9a14d41bdbebc4b9b281aa04147a157202b",
+    "source": "Original OpenAI ImageGen Phase 3 regular vault artwork (active cage), fitted to native 1.21.1 face coverage",
+    "source_sha256": "d900c3c3ae3e9721996636ee984b38529d4b4ac8c3b0f912ab70302178ccb4ca",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_side_on_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a289017733301c6c90c8f18bd4d40549cbde0debcd305a5fb067815140f8297b",
+    "source": "Original OpenAI ImageGen Phase 3 ominous vault artwork (active cage), fitted to native 1.21.1 face coverage",
+    "source_sha256": "291ea5191a64f4e09ce968006e7c5fc5d86813834d3f44d2d2085d2889b927b7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b89b29b253962fb097f234e405926f3624b8bc8f4cba6182efcd4c815424fe48",
+    "source": "Original OpenAI ImageGen Phase 3 regular vault artwork (closed lid), fitted to native 1.21.1 face coverage",
+    "source_sha256": "619e6ad1112dcff4c180490ec955799ebca2a1a8439b76bb6a07868e548ea02b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_top_ejecting.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "91fd878635c5c784688d41af5907f0010cf38d323b9bc06d299eee9d721d07b7",
+    "source": "Original OpenAI ImageGen Phase 3 regular vault artwork (recessed reward opening), fitted to native 1.21.1 face coverage",
+    "source_sha256": "619e6ad1112dcff4c180490ec955799ebca2a1a8439b76bb6a07868e548ea02b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_top_ejecting_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8cf62b899f7f4a01fe6c90edbd8ae0302a967c442544e7d8cbb5a40a86306c4d",
+    "source": "Original OpenAI ImageGen Phase 3 ominous vault artwork (recessed reward opening), fitted to native 1.21.1 face coverage",
+    "source_sha256": "061913cf3ac537fc347e3b04516f274d7ff6dd8542befeea2195de1a28f86cce",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/vault_top_ominous.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.44.0-dev, Fancy graphics. Reviewed both vault variants through all four states and multiple angles, including tops, undersides and touching vaults. In Survival, both vaults became active, unlocked, consumed their matching key and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c238229118cf441f081f9b60736b6babf5ae62e22332d8a22bdaaf8ad4b8fb29",
+    "source": "Original OpenAI ImageGen Phase 3 ominous vault artwork (closed lid), fitted to native 1.21.1 face coverage",
+    "source_sha256": "061913cf3ac537fc347e3b04516f274d7ff6dd8542befeea2195de1a28f86cce",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/verdant_froglight_side.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",

@@ -125,6 +125,8 @@ Run `/function everforged:phase_3_ocean_pottery_enter`, then `phase_3_ocean_pott
 
 Run `/function everforged:phase_3_trial_relics_enter`, then `phase_3_trial_relics_gallery` to compare the three Trial Chambers sherds and their pots. The `phase_3_trial_relics_use` function places the native pot templates and both vault variants for gameplay checks. Set Survival mode before checking pot drops and key consumption.
 
+Run `/function everforged:phase_3_vaults_enter`, then `/tick freeze` and `/function everforged:phase_3_vaults_gallery` to hold both vault variants in all four states. Use `phase_3_vaults_top`, `phase_3_vaults_under` and `phase_3_vaults_joins` to inspect covers, bases and touching blocks. Run `/tick unfreeze` to resume normal ticks before opening vaults in `phase_3_trial_relics_use`.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure, brush or trial key sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.

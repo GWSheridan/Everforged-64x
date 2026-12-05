@@ -3356,6 +3356,44 @@ def main():
     for name, commands in phase_3_trial_relics.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    vault_gallery = [
+        "fill -11 201 5229 11 201 5258 minecraft:smooth_stone",
+        "fill -11 202 5242 11 210 5242 minecraft:tuff_bricks",
+    ]
+    vault_joins = []
+    for ominous, height, start_x in (("false", 204, -5), ("true", 207, 1)):
+        for index, state in enumerate(("inactive", "active", "unlocking", "ejecting")):
+            x = -6 + index * 4
+            vault_gallery.append(
+                f"setblock {x} {height} 5238 minecraft:vault[facing=north,ominous={ominous},vault_state={state}]"
+            )
+        vault_joins.append(
+            f"fill {start_x} 202 5253 {start_x + 2} 202 5255 "
+            f"minecraft:vault[facing=north,ominous={ominous},vault_state=active]"
+        )
+    phase_3_vaults = {
+        "phase_3_vaults_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5236",
+        ],
+        "phase_3_vaults_gallery": [
+            *vault_gallery,
+            "tp @s 0.5 204.4 5226.5 facing 0.5 205.8 5238.5",
+        ],
+        "phase_3_vaults_top": [
+            "tp @s 5.7 212.2 5231.8 facing 0.5 206 5238.5",
+        ],
+        "phase_3_vaults_under": [
+            "tp @s -4 201.55 5231.7 facing 0.5 205.5 5238.5",
+        ],
+        "phase_3_vaults_joins": [
+            *vault_joins,
+            "tp @s 4.15 206.25 5247.8 facing 0 202.65 5254.5",
+        ],
+    }
+    for name, commands in phase_3_vaults.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

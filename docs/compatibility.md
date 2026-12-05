@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.43.0-dev ZIPs loaded. Standard received a Fancy graphics review of the three Trial Chambers pot motifs and both trial key models. Breaking the native pot templates in Survival dropped the matching sherds, and both vaults rejected the wrong key and consumed the correct key before ejecting loot. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.44.0-dev ZIPs loaded. Standard received a Fancy graphics review of the regular and ominous vaults in all four states, including tops, undersides and touching blocks. Both variants consumed their matching keys and ejected rewards in Survival. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

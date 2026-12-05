@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.44.0-dev
+
+- Added matching faces for regular and ominous vaults in their inactive, active, unlocking and reward-ejecting states.
+- Added a vault review gallery with all states, underside views and adjacent blocks.
+
 ## 0.43.0-dev
 
 - Added the Scrape sherd and matching pot motif, completing all 23 pottery designs.
