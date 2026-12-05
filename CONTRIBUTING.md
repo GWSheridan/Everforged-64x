@@ -123,9 +123,11 @@ Run `/function everforged:phase_3_desert_pottery_enter`, then `phase_3_desert_po
 
 Run `/function everforged:phase_3_ocean_pottery_enter`, then `phase_3_ocean_pottery_gallery` to compare the seven ocean ruins sherds and pots. The `phase_3_ocean_pottery_use_enter` and `phase_3_ocean_pottery_use` functions set up seeded digs in suspicious sand and gravel with the corresponding warm and cold ocean ruins loot tables.
 
+Run `/function everforged:phase_3_trial_relics_enter`, then `phase_3_trial_relics_gallery` to compare the three Trial Chambers sherds and their pots. The `phase_3_trial_relics_use` function places the native pot templates and both vault variants for gameplay checks. Set Survival mode before checking pot drops and key consumption.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
-If you edit a bow, crossbow, rod, riding lure or brush sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure, brush or trial key sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 

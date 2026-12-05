@@ -5986,6 +5986,18 @@
     "source_sha256": "4f087f50fd9538af13761c24506251bd372d452899c7716bb429a8ae3de22b9d",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/decorated_pot/scrape_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.43.0-dev, Fancy graphics. Reviewed the sherd and vessel motif and broke the native Flow, Guster and Scrape pot templates in Survival. Each dropped its matching sherd and it was picked up.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3273f892c704cb44654fab0848329aef071b63bfe3585cbed66504db1cc493aa",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (Scrape motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "4dc5eee30bc504dc635992080882a8847fae04c45c5198e38318885064222871",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/decorated_pot/sheaf_pottery_pattern.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -7973,6 +7985,18 @@
     "source_sha256": "058baa61a9bde417228e68e2af6edc8e1c46af4b33967553a69b79961f5afdda",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/ominous_trial_key.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.43.0-dev, Fancy graphics. Reviewed the front and extruded key edges. Both vaults rejected the wrong key, consumed the correct key in Survival and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2e9a040407feb0b2079aaeee6b2de223843b0546452c9211357cdc22efc4f164",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (forged trial key sprite), fitted for Minecraft 1.21.1",
+    "source_sha256": "fd61bfacdf4ba414fbb685ebc44f133b0233a79e94b6d0f2d478f967e5004dd8",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/oxidized_copper_door.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
@@ -8341,6 +8365,18 @@
     "source_sha256": "13730e9289497802874987ff3fa4704cbe57d1b41efb9d4a23cb70c2d2ede9b7",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/scrape_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.43.0-dev, Fancy graphics. Reviewed the sherd and vessel motif and broke the native Flow, Guster and Scrape pot templates in Survival. Each dropped its matching sherd and it was picked up.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "380b0d26eee355d0ad6e75136b750b579f6035adbeb0d88df7b0256c595afdcf",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (Scrape motif on ImageGen fired-clay sherd), fitted for Minecraft 1.21.1",
+    "source_sha256": "d5abd91650fc2c88fda3545944aed69316058a2517237d5ecf57708caf7337d6",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/sheaf_pottery_sherd.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -8519,6 +8555,18 @@
     "sha256": "f1b6d09598ba2aa88216b0936f87db2b463b587dc06fc2283a0fe9c0bb2f4e13",
     "source": "Original OpenAI ImageGen Phase 3 artwork (tipped_arrow), prepared for native item and projectile UVs",
     "source_sha256": "c58a121ca3b8c2d05c9b1b82b34c254ac358502ff6c9b89943d518e9344b4dd9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/trial_key.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.43.0-dev, Fancy graphics. Reviewed the front and extruded key edges. Both vaults rejected the wrong key, consumed the correct key in Survival and ejected rewards.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2acd27a551d1bafa3acd2d163b2e4dfc608c7cb1751e8697535077f60b11fc56",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (forged trial key sprite), fitted for Minecraft 1.21.1",
+    "source_sha256": "cb7e9a13ed97727e24ad81740d09141447c3bfa93668bd49e65f8666da1635fe",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/warped_fungus_on_a_stick.png": {

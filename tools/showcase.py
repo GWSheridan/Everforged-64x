@@ -3324,6 +3324,38 @@ def main():
     for name, commands in phase_3_ocean_pottery.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    phase_3_trial_relics = {
+        "phase_3_trial_relics_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5150",
+        ],
+        "phase_3_trial_relics_gallery": sherd_gallery(
+            "EverforgedTrialRelics", 5152, ("flow", "guster", "scrape"),
+        ),
+        "phase_3_trial_relics_use": [
+            "fill -10 201 5161 11 201 5182 minecraft:smooth_stone",
+            "fill -10 202 5177 11 207 5177 minecraft:tuff_bricks",
+            "place template minecraft:trial_chambers/decor/flow_pot -6 201 5174 clockwise_90",
+            "place template minecraft:trial_chambers/decor/guster_pot -3 201 5174 clockwise_90",
+            "place template minecraft:trial_chambers/decor/scrape_pot 0 201 5174 clockwise_90",
+            "setblock -6 201 5174 minecraft:waxed_oxidized_cut_copper",
+            "setblock -3 201 5174 minecraft:waxed_oxidized_cut_copper",
+            "setblock 0 201 5174 minecraft:waxed_oxidized_cut_copper",
+            "setblock 4 202 5174 minecraft:air",
+            "setblock 8 202 5174 minecraft:air",
+            'setblock 4 202 5174 minecraft:vault[facing=north,ominous=false]'
+            '{config:{key_item:{id:"minecraft:trial_key",count:1},'
+            'loot_table:"minecraft:chests/trial_chambers/reward"}}',
+            'setblock 8 202 5174 minecraft:vault[facing=north,ominous=true]'
+            '{config:{key_item:{id:"minecraft:ominous_trial_key",count:1},'
+            'loot_table:"minecraft:chests/trial_chambers/reward_ominous"}}',
+            "tp @s 1.5 204 5163 0 14",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_trial_relics.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (4, 8, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

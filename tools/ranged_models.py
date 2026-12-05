@@ -1,4 +1,4 @@
-"""Bake closed side faces for Everforged held item sprites from their sprites."""
+"""Bake closed side faces for Everforged held items from their sprites."""
 
 import argparse
 from hashlib import file_digest
@@ -14,7 +14,10 @@ from packlib import ROOT, target_config
 VERSION = "1.21.1"
 ASSETS = ROOT / "source" / VERSION / "shared" / "assets" / "minecraft"
 DEPTH = (7.5, 8.5)
-ROOT_MODELS = ("bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick", "brush")
+ROOT_MODELS = (
+    "bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick", "brush",
+    "trial_key", "ominous_trial_key",
+)
 
 
 def runs(indices):
@@ -40,7 +43,7 @@ def prism(x0, y0, x1, y1, scale, **faces):
 def model_elements(image):
     width, height = image.size
     if width != height:
-        raise ValueError("Expected a square ranged item sprite")
+        raise ValueError("Expected a square held item sprite")
     alpha = image.getchannel("A")
     scale = 16 / width
     opaque = {(x, y) for y in range(height) for x in range(width) if alpha.getpixel((x, y)) >= 128}

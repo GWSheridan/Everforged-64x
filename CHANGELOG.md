@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.43.0-dev
+
+- Added the Scrape sherd and matching pot motif, completing all 23 pottery designs.
+- Added regular and ominous trial keys with closed model edges and open ring grips.
+- Added a Trial Chambers showcase with the three native pot templates and both vault variants.
+
 ## 0.42.0-dev
 
 - Added Blade, Explorer, Mourner, Plenty, Shelter and Snort sherds and matching decorated pot motifs.
