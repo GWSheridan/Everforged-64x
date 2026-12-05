@@ -2581,6 +2581,15 @@ DESERT_POTTERY_SHERDS = (
 )
 
 
+# Warm ruins use sand and cold ruins use gravel.
+OCEAN_POTTERY_SHERDS = (
+    ("angler", "sand", "ocean_ruin_warm", 1), ("blade", "gravel", "ocean_ruin_cold", 1),
+    ("shelter", "sand", "ocean_ruin_warm", 6), ("explorer", "gravel", "ocean_ruin_cold", 6),
+    ("mourner", "gravel", "ocean_ruin_cold", 4), ("plenty", "gravel", "ocean_ruin_cold", 10),
+    ("snort", "sand", "ocean_ruin_warm", 4),
+)
+
+
 def sherd_gallery(tag: str, wall_z: int, names: tuple[str, ...]) -> list[str]:
     pot_z = wall_z - 2
     commands = [
@@ -2598,14 +2607,14 @@ def sherd_gallery(tag: str, wall_z: int, names: tuple[str, ...]) -> list[str]:
     return commands + [f"tp @s {camera_x} 203.22 {wall_z - 14.8:.1f} 0 4"]
 
 
-def sherd_excavation_lane(crafting_z: int, sediment: str, seeds: tuple[tuple[str, int], ...]) -> list[str]:
+def sherd_excavation_lane(crafting_z: int, digs: tuple[tuple[str, str, int], ...]) -> list[str]:
     dig_z = crafting_z + 10
     commands = [
         f"fill -11 201 {crafting_z - 7} 11 201 {dig_z + 13} minecraft:smooth_stone",
         f"setblock -8 202 {crafting_z} minecraft:crafting_table",
         f"setblock 0 202 {dig_z + 10} minecraft:air",
     ]
-    for index, (table, seed) in enumerate(seeds):
+    for index, (sediment, table, seed) in enumerate(digs):
         x = -9 + 3 * index
         commands.append(f"setblock {x} 202 {dig_z} minecraft:air")
         commands.append(
@@ -3271,7 +3280,7 @@ def main():
             "execute in minecraft:overworld run tp @s 0 215 4812",
         ],
         "phase_3_trail_ruins_use": sherd_excavation_lane(
-            4803, "gravel", tuple(("trail_ruins_rare", seed) for _, seed in TRAIL_RUINS_SHERDS),
+            4803, tuple(("gravel", "trail_ruins_rare", seed) for _, seed in TRAIL_RUINS_SHERDS),
         ),
     }
     for name, commands in phase_3_trail_ruins.items():
@@ -3290,10 +3299,29 @@ def main():
             "execute in minecraft:overworld run tp @s 0 215 4935",
         ],
         "phase_3_desert_pottery_use": sherd_excavation_lane(
-            4926, "sand", tuple((table, seed) for _, table, seed in DESERT_POTTERY_SHERDS),
+            4926, tuple(("sand", table, seed) for _, table, seed in DESERT_POTTERY_SHERDS),
         ),
     }
     for name, commands in phase_3_desert_pottery.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    phase_3_ocean_pottery = {
+        "phase_3_ocean_pottery_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5000",
+        ],
+        "phase_3_ocean_pottery_gallery": sherd_gallery(
+            "EverforgedOceanPottery", 5002, tuple(name for name, _, _, _ in OCEAN_POTTERY_SHERDS),
+        ),
+        "phase_3_ocean_pottery_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 5055",
+        ],
+        "phase_3_ocean_pottery_use": sherd_excavation_lane(
+            5045, tuple((sediment, table, seed) for _, sediment, table, seed in OCEAN_POTTERY_SHERDS),
+        ),
+    }
+    for name, commands in phase_3_ocean_pottery.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
     for value in (4, 8, 12, 14, 15):

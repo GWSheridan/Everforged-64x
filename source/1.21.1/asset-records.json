@@ -5782,6 +5782,18 @@
     "source_sha256": "126e4192adf4fabd0c529d2c39f7deacdb1c867dc78499476a33201b21bf6dc0",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/decorated_pot/blade_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2b7e085655d38ebbb8cadb6718429fe23425f97d4ce55660dcff21d78ce467a4",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (blade motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "f36bcb8536a9f7f5982c8fb75c05d3a7fcd1c0ae3077847bd37386fddf2713a4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/decorated_pot/brewer_pottery_pattern.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -5840,6 +5852,18 @@
     "sha256": "bb2eeb7db1889a1a51e07b5b1a30b0be0cec05aba91fc02e503719f34802e033",
     "source": "Original OpenAI ImageGen Phase 3 artwork (clay), fitted to Minecraft 1.21.1",
     "source_sha256": "f24fb3cc9ec9a358092679fbde51581c6c96c0a86bb8227cc461417ed0250d19",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/explorer_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c9071f29146fccd08b0b9c387022934a6df00e45e4e2ab6c4f3a5271bde46d16",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (explorer motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "c6cf6a7e46b52b115ad1d5c6eb915d23bf7d1040c9141ef89c432d9060b8edb9",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/decorated_pot/flow_pottery_pattern.png": {
@@ -5926,6 +5950,30 @@
     "source_sha256": "4196da8e54218a94e6dc2b00c633d2e5518f8fb228bec635de20361421fff3bc",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/decorated_pot/mourner_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ae832b178dd792f09e79574da449648aab67248545786ff4e7f93bc4244aa931",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (mourner motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "b60a435aa1cbe1bdbe4ccc7700cb5ec5d047c1ced4eda4f56c6da170abd33902",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/plenty_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "551b6bd0eabe1accade54d46188fca95c5039ef956ac63aced32aa06a8e17847",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (plenty motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "7eb189040e6d67aa88c0ee06b5932e62b545c517e0f1a57e17c1d3f41050d662",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/decorated_pot/prize_pottery_pattern.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -5950,6 +5998,18 @@
     "source_sha256": "45d3195502c8c66c04dbd3434b6749ff1e9dbceaeef43649e2a4891ded2db94f",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/decorated_pot/shelter_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "71348ac1082ef93b460f3a2d512be305e7bff3fdc8f20f811aa4ee9b915d3a9e",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (shelter motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "239b9f9180f5fd243b4ba7783d741e7d1b2a81e55b257573d301c4f89ec6d22e",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/decorated_pot/skull_pottery_pattern.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -5960,6 +6020,18 @@
     "sha256": "0b2dcf3e2f6a7b33337a9a09adf1e27adcc46048f7fd0c7216d51374dd29ddab",
     "source": "Original OpenAI ImageGen Phase 3 artwork (skull motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
     "source_sha256": "1b999e0909cb20c289387f9e5837a050046a287c0f0d2f7b76e16f359a35068c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/decorated_pot/snort_pottery_pattern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bc02c20dba00dd7af0485f405347efa024e17d256aed460344768d8446809f2d",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (snort motif on existing Everforged pot clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "2b992382a2e39e34b80b27f95d71ca76b0a41b33095302c10195538d0ded645c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/enchanting_table_book.png": {
@@ -6099,6 +6171,18 @@
     "sha256": "ee414bd310ca81ebff301030e0e700bd6319cce4189131748a904feb30bde494",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "c3fc6d2d2fe56747a77096e357503179abea8ad0816352b4e6235010a67a1136",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/blade_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6306c4dee33694719377bf90add90a368845f219d46f6abdbc9d2b19d51e8ba4",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (blade motif on ImageGen salt-worn ocean sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "a60fb217531bdee68ea7a019c61993ced9a25d0c101a34bf47219f89aa98de27",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/bow.png": {
@@ -7227,6 +7311,18 @@
     "source_sha256": "bd3c42b706555b0e409b6a13bdc4b74cd93ee9d0d51c82ce1c5b56baabbbd46f",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/explorer_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "5368dde4b11b4a56705180d8bc643599e9676dbfa0e9310b3ec3fe98d1cab988",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (explorer motif on ImageGen salt-worn ocean sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "096bb2ac39d7b59551caddb56cda4fd64e4421c3f542c9a806a3cf7ad9d7dd2b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/exposed_copper_door.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
@@ -7527,6 +7623,18 @@
     "sha256": "ff7f76bbf6774bff93ff7bb43d02d40e2a0875dbc1be8bc42889e6d0a0b21df8",
     "source": "Original OpenAI ImageGen Phase 3 artwork (miner motif on ImageGen desert sherd clay), fitted for Minecraft 1.21.1",
     "source_sha256": "f523ddf2f57a43c0a445b18e54bf20c366ac2ee2bef7b465cff998c18a765073",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/mourner_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4eeeac1d5da1ca37a6087abc408c578adf1d8a4b4b749da8b5beb5ee74e4fdbe",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (mourner motif on ImageGen salt-worn ocean sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "fbc3e2ca8490b682aacc283e364e566390373d58ef659ecad778bbe26e6a9a15",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/music_disc_11.png": {
@@ -7889,6 +7997,18 @@
     "source_sha256": "b4be4557f5a28107a0feb0f4c6359d20d23b7909230db8eede413a6fc3c24326",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/plenty_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "585f0d23b9dbfb68e65b832489020afb6257d5cbe22302f60614d39eb6f72b8a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (plenty motif on ImageGen salt-worn ocean sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "cb135beba20953e7cbb21ee9b58a60c24cb96bc87625ae7a59e1fb654e9b0923",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/pointed_dripstone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
@@ -8245,6 +8365,18 @@
     "source_sha256": "dc2f6fabd04d29be17aa8347ef83ae6fcd14dd681ce76ea6637b0399adb3abfe",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/shelter_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a883d197110351894c8d8d36155dc4488b97df2dac42db48deeb6bb598f2329a",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (shelter motif on ImageGen salt-worn ocean sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "4e33c7227b5e785c35b64926eb237304e0c9f2d5ce8d7be5b2157763e1feba96",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/skull_pottery_sherd.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.41.0-dev, Fancy graphics. Excavated all six desert sherds from both seeded vanilla desert archaeology loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -8255,6 +8387,18 @@
     "sha256": "d27362492f85db8ea862ec508fcbb3db32861f74975c86065e835e60cccd0e81",
     "source": "Original OpenAI ImageGen Phase 3 artwork (skull motif on ImageGen desert sherd clay), fitted for Minecraft 1.21.1",
     "source_sha256": "d3a32f379610caa9d67b0d84580e4b1d969029f401754cf93912e1f990b64acb",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/snort_pottery_sherd.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a204bc9a739edc36df66e6263ecfd4f7721a33e48fa5c6a88add2af096c0ca1f",
+    "source": "Original OpenAI ImageGen Phase 3 artwork (snort motif on ImageGen salt-worn ocean sherd clay), fitted for Minecraft 1.21.1",
+    "source_sha256": "4510e18b493f7e979629e93e8bfafae4b1c2d74dcd87547691a30248faa7d168",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/spectral_arrow.png": {

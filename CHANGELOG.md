@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.42.0-dev
+
+- Added Blade, Explorer, Mourner, Plenty, Shelter and Snort sherds and matching decorated pot motifs.
+- Added an ocean ruins gallery with all seven sherds and seeded excavations using the warm and cold ocean ruins loot tables.
+
 ## 0.41.0-dev
 
 - Added Arms Up, Brewer, Miner, Prize and Skull sherds and matching decorated pot motifs.
