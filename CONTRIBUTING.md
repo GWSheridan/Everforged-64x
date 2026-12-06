@@ -141,9 +141,11 @@ Run `/function everforged:phase_3_ancient_lighting_enter`, then `phase_3_ancient
 
 Run `/function everforged:phase_3_soul_hearth_enter`, then `phase_3_soul_hearth_gallery` to compare standalone soul fire and all four campfire orientations. Use `phase_3_soul_hearth_below`, `phase_3_soul_hearth_joins` and `phase_3_soul_hearth_animation` to see the log undersides, adjacent flame bases and flame loops. The `phase_3_soul_hearth_use_enter` and `phase_3_soul_hearth_use` functions set up a sealed QA room for ignition, extinguishing and campfire cooking.
 
+Run `/function everforged:phase_3_campfire_enter`, then `phase_3_campfire_gallery` to see all four campfire directions in both states. Use `phase_3_campfire_below` to see the lower faces. Run `phase_3_campfire_joins_enter` before `phase_3_campfire_joins`, and `phase_3_campfire_animation_enter` before `phase_3_campfire_animation`, to load the areas for the adjoining flames and close-up animation. The `phase_3_campfire_use_enter` and `phase_3_campfire_use` functions set up a sealed room for igniting regular fire, placing and relighting a campfire, and cooking.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
-If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, trial trim template, ominous bottle, soul lantern, soul torch or soul campfire sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, trial trim template, ominous bottle, soul lantern, soul torch, campfire or soul campfire sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 

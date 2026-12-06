@@ -981,6 +981,38 @@
     "source_sha256": "7036333e9dfd40c56431a21068931f6e9f910dd2a3b3e95fb2305b15a5dee264",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/campfire_fire.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.52.0-dev, Fancy graphics. Regular fire flame loops and adjoining bases on the ground and against oak, and all four campfire rotations with solid log faces. Survival verified ignition on netherrack and against oak, campfire placement, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "aae8190c302143101d3a5b8c41866051cabb5860e5ae3d06d5fc9db188212860",
+    "source": "Original OpenAI ImageGen artwork fitted and animated for Minecraft Java 1.21.1",
+    "source_sha256": "e99b07a9c41c5c7f3c7450c66f9a2938ff62a72589edd4f19e663ebf2399d47b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/campfire_log_lit.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.52.0-dev, Fancy graphics. Regular fire flame loops and adjoining bases on the ground and against oak, and all four campfire rotations with solid log faces. Survival verified ignition on netherrack and against oak, campfire placement, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1d5996fabe9ea491e9b4505ed1c3c66aee21fbe3f6e0e6a1a6bb875ffb39c0d8",
+    "source": "Original OpenAI ImageGen ember artwork animated over the matching bark and log-end atlas",
+    "source_sha256": "8e4ca3d6190d543c938ff5a3852b09d5bf3155b0d78106f18ec4f1fa853bf42c",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/cartography_table_side1.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
@@ -2396,6 +2428,18 @@
     "source_sha256": "70e49ed9851db50d46d958a325d29b0b1bc065031e7276d10521cd1660f22616",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/everforged_campfire_log.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.52.0-dev, Fancy graphics. Regular fire flame loops and adjoining bases on the ground and against oak, and all four campfire rotations with solid log faces. Survival verified ignition on netherrack and against oak, campfire placement, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c961d9ce777635c1f3264213afdd09a6969628b8eb93adbd8d6b4244ae55f7b5",
+    "source": "Original OpenAI ImageGen bark, cut oak end grain and cooled embers fitted into the opaque 64px campfire atlas",
+    "source_sha256": "7920a031680ebe97d338e50ff1a17eb1597068c5372d4e3cc11e694824ae2b72",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/everforged_soul_campfire_log.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.51.0-dev, Fancy graphics. Soul fire flame loops and adjoining bases, all four campfire rotations and visible log faces, and Survival ignition on soul soil and soul sand, placing, extinguishing, relighting and cooking.",
@@ -2550,6 +2594,38 @@
     "sha256": "bb3c4a32ef2029f60f2b4ce83b6be6249940ef7c50061b38d039f3cde1ed976d",
     "source": "OpenAI ImageGen fern with bottom-aligned stem and a brighter neutral tint base, refined after daylight review",
     "source_sha256": "1709d8864f429cc3e61cefdbd90417a5bde84d13d82ee8f0df5ce07da06d1f3b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/fire_0.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.52.0-dev, Fancy graphics. Regular fire flame loops and adjoining bases on the ground and against oak, and all four campfire rotations with solid log faces. Survival verified ignition on netherrack and against oak, campfire placement, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "682a925f633c283ebac56ec8aab9ae96434cc416aa7c99a14979d90afedc72dd",
+    "source": "Original OpenAI ImageGen artwork fitted and animated for Minecraft Java 1.21.1",
+    "source_sha256": "6fe31f3c8b7387de0575674ad545731356222fb8068b96c16d457715aff767fd",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/fire_1.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.52.0-dev, Fancy graphics. Regular fire flame loops and adjoining bases on the ground and against oak, and all four campfire rotations with solid log faces. Survival verified ignition on netherrack and against oak, campfire placement, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "be499d08770328cbe1feb04d5bc2bf0aaaa97bb6ecd7a82ae1c4e170bdfb4110",
+    "source": "Original OpenAI ImageGen artwork fitted and animated for Minecraft Java 1.21.1",
+    "source_sha256": "6fe31f3c8b7387de0575674ad545731356222fb8068b96c16d457715aff767fd",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/fletching_table_front.png": {
@@ -7039,6 +7115,18 @@
     "sha256": "0ae2d573ebee9ff06da203231a6146a2650d9158721ddfff24071ee5c05a66da",
     "source": "Original OpenAI ImageGen Phase 3 artwork (burn motif on existing Everforged sherd clay), fitted for Minecraft 1.21.1",
     "source_sha256": "7c6c9c5e5a81feae9532333e8ef486ebe0ecbc042942e941950ed7a34e92fa3a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/campfire.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.52.0-dev, Fancy graphics. Regular fire flame loops and adjoining bases on the ground and against oak, and all four campfire rotations with solid log faces. Survival verified ignition on netherrack and against oak, campfire placement, extinguishing, relighting and cooking.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7310890eb67a4f7cacafa4e8a0668411dfb4f1606dbdee67c55162540ee344f1",
+    "source": "Original OpenAI ImageGen sprite fitted to a closed 64px item model",
+    "source_sha256": "c69e3eaf52e5d750df1ef1db94f6df5c011dc1dc0a480809385bf89c21fa4add",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/carrot_on_a_stick.png": {

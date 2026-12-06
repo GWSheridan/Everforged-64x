@@ -3796,6 +3796,74 @@ def main():
     for name, commands in phase_3_soul_hearth.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    campfire_gallery = [
+        "fill -13 201 6494 13 201 6521 minecraft:smooth_stone",
+        "fill -12 202 6513 12 209 6513 minecraft:polished_deepslate",
+        "setblock -8 202 6507 minecraft:netherrack",
+        "setblock -8 203 6507 minecraft:fire",
+    ]
+    for index, facing in enumerate(("north", "east", "south", "west")):
+        x = -3 + 4 * index
+        campfire_gallery.extend([
+            f"setblock {x} 205 6507 minecraft:campfire[facing={facing},lit=true]",
+            f"setblock {x} 203 6507 minecraft:campfire[facing={facing},lit=false]",
+        ])
+    phase_3_campfire = {
+        "phase_3_campfire_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 6507",
+        ],
+        "phase_3_campfire_gallery": [
+            *campfire_gallery,
+            "tp @s 0 203.4 6496.5 0 5",
+        ],
+        "phase_3_campfire_below": [
+            "tp @s -5.25 201.45 6501.1 facing 0.5 202.2 6507.5",
+        ],
+        "phase_3_campfire_joins_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 6681",
+        ],
+        "phase_3_campfire_joins": [
+            "fill -14 201 6670 14 201 6693 minecraft:smooth_stone",
+            "fill -7 202 6678 -3 202 6682 minecraft:netherrack",
+            "fill -7 203 6678 -3 203 6682 minecraft:fire",
+            "fill -7 203 6685 -3 206 6685 minecraft:stripped_oak_wood",
+            "fill -7 204 6684 -3 204 6684 minecraft:fire[south=true]",
+            "fill 0 202 6678 5 202 6682 minecraft:reinforced_deepslate",
+            "fill 0 203 6679 2 203 6680 minecraft:campfire[facing=north,lit=true]",
+            "fill 3 203 6679 5 203 6680 minecraft:campfire[facing=west,lit=false]",
+            "tp @s 4.8 208.1 6670.65 facing -0.45 202.9 6681",
+        ],
+        "phase_3_campfire_animation_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 6868",
+        ],
+        "phase_3_campfire_animation": [
+            "fill -5 201 6861 5 201 6872 minecraft:reinforced_deepslate",
+            "fill -5 202 6871 5 207 6871 minecraft:reinforced_deepslate",
+            "setblock -2 202 6868 minecraft:netherrack",
+            "setblock -2 203 6868 minecraft:fire",
+            "setblock 1 202 6868 minecraft:reinforced_deepslate",
+            "setblock 1 203 6868 minecraft:campfire[facing=north,lit=true]",
+            "tp @s 0 202.95 6864.8 0 8",
+        ],
+        "phase_3_campfire_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 7020",
+        ],
+        "phase_3_campfire_use": [
+            "fill -13 201 7011 13 209 7030 minecraft:reinforced_deepslate hollow",
+            "setblock -8 202 7020 minecraft:netherrack",
+            "setblock -4 204 7020 minecraft:oak_log",
+            "setblock 2 202 7020 minecraft:reinforced_deepslate",
+            "tp @s -7.5 202 7017.35 0 13",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_campfire.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

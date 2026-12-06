@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.52.0-dev
+
+- Added animated regular fire with matching bases where neighbouring flames meet.
+- Added a campfire item, solid oak log faces and animated flames and embers.
+- Added a showcase for ground fire, fire against wood, and lit and unlit campfire faces.
+
 ## 0.51.0-dev
 
 - Added connected soul fire with two offset flame loops.
