@@ -4029,6 +4029,81 @@ def main():
     for name, commands in phase_3_pumpkins.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    light_blocks = ("sea_lantern", "ochre_froglight", "verdant_froglight", "pearlescent_froglight")
+    light_axes = ("y", "x", "z")
+    aquatic_gallery = ["fill -14 201 8137 14 201 8162 minecraft:smooth_stone"]
+    aquatic_joins = ["fill -13 201 8171 13 201 8196 minecraft:smooth_stone"]
+    aquatic_water = [
+        "fill -12 201 8311 12 209 8331 minecraft:reinforced_deepslate hollow",
+        "fill -9 202 8318 9 205 8325 minecraft:glass hollow",
+        "fill -8 203 8319 8 204 8324 minecraft:water",
+    ]
+    for column, block in enumerate(light_blocks):
+        x = -9 + 6 * column
+        start = -10 + 5 * column
+        end = start + 4
+        for row, axis in enumerate(light_axes):
+            state = block if column == 0 else f"{block}[axis={axis}]"
+            y = 203 + 2 * row
+            floor_z = 8180 + 2 * row
+            aquatic_gallery.append(f"setblock {x} {y} 8150 minecraft:{state}")
+            wall_y = 202 + 2 * row
+            aquatic_joins.extend([
+                f"fill {start} 202 {floor_z} {end} 202 {floor_z + 1} minecraft:{state}",
+                f"fill {start} {wall_y} 8190 {end} {wall_y + 1} 8190 minecraft:{state}",
+            ])
+        water_x = -6 + 4 * column
+        aquatic_water.append(f"setblock {water_x} 203 8322 minecraft:reinforced_deepslate")
+    phase_3_aquatic_lights = {
+        "phase_3_aquatic_lights_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 8150",
+        ],
+        "phase_3_aquatic_lights_gallery": [
+            *aquatic_gallery,
+            "tp @s 0.45 203.4 8139.2 0 -1",
+        ],
+        "phase_3_aquatic_lights_above": [
+            "tp @s 0 209.1 8140.0 0 24",
+        ],
+        "phase_3_aquatic_lights_below": [
+            "tp @s 0 200.85 8140.2 0 -20",
+        ],
+        "phase_3_aquatic_lights_back": [
+            "tp @s 0 203.5 8160.75 180 0",
+        ],
+        "phase_3_aquatic_lights_joins": [
+            *aquatic_joins,
+            "tp @s 3.3 207.2 8172.75 10 22",
+        ],
+        "phase_3_aquatic_lights_animation": [
+            "fill -6 201 8210 6 201 8222 minecraft:reinforced_deepslate",
+            "fill -6 202 8216 6 207 8216 minecraft:reinforced_deepslate",
+            "setblock 0 204 8215 minecraft:sea_lantern",
+            "setblock 1 204 8215 minecraft:sea_lantern",
+            "tp @s 0.78 203.22 8211.45 0 5",
+        ],
+        "phase_3_aquatic_lights_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 8280",
+        ],
+        "phase_3_aquatic_lights_use": [
+            "fill -15 201 8270 15 209 8293 minecraft:reinforced_deepslate hollow",
+            "setblock -12 202 8280 minecraft:reinforced_deepslate",
+            "setblock -5 202 8280 minecraft:reinforced_deepslate",
+            "setblock 3 203 8280 minecraft:reinforced_deepslate",
+            "setblock 9 203 8281 minecraft:reinforced_deepslate",
+            "tp @s -11.5 202 8277.35 0 13",
+            "gamemode creative @s",
+        ],
+        "phase_3_aquatic_lights_water": [
+            *aquatic_water,
+            "tp @s 0.5 202 8314.65 0 2",
+        ],
+    }
+    for name, commands in phase_3_aquatic_lights.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.55.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all pumpkin faces, the four carved pumpkin and jack-o'-lantern orientations, and adjoining floor and wall blocks. Survival tests verified carving from two sides, four seeds, harvesting, the jack-o'-lantern recipe and light level 15 after placement. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.56.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for sea lantern and froglight faces, floor and wall joins, all three froglight axes and the five-frame sea lantern loop. Survival placement confirmed light level 15 for all four blocks in air and underwater, and level 14 in the adjacent water. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

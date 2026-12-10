@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.56.0-dev
+
+- Added sea lanterns with a five-frame glow and stable edges throughout the loop.
+- Refreshed the side and end faces of ochre, verdant and pearlescent froglights, with matching joins on all three axes.
+- Added a lighting gallery with floor and wall joins, an animation close-up and dry and submerged Survival placement bays.
+
 ## 0.55.0-dev
 
 - Added matching pumpkin rind, crown and blossom end textures for plain pumpkins, carved pumpkins and jack-o'-lanterns.

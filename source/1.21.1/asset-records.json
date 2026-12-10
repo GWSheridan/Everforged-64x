@@ -4116,26 +4116,26 @@
   },
   "assets/minecraft/textures/block/ochre_froglight_side.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.56.0-dev, Fancy graphics. Reviewed opaque faces, rotated froglight ends and adjoining floor and wall blocks. Survival placement verified light level 15 in air and underwater, and level 14 in the neighboring water.",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": true,
-    "sha256": "d9bcf20d9ccd33781be895214cdd12301a912c1b39e38b83cf0a403739471733",
-    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
-    "source_sha256": "f312ce1b819a1267bd565e0136d80830669b2c849b989164126d35121f7d37cf",
+    "sha256": "08e402c11392779562263eab57c9bf07eab5958e688eef8abb9adf6a9114b580",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (longitudinal froglight grain)",
+    "source_sha256": "89e1066a12f6eb5c7de98216f83c90af7113270ed010dcc9f41777fb3fc5f22f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/ochre_froglight_top.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.56.0-dev, Fancy graphics. Reviewed opaque faces, rotated froglight ends and adjoining floor and wall blocks. Survival placement verified light level 15 in air and underwater, and level 14 in the neighboring water.",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": true,
-    "sha256": "bfdfdc5c12bf49b14bfa561a16f8aad115a7b0a54551e850c3f1b4d6e6bf8586",
-    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
-    "source_sha256": "96f8f2f49336d087bae9548bfc3137124c226aec1bc7ae26dacdb959439f890e",
+    "sha256": "dc44b326fa0b2ee53c02ef558f23d41babfff21d8b96cbfdf9b98885959b073b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (froglight end grain)",
+    "source_sha256": "3ccb57155e05d13fa3835f2ad327c3f518fbc5381f59c89c46a05cfa43e1918d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/orange_candle.png": {
@@ -4320,26 +4320,26 @@
   },
   "assets/minecraft/textures/block/pearlescent_froglight_side.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.56.0-dev, Fancy graphics. Reviewed opaque faces, rotated froglight ends and adjoining floor and wall blocks. Survival placement verified light level 15 in air and underwater, and level 14 in the neighboring water.",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": true,
-    "sha256": "faf30574946aba9fe08d0691fbca6a88cbc2a91e6817584cf04ddeb7a6e5b5d7",
-    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
-    "source_sha256": "f57e2cbb046156e2d0cd35d9f600f003567e35fd61f491ca80d8c88e8586af1a",
+    "sha256": "954cfb555975a675a93f384a1530d9362a36ae24f01884e4f024777173b1a64f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (longitudinal froglight grain)",
+    "source_sha256": "940e89f0f0aa73fce28357852a32731d76639b8afd31392830840f1eeffd69b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/pearlescent_froglight_top.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.56.0-dev, Fancy graphics. Reviewed opaque faces, rotated froglight ends and adjoining floor and wall blocks. Survival placement verified light level 15 in air and underwater, and level 14 in the neighboring water.",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": true,
-    "sha256": "af1612fc003006e585ae0c9016628ada438191e2d4cbe5e8bb94f37ddac2076c",
-    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
-    "source_sha256": "3b73205cd4d03b94ad5bc57691d0e9d27f8154a35b2c5b51d2e30373eb6f7520",
+    "sha256": "9a21d93824b56503fb3a7b557183066a9b9d35fab1c7ef2d1d972c608f0b6315",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (froglight end grain)",
+    "source_sha256": "af1b57cd02c78d95ef4ec14a8e687123a7dc6d36740c2dc68a7c5ab786b9dde8",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/pink_candle.png": {
@@ -5455,6 +5455,22 @@
     "sha256": "e58e5714694755fa1d592f77a785dcd764a01aa28f800994d2db0bd13dde3785",
     "source": "Original OpenAI ImageGen Phase 3 artwork (surface sculk vein decal), fitted to Minecraft 1.21.1",
     "source_sha256": "98b0559a68750081a7cd8e350d564eb2809d6cbcd9077c696d5a5f32114d3fed",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/sea_lantern.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.56.0-dev, Fancy graphics. Reviewed opaque faces, rotated froglight ends and adjoining floor and wall blocks. Survival placement verified light level 15 in air and underwater, and level 14 in the neighboring water. Captured all five sea lantern frames and the loop on adjoining blocks.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "569ed3ef0fd399eab65a2921aaa1160fc73e29db9bd0b6827dba67874181a1a0",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (sea crystal with a five-frame glow)",
+    "source_sha256": "3700fb465eef02439fe3bbda41a2172792539aef79393c796de41a71c73bcffc",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/short_grass.png": {
@@ -6732,26 +6748,26 @@
   },
   "assets/minecraft/textures/block/verdant_froglight_side.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.56.0-dev, Fancy graphics. Reviewed opaque faces, rotated froglight ends and adjoining floor and wall blocks. Survival placement verified light level 15 in air and underwater, and level 14 in the neighboring water.",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": true,
-    "sha256": "6c6f3f66df4b19030611ca7ac040cb145bf408ee1e37028d0ee4c173b9bd00d2",
-    "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
-    "source_sha256": "d1acdbfbff172e48b2762a1de3af46258d2257de8a4939d56be99bda8196daa2",
+    "sha256": "0610d307cfba5b7292ad1db809f45488314c93b1cc19214c387fa9a8ce51c6bf",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (longitudinal froglight grain)",
+    "source_sha256": "91631f12549af7318091d6455430ffe7a645dd8ad1dd1d8a7d2dc191f3157959",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/verdant_froglight_top.png": {
     "automated_validation": "passed",
-    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.7.0-dev, native Fancy graphics swamp pool, solid faces, layered canopy, propagule stages and adjoining surfaces",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.56.0-dev, Fancy graphics. Reviewed opaque faces, rotated froglight ends and adjoining floor and wall blocks. Survival placement verified light level 15 in air and underwater, and level 14 in the neighboring water.",
     "in_game_verified_editions": [
       "standard"
     ],
     "seamless": true,
-    "sha256": "5a7002b3ceb73fab63c4700821ec429b582f3ea18e6ec37fd23fc284cc52bab3",
-    "source": "Original OpenAI ImageGen verdant froglight end face with even grain and seamless 64px finishing",
-    "source_sha256": "4e081873c556339e7795392127814f58c6fd6b768bb17af314bd71c31f6a64d1",
+    "sha256": "66db18361272a11846303260ddef49acf6b948233cd3701763d32826ac798a01",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (froglight end grain)",
+    "source_sha256": "ed54bffd91d8b92ae23243059df505d60a9c10f6b21f49f63fd518b1de9a1a84",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/vine.png": {
