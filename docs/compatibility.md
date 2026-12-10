@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.52.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for regular fire joins on the ground and against wood, flame animation, and solid campfire faces in all four directions in both states. Survival tests confirmed ignition on netherrack and against oak, light level 15, campfire placement, extinguishing, relighting, and cooking steak. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.53.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for lantern caps, amber window animation, both torch mounts and chain joins on all three axes. Survival placement confirmed light level 15 for upright and hanging lanterns, 14 for standing and wall torches, and chain placement in all three orientations. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

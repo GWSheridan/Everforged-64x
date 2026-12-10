@@ -1158,6 +1158,18 @@
     "source_sha256": "432da90ec5a5ac830e3257e60e72843cdc950c577c54b478d8b108a687dc966d",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/chain.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.53.0-dev, Fancy graphics. Reviewed upright and hanging lanterns, window flicker, standing and wall torches, and chain joins on all three axes. Survival placement verified both lanterns at light level 15, both torch mounts at light level 14 and all three chain orientations.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f8fd70b3bffa672d73e9e45b2457539361bdda43ebfc34e6de74d77dc7a6f59f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft 1.21.1 (wrought-iron links with periodic endpoints)",
+    "source_sha256": "67e574435d0dc203bcf0ee5ff7e5110897ec23c5f4a5ad77d096df88f7e42096",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/cherry_leaves.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
@@ -3042,6 +3054,22 @@
     "sha256": "bfce6f23f27eaf9ca9729efdab18bd6ef9cfa1646ab83083c4749de1558e029a",
     "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
     "source_sha256": "6df434ab2f22f11a4b35a875b3d853035bff43b67dc010f938c6879cf1830286",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lantern.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.53.0-dev, Fancy graphics. Reviewed upright and hanging lanterns, window flicker, standing and wall torches, and chain joins on all three axes. Survival placement verified both lanterns at light level 15, both torch mounts at light level 14 and all three chain orientations.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "bb0144ec2d6da9b60edad2d4439add47e89d839421723f62ebd7033e9f3f083a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft 1.21.1 (amber lantern faces and forged caps, with native flicker)",
+    "source_sha256": "36b4d7ef71b20463ece8d92903a8b44237f1242cf6c9c4c9e9048a025e55f27a",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/lapis_ore.png": {
@@ -5850,6 +5878,18 @@
     "source_sha256": "d8b19ad4322fbd8b46cf4f0330d678f47cba9b927c628f841b4e0274240565e6",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/torch.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.53.0-dev, Fancy graphics. Reviewed upright and hanging lanterns, window flicker, standing and wall torches, and chain joins on all three axes. Survival placement verified both lanterns at light level 15, both torch mounts at light level 14 and all three chain orientations.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "acdbe8776e0a9dee54ac8e8494b1b49c982ae18925608ee722a88f810ceae0dc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft 1.21.1 (torch shaft, glowing tip and native cap UVs)",
+    "source_sha256": "a2dd3d2ea83dc6771fc578ed93328f502e2e1849795d74ee614dee4ffeca7ad9",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/trial_spawner_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.45.0-dev, Fancy graphics. Reviewed all six states of both trial spawner variants, including tops, underside openings and touching blocks. In the one-silverfish Survival encounters, both spawners activated, spawned and tracked the mob through defeat, ejected their own key, and entered cooldown. Bad Omen converted the second fixture during gameplay.",
@@ -7151,6 +7191,18 @@
     "sha256": "88627e0b3403924ca955dd6cb7387bbee8f316aea6ee83d47086525e23e66eca",
     "source": "Original OpenAI ImageGen Phase 3 artwork (cauldron_item)",
     "source_sha256": "711790aed11724bb07cf30a45fbabcddf408761a27fe6cf0dfd6554d12c82570",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/chain.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.53.0-dev, Fancy graphics. Reviewed upright and hanging lanterns, window flicker, standing and wall torches, and chain joins on all three axes. Survival placement verified both lanterns at light level 15, both torch mounts at light level 14 and all three chain orientations.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e70f94e72f7b131f9c70ac89122f13fcd14115ab71e96e60d1221615851ff49c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft 1.21.1 (wrought-iron chain held and inventory sprite)",
+    "source_sha256": "8a5d741144dc88b28307763490d5fd7354e6d1872ddf87076b1d3717017f722b",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/chorus_fruit.png": {
@@ -8461,6 +8513,18 @@
     "source_sha256": "e425c7f80d01a86353002186c8c679550673d4be4832e0333cd31085789065ff",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/lantern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.53.0-dev, Fancy graphics. Reviewed upright and hanging lanterns, window flicker, standing and wall torches, and chain joins on all three axes. Survival placement verified both lanterns at light level 15, both torch mounts at light level 14 and all three chain orientations.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2914eb439100d55c2cb377fabbbc68bc1b677f9c414abc12f4c5dad5f4821233",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft 1.21.1 (amber lantern held and inventory sprite)",
+    "source_sha256": "0e0d6fa343b0986b53dc5f090c952c1f769c29644287501b8a4b4df3177f3f97",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/mace.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.46.0-dev, Fancy graphics. Checked the item models and all Heavy Core faces. Standard Survival placed a Heavy Core, crafted four wind charges from a Breeze Rod, and crafted the Mace from a Breeze Rod and Heavy Core. A thrown Wind Charge activated a wooden button, and a falling Mace strike defeated the test husk.",
@@ -9571,6 +9635,18 @@
     "sha256": "c38a758aaf603cbbfb69846fb2b42f6b7f34501d31549889b8d2d01ec6045457",
     "source": "Original OpenAI ImageGen Phase 3 artwork (scope), prepared for native Minecraft 1.21.1",
     "source_sha256": "824e4150b0c8380adaac1ec09c95e9f5f95ce12a721b0311d52e8fa0394ed98a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/particle/flame.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.53.0-dev, Fancy graphics. Reviewed upright and hanging lanterns, window flicker, standing and wall torches, and chain joins on all three axes. Survival placement verified both lanterns at light level 15, both torch mounts at light level 14 and all three chain orientations.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "61aea19f6f6463e369157d6df5bfcfe4373081b6880fa71942d0c993492c5911",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft 1.21.1 (warm flame particle)",
+    "source_sha256": "3ea5d861ba9cb01e3f9290f6954e2c2c0784363d687c71b0d35b20175b9543d1",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/particle/note.png": {

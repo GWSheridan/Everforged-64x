@@ -3864,6 +3864,64 @@ def main():
     for name, commands in phase_3_campfire.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    phase_3_warm_lights = {
+        "phase_3_warm_lights_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 7250",
+        ],
+        "phase_3_warm_lights_gallery": [
+            "fill -14 201 7238 14 201 7261 minecraft:smooth_stone",
+            "fill -12 202 7256 12 210 7256 minecraft:polished_deepslate",
+            "setblock -8 203 7250 minecraft:reinforced_deepslate",
+            "setblock -8 204 7250 minecraft:lantern[hanging=false]",
+            "setblock -3 209 7250 minecraft:reinforced_deepslate",
+            "fill -3 206 7250 -3 208 7250 minecraft:chain[axis=y]",
+            "setblock -3 205 7250 minecraft:lantern[hanging=true]",
+            "setblock 2 203 7250 minecraft:reinforced_deepslate",
+            "setblock 2 204 7250 minecraft:torch",
+            "setblock 7 204 7251 minecraft:reinforced_deepslate",
+            "setblock 7 204 7250 minecraft:wall_torch[facing=north]",
+            "tp @s -0.15 203.8 7238.55 0 0",
+        ],
+        "phase_3_warm_lights_above": [
+            "tp @s 0 208.0 7241.1 0 24",
+        ],
+        "phase_3_warm_lights_below": [
+            "tp @s 0 201.65 7241.1 0 -12",
+        ],
+        "phase_3_warm_lights_joins": [
+            "fill -10 201 7279 10 201 7299 minecraft:smooth_stone",
+            "fill -8 202 7296 8 208 7296 minecraft:polished_deepslate",
+            "setblock -4 209 7290 minecraft:reinforced_deepslate",
+            "fill -4 204 7290 -4 208 7290 minecraft:chain[axis=y]",
+            "setblock -4 203 7290 minecraft:lantern[hanging=true]",
+            "fill -1 205 7290 4 205 7290 minecraft:chain[axis=x]",
+            "fill 6 204 7289 6 204 7294 minecraft:chain[axis=z]",
+            "tp @s 0.6 205.8 7279.5 3 13",
+        ],
+        "phase_3_warm_lights_animation": [
+            "tp @s -2.98 201.93 7288.15 12.5 5",
+        ],
+        "phase_3_warm_lights_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 7380",
+        ],
+        "phase_3_warm_lights_use": [
+            "fill -14 201 7370 14 209 7392 minecraft:reinforced_deepslate hollow",
+            "setblock -9 202 7380 minecraft:reinforced_deepslate",
+            "setblock -3 204 7380 minecraft:reinforced_deepslate",
+            "setblock 3 202 7380 minecraft:reinforced_deepslate",
+            "setblock 9 203 7380 minecraft:reinforced_deepslate",
+            "setblock 11 202 7380 minecraft:reinforced_deepslate",
+            "setblock 10 203 7384 minecraft:reinforced_deepslate",
+            "setblock 10 203 7388 minecraft:reinforced_deepslate",
+            "tp @s -8.5 202 7377.35 0 13",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_warm_lights.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

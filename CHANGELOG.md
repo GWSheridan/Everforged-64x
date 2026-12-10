@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.53.0-dev
+
+- Added warm animated lanterns with solid iron caps, amber windows, hanging links and a matching item sprite.
+- Added upright and wall torch artwork with a matching flame particle.
+- Added wrought-iron chain links with matching ends on all three axes and a closed inventory and held model.
+- Added a gallery and Survival placement tests for chains and both lantern and torch mounts.
+
 ## 0.52.0-dev
 
 - Added animated regular fire with matching bases where neighbouring flames meet.

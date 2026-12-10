@@ -18,7 +18,7 @@ ROOT_MODELS = (
     "bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick", "brush",
     "trial_key", "ominous_trial_key", "breeze_rod", "wind_charge", "mace",
     "bolt_armor_trim_smithing_template", "flow_armor_trim_smithing_template", "ominous_bottle",
-    "soul_lantern", "soul_torch", "campfire", "soul_campfire",
+    "lantern", "torch", "chain", "soul_lantern", "soul_torch", "campfire", "soul_campfire",
 )
 
 
