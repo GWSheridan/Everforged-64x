@@ -9,7 +9,7 @@ from zipfile import ZipFile
 
 from PIL import Image
 
-from packlib import ROOT, target_config
+from packlib import CANDLE_ITEMS, ROOT, target_config
 
 VERSION = "1.21.1"
 ASSETS = ROOT / "source" / VERSION / "shared" / "assets" / "minecraft"
@@ -19,6 +19,7 @@ ROOT_MODELS = (
     "trial_key", "ominous_trial_key", "breeze_rod", "wind_charge", "mace",
     "bolt_armor_trim_smithing_template", "flow_armor_trim_smithing_template", "ominous_bottle",
     "lantern", "torch", "chain", "soul_lantern", "soul_torch", "campfire", "soul_campfire",
+    "cake", *CANDLE_ITEMS,
 )
 
 

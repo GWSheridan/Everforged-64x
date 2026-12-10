@@ -766,6 +766,30 @@
     "source_sha256": "3f4ce3dbdf2d2c8314a39415887fa53d842b4bf842c181568d614cf9f7760511",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/black_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d3eea62a0f1770c9ef040cfb86a25e4ec2e5bc31179f8339011136817e1e3338",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/black_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c2e165ab92a4c06e012bb20b8bf09d535061297cb76d67fae0f58f149efec0fc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/blackstone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
@@ -848,6 +872,30 @@
     "source_sha256": "05781957f74c5f8f039bd5c8402c47aa9da6deae08e4223aa7065d7d328bb5cb",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/blue_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b38c472028eb78096a8ca7dc7b7ca095198d554e7285f8ce178ee527464dfa0e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/blue_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e5d145f2b8df46db56c51b08a8b834c5b087a862ee0792dbec8e162a6ff7981c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/bookshelf.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
@@ -897,6 +945,30 @@
     "source_sha256": "98ef7eb7b9bd3a21939bd0649e99cb4ead152d42e20b1d2d93bd6e159b2759ae",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/brown_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8e4609840cded41198e0abf97575f06b2f048858636abe074ed87b7d2b91aaea",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/brown_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "87de6fe7403d6f2d727f0c7f38a4726675e8c6719f6766c24ae6a78f4204fef9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/brown_mushroom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
@@ -931,6 +1003,54 @@
     "sha256": "da0040cb9ba5b987ff1ed678c3109e76d84697d0ce3d669aea041d7666706831",
     "source": "Original OpenAI ImageGen Phase 3 artwork (budding, growth), prepared for native Minecraft 1.21.1",
     "source_sha256": "0c6ee4e0d1f267be4035a52d5629b4618da1b2a9d2e3751de591a4c1e1966e09",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cake_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "41c23ebe1d05fb82f3824baff37c93606920e63e6f931eb0591f21f5acce400e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (berry cake)",
+    "source_sha256": "91c67b6f76dd5c0048f73159fd66a3a6b2d1bfe074a7199a24e7cbe9f8dd4818",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cake_inner.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a04f0e79f9164353545945613a51805deb7c7dfea9a5d04d0966846520e3afb8",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (berry cake)",
+    "source_sha256": "91c67b6f76dd5c0048f73159fd66a3a6b2d1bfe074a7199a24e7cbe9f8dd4818",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cake_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b424b899f2d4455def7df72a556a05e97b937933088e3c3a8a6ad31170ce26d8",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (berry cake)",
+    "source_sha256": "371386f6fd9720af3a0ce0d7c059425496335fcd3ed9467e6a5bcba12862d71f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cake_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9189de8e586d9f4318a113283455311c2e57b94a5d9d8ee473543050fb3dbf74",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (berry cake)",
+    "source_sha256": "177f53cf9124c63d65b09253c116fb1b52e91bda775fa051a8d966fdcfd87789",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/calcite.png": {
@@ -1011,6 +1131,30 @@
     "sha256": "1d5996fabe9ea491e9b4505ed1c3c66aee21fbe3f6e0e6a1a6bb875ffb39c0d8",
     "source": "Original OpenAI ImageGen ember artwork animated over the matching bark and log-end atlas",
     "source_sha256": "8e4ca3d6190d543c938ff5a3852b09d5bf3155b0d78106f18ec4f1fa853bf42c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d33066848653443c4ceaca3d3e26d0d19592aa4c316d042e2c7b3adbc69a3bf4",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (beeswax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "51b1b15f90b5f180252ed72a31f7d232031b57948e2ec1ce6a4b8da1c4841f1d",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched beeswax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/cartography_table_side1.png": {
@@ -2061,6 +2205,30 @@
     "source_sha256": "185808ec02d97a0884687fa5698daff3a932470f0c6f4681f4f3b593bd20569b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/cyan_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "94fb9a92df47e20eb748514003c2e9ee99ef0e2efe1f8a5f0d798d9dff2318c5",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/cyan_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "913aed931e91606f25439ba4edcb291fd7c32e7585cc272b7c6d14902a91b9b4",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/dark_oak_leaves.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
@@ -2864,6 +3032,54 @@
     "source": "OpenAI ImageGen original for gravel",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/gray_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4d180eb05f35a18929a4881895f48e3cc223901bb43a79f5c08ce3fb58e9e12b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/gray_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c5c95805e7fe2c01df67f5a5689ad3ce2ee625a272f8228401349dfec709ad4f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/green_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "dbd99e89e9e5e038bb78a44a41dbc216f363c4a6b964633ef7a42f7cacc94ca3",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/green_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b973c5877a8690046f9a6ffcb4d182ced1e9b374ef46c3295a3afbc6ea4d4b92",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/grindstone_pivot.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.23.0-dev, Fancy review of the clean smithing-table edges on a stacked wall, opaque undersides, all twelve grindstone mounts and four stonecutter facings, open blade silhouette and moving animation frames, and actual player recipe transfers for netherite boots, a disenchanted pickaxe and two smooth stone slabs",
@@ -3143,6 +3359,54 @@
     "source_sha256": "86143999e1828da42274fb60651123f83bba5bd884a56617a095e66a64f962af",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/light_blue_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "37adfcc7fe0dad1c69de782d0929c2f9e87b7ccc6b05ff755a9f6090648a89bc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/light_blue_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "9997e6f26d999c0510634a6b1aef2c1505afc52a8f0f48bd5d02c5cb0f423a73",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/light_gray_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7ce715f5e6a48c2020fbe3e681404ea14c4ac78cf0a6dbdb5af4819ef7c3c338",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/light_gray_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "31834cac030880d3f14203337ed62d87908799af1233c7a8080de66e906fe991",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/lightning_rod.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.16.0-dev, Fancy review of all bulb states and exposed faces, two redstone latch cycles across four finishes, native light levels 15/12/8/4, six rod mounts, and a lightning strike that latched the linked bulb",
@@ -3189,6 +3453,30 @@
     "sha256": "bb9639e9462bfc64044f47c69f12ad8df2333f85f49abb19743972183206d3f5",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "350e37e93905b8ce17e2c33d66f3d66824e3aab9d27fd33eb4699077469890c8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lime_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "121b0a7e9088579a13bc5b66ec8c92711dfaff4da26494d57dd5daa2ada72ff0",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lime_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "3652f866933c6f17b4ebc043d32052be49f642a1e5ad422973e0cdcfa7796075",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/loom_bottom.png": {
@@ -3238,6 +3526,30 @@
     "sha256": "9ff239816e9ce02716536d2ed8a33abf7ba4ef35a8d49e304059607d04b4dd7c",
     "source": "Original OpenAI ImageGen Phase 3 artwork (loom_top)",
     "source_sha256": "ada8b72b047a9c1843c2196468ec269e2f31c97cfa68adc5a93b28cba5392234",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/magenta_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4fc9881510efc4ed69aff7e466e16f29f683f2c4bf2b66d8f1614b0ddbbbac8e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/magenta_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6bf782880e8bb37505f836b09a7c471c3e2ec685ee5f2286535240c4b22ae74a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/magma.png": {
@@ -3790,6 +4102,30 @@
     "source_sha256": "96f8f2f49336d087bae9548bfc3137124c226aec1bc7ae26dacdb959439f890e",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/orange_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "20dbecade79a2e65089e831630c433b8b4ee4c782458da2e96acc6c4e42f2d22",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/orange_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cf861603ce7cc9a82e266eef9ebfdfed332da4a83e1a98e10d56765d964ff15a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/oxeye_daisy.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -3968,6 +4304,30 @@
     "sha256": "af1612fc003006e585ae0c9016628ada438191e2d4cbe5e8bb94f37ddac2076c",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "3b73205cd4d03b94ad5bc57691d0e9d27f8154a35b2c5b51d2e30373eb6f7520",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pink_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7f03afd33d644fa9c4790c7c690e8c54d96d7fc4ae25bbf5b1a4f0dcae965ecc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pink_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "adb6238e851a8c543701e1b04b9279879d3a5d56379c9f71dcf6ed69669a60a7",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/pink_petals.png": {
@@ -4367,6 +4727,30 @@
     "source_sha256": "cf7e169b3e75edb28b8e5a21abb325df0606a8c7c0611d063b7b33d7630e07c5",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/purple_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "96eed1a74336902c2f3adb7b213d18236ebef1d911a19dfa114a0dbf710635bd",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/purple_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b2fe17a370c183454bd3b5e56f33ee210bd181cf83481d4fb5eb7320e620a823",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/purpur_block.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
@@ -4473,6 +4857,30 @@
     "sha256": "d4396339f4e7bb38c2e72808b32682fbd193453b8ef84e8902f75b35e8e10188",
     "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
     "source_sha256": "35e6f33c852b3edce48fd34c6c1c930e184b4253508dc4f74c65f750cabd888b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/red_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f890913800cfc76bc4e025f289731d88a935d5e1097736da05bf91cbf13d2536",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/red_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f248ace957b6f3d4421ad4b0cf23d8a4aeb641423f0bcf06997cd30f52bc4bc0",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/red_mushroom.png": {
@@ -6562,6 +6970,30 @@
     "source_sha256": "3cc66b36223a0255a1953bdfdc7b03dcb7c29ffd8fc0657e20c883121d39a1ae",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/white_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "44beb102e4a15430cb64ba11a488783596dec9018949587f628247e42fd2e6eb",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/white_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a35e9cf6d0ecf4f02c0381aa339aa46f657a73e5e05821d7893faf10a888c911",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/white_terracotta.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
@@ -6572,6 +7004,30 @@
     "sha256": "cab6e8827c07f96686229e715bf686f9dbe0f054698438ebd59c4f60ffe760c8",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "83b7cd8a25c7d36028fd8be48069e92d51884bb1b31997a6f9278f07aa46782f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/yellow_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1d8b9b13619a1f5ecb77c4ad6a9b5f400b9087fc8e0e6fea8750c76a70d0d2b1",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dyed wax body and wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/yellow_candle_lit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "6642f4f90348d61cfb1c054f9dd4e29e440df3348bd4b7dc1cd4e9b517be1e84",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
+    "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/decorated_pot/angler_pottery_pattern.png": {
@@ -7025,6 +7481,18 @@
     "source_sha256": "c3fc6d2d2fe56747a77096e357503179abea8ad0816352b4e6235010a67a1136",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/black_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e75fcc70b2f5cc3b6290096211a9f6caaadd7354a26e5fef6bdac040f632cd7d",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/blade_pottery_sherd.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.42.0-dev, Fancy graphics. Excavated all seven sherds from both seeded vanilla ocean ruins loot tables. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -7035,6 +7503,18 @@
     "sha256": "6306c4dee33694719377bf90add90a368845f219d46f6abdbc9d2b19d51e8ba4",
     "source": "Original OpenAI ImageGen Phase 3 artwork (blade motif on ImageGen salt-worn ocean sherd clay), fitted for Minecraft 1.21.1",
     "source_sha256": "a60fb217531bdee68ea7a019c61993ced9a25d0c101a34bf47219f89aa98de27",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/blue_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8053e7b2be1fd23fad056b1852d2023402b8b860f3c4946d496a5c9f2839c512",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/bolt_armor_trim_smithing_template.png": {
@@ -7133,6 +7613,18 @@
     "source_sha256": "7733706393ac62d2fa0f0865444b8533c7baea811ff088bd7f3a121585f305db",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/brown_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "08a9a5c432288fbfd3cb2c36dfcc0d793a1ebe257452b7ab61df177fa91da1f4",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/brush.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.38.0-dev, Fancy graphics. Reviewed sediment joins and all dusted states. Crafted the brush in Survival, excavated both seeded sherds, and verified two points of wear and both sediment resets.",
@@ -7157,6 +7649,18 @@
     "source_sha256": "7c6c9c5e5a81feae9532333e8ef486ebe0ecbc042942e941950ed7a34e92fa3a",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/cake.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "af181cd358113a6ec38daddfd74ea660e107f4dd26dfbc2dd5d53df83d362e91",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (berry cake)",
+    "source_sha256": "ee7fb94daa4162272e9d9b6cd07bbc21ada509ee19341c19f9f3d4cdeaf1e92d",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/campfire.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.52.0-dev, Fancy graphics. Regular fire flame loops and adjoining bases on the ground and against oak, and all four campfire rotations with solid log faces. Survival verified ignition on netherrack and against oak, campfire placement, extinguishing, relighting and cooking.",
@@ -7167,6 +7671,18 @@
     "sha256": "7310890eb67a4f7cacafa4e8a0668411dfb4f1606dbdee67c55162540ee344f1",
     "source": "Original OpenAI ImageGen sprite fitted to a closed 64px item model",
     "source_sha256": "c69e3eaf52e5d750df1ef1db94f6df5c011dc1dc0a480809385bf89c21fa4add",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d6639428e51d0eea167f87d10471bde26b57c0abc84ba90be1dd7a512e413481",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/carrot_on_a_stick.png": {
@@ -8120,6 +8636,18 @@
     "source_sha256": "2d4cafcb354dcb98e8210cad02864b12983147bb53c9ea32a588e1b2db865e23",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/cyan_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "41a613e306d60f2cdbefd2bf49b2eb4667437ef564fa98abc7886361a7ef6eac",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/danger_pottery_sherd.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -8386,6 +8914,30 @@
     "source_sha256": "05b156201dc9a74f52a4e6ed39134bee1a53bccedd0333d435c0920381b2f052",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/gray_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cfaf4daf6c6b5df48cbfc513d5d54b9657f24b1d4f8c8638f4748914f8566c5b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/green_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "197455f65700e2f827bbfafae9c946e40c64cfa59255f788634cf99126b03da1",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/guster_pottery_sherd.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.39.0-dev, Fancy graphics. Crafted and placed a pot with four different sherds, inspected its full surface and stored an ingot.",
@@ -8525,6 +9077,42 @@
     "source_sha256": "0e0d6fa343b0986b53dc5f090c952c1f769c29644287501b8a4b4df3177f3f97",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/light_blue_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e2cfebffe4462255ec6e461fe2c3f1188a86a252a2950ac30255583e0c9bfaec",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_gray_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "b2aec3adbad4e5aa863f68e9897ed1a641a2278bd13e07635f18d5b6d4a7f7f9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/lime_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e7baa1bae7bb48384191a08eee58ad64f3856d5d4c8bc8659519f0d53fcd9640",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/mace.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.46.0-dev, Fancy graphics. Checked the item models and all Heavy Core faces. Standard Survival placed a Heavy Core, crafted four wind charges from a Breeze Rod, and crafted the Mace from a Breeze Rod and Heavy Core. A thrown Wind Charge activated a wooden button, and a falling Mace strike defeated the test husk.",
@@ -8535,6 +9123,18 @@
     "sha256": "e0612fa2cdb01889b944505318048347e4eda781f7a2f08343097756825f819e",
     "source": "Original OpenAI ImageGen Phase 3 Mace icon artwork, fitted to Minecraft 1.21.1",
     "source_sha256": "112b1f65d4833d77f32cc8ee8374fac4162cb6cba3dc775a53279359176290ac",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/magenta_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a0f6a3c11c78db657fd68d334ce3b71dbee47f14cb6d3e831cf3b56e761e6634",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/mangrove_propagule.png": {
@@ -8933,6 +9533,18 @@
     "source_sha256": "fd61bfacdf4ba414fbb685ebc44f133b0233a79e94b6d0f2d478f967e5004dd8",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/orange_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "214388bb93a19cbdb3f6464ad3f14f166bd141338acbeea51470833947e47d6a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/oxidized_copper_door.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.15.0-dev, Fancy review of both door halves, rotated and waxed doors and trapdoors in all finishes, trapdoor apertures from above and below, redstone opening and closing, chiseled faces, and four door inventory sprites",
@@ -8943,6 +9555,18 @@
     "sha256": "dc1e01eb31f90bd297d62581194167a66e8a1871bc1dfc515c7a03e7062372c9",
     "source": "Original OpenAI ImageGen upper and lower artwork assembled into the matching door sprite",
     "source_sha256": "957e8f0dd23be66c074395bfe3b49052d448431e252f3ecd2f78e052814cfda0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/pink_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8dc80c77fff2abb96193eddde62a18276610e3b9624073844094ca490530f1b4",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/pink_petals.png": {
@@ -9003,6 +9627,18 @@
     "sha256": "ebdcbd305d69e0b517fb6780bffbec8141874337b68b98cc191bbcb724da58b0",
     "source": "Original OpenAI ImageGen Phase 3 artwork (prize motif on ImageGen desert sherd clay), fitted for Minecraft 1.21.1",
     "source_sha256": "4eb472f6a906644ac71a85fce3bd5f36b7ce5917f98915df6025a26e0dae1bb9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/purple_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "671f53a552c8c0d7ffb2bb22d97c8f2b1442b9de3594b8fd9f656f092b6bf031",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/recovery_compass_00.png": {
@@ -9276,6 +9912,18 @@
     "source": "Original OpenAI ImageGen Phase 3 artwork (recovery-face, recovery-needle), composited for native 1.21.1 model frame 31",
     "source_sha256": "bac737c3dfeb0f3317dffe99121576ed417044b8c530683f8a4b5a77cb7aef2d",
     "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/item/red_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e341a15b08b59ddd5765542ab7d64854cc262fc02b7538953b013f405966d406",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/redstone.png": {
     "automated_validation": "passed",
@@ -9553,6 +10201,18 @@
     "source_sha256": "eb4db1438c6d6384e2557dd920ce90a97d4badf99f6d53e9623def2fb43670ec",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/white_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4e4441e733359e2a136b315b72e483490c9938862ad6d83a5ac9c5598681408c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/wind_charge.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.46.0-dev, Fancy graphics. Checked the item models and all Heavy Core faces. Standard Survival placed a Heavy Core, crafted four wind charges from a Breeze Rod, and crafted the Mace from a Breeze Rod and Heavy Core. A thrown Wind Charge activated a wooden button, and a falling Mace strike defeated the test husk.",
@@ -9623,6 +10283,18 @@
     "sha256": "56d8a5d71d5265b2b26b3a425ebc718e9f1d5e1dfb3ff9a5648b9f69819ac057",
     "source": "Original OpenAI ImageGen Phase 3 artwork (wooden_sword)",
     "source_sha256": "a38174eaa4f69b877e83e62e073377e351232134c99c7711f54316c66d05805a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/yellow_candle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "37d75a114913439291772683d7c328955f631b9cb84bbc478e0e89629205d1fa",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hand-dipped candle sprite in the matching dye)",
+    "source_sha256": "6c686b1b14d34bff8aa3e0bda42030079d6edce49c03cfa1a3fd7d0a938fb38f",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/misc/spyglass_scope.png": {

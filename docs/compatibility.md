@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.53.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for lantern caps, amber window animation, both torch mounts and chain joins on all three axes. Survival placement confirmed light level 15 for upright and hanging lanterns, 14 for standing and wall torches, and chain placement in all three orientations. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.54.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all 17 candle variants, four cluster sizes, both lighting states and all cake bite stages. Survival tests placed, stacked, lit and extinguished every variant, added each to a cake, and verified the candle was returned when taking the first slice from a candle cake. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

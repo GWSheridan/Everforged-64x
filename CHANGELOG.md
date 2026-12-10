@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.54.0-dev
+
+- Added beeswax and all 16 dyed candle colours with matching lit and unlit textures and closed item edges.
+- Added frosted berry cake artwork for whole, bitten and candle-topped cakes.
+- Added paired previews of every colour and state, all four candle counts and each cake bite stage.
+
 ## 0.53.0-dev
 
 - Added warm animated lanterns with solid iron caps, amber windows, hanging links and a matching item sprite.

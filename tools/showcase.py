@@ -5,7 +5,7 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from packlib import write_json
+from packlib import CANDLE_ITEMS, write_json
 
 
 # Keep pairs and material families adjacent so hue, shading and texture
@@ -3922,7 +3922,56 @@ def main():
     for name, commands in phase_3_warm_lights.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
-    for value in (0, 4, 8, 10, 12, 14, 15):
+    phase_3_candles = {
+        "phase_3_candles_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 7520",
+        ],
+        "phase_3_candles_cake_faces": [
+            "fill -10 201 7591 10 201 7609 minecraft:smooth_stone",
+            "setblock 0 205 7602 minecraft:glass",
+            "setblock 0 206 7602 minecraft:candle_cake[lit=true]",
+            "tp @s 0 203.1 7592.9 0 10",
+        ],
+        "phase_3_candles_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 7660",
+        ],
+        "phase_3_candles_use": [
+            "fill -10 201 7650 10 209 7670 minecraft:reinforced_deepslate hollow",
+            "setblock -3 202 7660 minecraft:reinforced_deepslate",
+            "setblock 3 202 7660 minecraft:reinforced_deepslate",
+            "tp @s -2.5 202 7657.35 0 13",
+            "gamemode creative @s",
+        ],
+    }
+    cake_faces = phase_3_candles["phase_3_candles_cake_faces"]
+    for bites in range(7):
+        x = 3 * (bites - 3)
+        cake_faces.insert(-1, f"setblock {x} 202 7600 minecraft:cake[bites={bites}]")
+
+    palettes = (CANDLE_ITEMS[:5], CANDLE_ITEMS[5:9], CANDLE_ITEMS[9:13], CANDLE_ITEMS[13:])
+    for group_index, palette in enumerate(palettes):
+        z = 7520 + 20 * group_index
+        view = [
+            f"fill -11 201 {z - 12} 11 201 {z + 5} minecraft:smooth_stone",
+            f"fill -11 202 {z + 3} 11 213 {z + 3} minecraft:polished_deepslate",
+        ]
+        for cluster_size in range(1, 5):
+            shelf_y = 201 + 2 * cluster_size
+            view.append(f"fill -10 {shelf_y} {z} 10 {shelf_y} {z} minecraft:polished_deepslate_slab[type=top]")
+        for column, candle in enumerate(palette):
+            x = 4 * column - 2 * (len(palette) - 1)
+            for offset, lit in enumerate(("false", "true")):
+                view.append(f"setblock {x + offset} 202 {z} minecraft:{candle}_cake[lit={lit}]")
+                for count in range(1, 5):
+                    view.append(f"setblock {x + offset} {202 + 2 * count} {z} minecraft:{candle}[candles={count},lit={lit}]")
+        view.append(f"tp @s 0.5 204.8 {z - 10.6} 0 2")
+        phase_3_candles[f"phase_3_candles_palette_{group_index + 1}"] = view
+    for name, commands in phase_3_candles.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    for value in (0, 3, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
             "predicate": {"light": {"light": value}},

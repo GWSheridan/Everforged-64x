@@ -22,6 +22,11 @@ LAYERS = {
 MC = "assets/minecraft/"
 TEXTURES = MC + "textures/"
 LABPBR = MC + "optifine/texture.properties"
+CANDLE_COLORS = (
+    "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
+    "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black",
+)
+CANDLE_ITEMS = ("candle", *(f"{color}_candle" for color in CANDLE_COLORS))
 
 
 def parse_json(data):
