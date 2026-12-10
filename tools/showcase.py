@@ -4104,6 +4104,61 @@ def main():
     for name, commands in phase_3_aquatic_lights.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    conduit_frame = [
+        (x, 205 + y, 8600 + z)
+        for x in range(-2, 3) for y in range(-2, 3) for z in range(-2, 3)
+        if max(abs(x), abs(y), abs(z)) == 2 and (x == 0 or y == 0 or z == 0)
+    ]
+    phase_3_beacon_conduit = {
+        "phase_3_beacon_conduit_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 220 8480",
+        ],
+        "phase_3_beacon_conduit_gallery": [
+            "fill -10 201 8470 10 201 8490 minecraft:reinforced_deepslate",
+            "fill -14 202 8466 14 205 8494 minecraft:air replace minecraft:water",
+            "setblock -3 203 8480 minecraft:beacon",
+            "setblock 3 203 8480 minecraft:conduit[waterlogged=false]",
+            "tp @s 0.4 202.75 8473.65 0 1",
+        ],
+        "phase_3_beacon_conduit_faces": [
+            "tp @s 0.5 206.3 8475.3 0 47",
+        ],
+        "phase_3_beacon_conduit_beacons": [
+            "fill -12 201 8494 12 201 8522 minecraft:smooth_stone",
+            "fill -6 202 8509 -4 202 8511 minecraft:iron_block",
+            "fill 4 202 8509 6 202 8511 minecraft:iron_block",
+            "setblock -5 203 8510 minecraft:beacon",
+            "setblock 5 203 8510 minecraft:beacon",
+            "setblock 5 206 8510 minecraft:red_stained_glass",
+            "setblock 5 213 8510 minecraft:blue_stained_glass",
+            "tp @s 0.5 205.1 8495.5 0 -15",
+        ],
+        "phase_3_beacon_conduit_tank_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 216 8600",
+        ],
+        "phase_3_beacon_conduit_tank": [
+            "fill -8 201 8591 8 209 8609 minecraft:reinforced_deepslate hollow",
+            "fill -4 202 8596 4 208 8604 minecraft:glass hollow",
+            "fill -3 203 8597 3 207 8603 minecraft:water",
+            "setblock 0 205 8600 minecraft:conduit[waterlogged=true]",
+            "tp @s 1.3 203.0 8601.68 146 -32",
+        ],
+        "phase_3_beacon_conduit_partial": [
+            f"setblock {x} {y} {z} minecraft:prismarine"
+            for x, y, z in conduit_frame if x == 0
+        ],
+        "phase_3_beacon_conduit_full": [
+            f"setblock {x} {y} {z} minecraft:prismarine" for x, y, z in conduit_frame
+        ],
+        "phase_3_beacon_conduit_clear": [
+            f"setblock {x} {y} {z} minecraft:water" for x, y, z in conduit_frame
+        ],
+    }
+    for name, commands in phase_3_beacon_conduit.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

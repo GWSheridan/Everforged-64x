@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.57.0-dev
+
+- Added a glass-shelled beacon with a pale crystal core and a neutral beam texture that takes stained-glass colours.
+- Added the conduit shell, cage, open and closed eyes and animated currents.
+- Added a beacon and conduit showcase with working pyramids and underwater frames.
+
 ## 0.56.0-dev
 
 - Added sea lanterns with a five-frame glow and stable edges throughout the loop.

@@ -646,6 +646,18 @@
     "source": "OpenAI ImageGen original for basalt_top",
     "stage": "automated_validation_passed"
   },
+  "assets/minecraft/textures/block/beacon.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed the crystal and clear casing, white and stained beams, and a paid Speed effect from a tier-one beacon in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "fd2bbea15dde6acf544dfb67a6a470408dcd3e64088df0b2187a735b53c9b6e2",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque prismatic beacon core)",
+    "source_sha256": "e758134637caf3b130c07cc673419cddd5c818a4cfdcb45d8c586fa3c82dc2d9",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/bedrock.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.20.0-dev, Fancy review of the corrected stacked furnace wall and floor, blast furnace and smoker exposed faces and lit fronts, real cooked outputs, native four-delay timing and on/off repeater locking, compare and subtract outputs, lit and unlit standing and wall torches, and both held relay sprites",
@@ -1708,6 +1720,18 @@
     "source_sha256": "9a149e83c6a1d47500c0b58e3398ff8238c0fd7d79390a325979d8c7d46617db",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/conduit.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "1bcccc4ee10f232004c8cf25303fb4ed37ebed557f31811d9d1b595555ebf769",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (conduit shell particle atlas)",
+    "source_sha256": "544ed889c811c7c809fff46af9cc15b6fe6306596939ebbe8a68bd2c7754837f",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/copper_block.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
@@ -2618,6 +2642,18 @@
     "sha256": "63ecb5b28537855b2825d8b61b52d506f892122cc93316e433235345b8f32825",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "70e49ed9851db50d46d958a325d29b0b1bc065031e7276d10521cd1660f22616",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/everforged_beacon_glass.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed the crystal and clear casing, white and stained beams, and a paid Speed effect from a tier-one beacon in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "a39b715e7524ce2872941ebcbbec4713c4867eb4c052af8306cd0a4b123e4040",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (clear glass casing with cutout edge glints)",
+    "source_sha256": "e758134637caf3b130c07cc673419cddd5c818a4cfdcb45d8c586fa3c82dc2d9",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/everforged_campfire_log.png": {
@@ -7104,6 +7140,110 @@
     "sha256": "6642f4f90348d61cfb1c054f9dd4e29e440df3348bd4b7dc1cd4e9b517be1e84",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/beacon_beam.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed the crystal and clear casing, white and stained beams, and a paid Speed effect from a tier-one beacon in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "2f684cb369699e45fdfbe69b4ceb2bc9cda92d53c8aa15b1dd6313e502f55348",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (neutral scrollable beam for stained-glass colour)",
+    "source_sha256": "9dbd3d425da902b6bf2afd2deed6c195863f87fb6d246a002037ff679fed3bf2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/conduit/base.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "caf3b981a1f31dbcd68222df2dd3670860fe39f3e4e6f7982f25f78c54288135",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (closed shell with the native cube net)",
+    "source_sha256": "544ed889c811c7c809fff46af9cc15b6fe6306596939ebbe8a68bd2c7754837f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/conduit/break_particle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "18d358721ecdf57de5c3390b9e6e1204992c9182dd3c7d8e07b3bc939c2d29e7",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matching shell break particle)",
+    "source_sha256": "544ed889c811c7c809fff46af9cc15b6fe6306596939ebbe8a68bd2c7754837f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/conduit/cage.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "e46007c31e6c1329f5aae8d8a192afb7904db8f041a5875a528010b3e8b6b71f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (active cage with intentionally open areas)",
+    "source_sha256": "4ca0495313e0b790ec942cb351276b87346499f816af72c889c744be91290fdb",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/conduit/closed_eye.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "4c30bda7a91b276cc10970079c86fd9aa3dbac976395ce7d7265e40e204bb0bc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (closed heart-of-the-sea pearl eye)",
+    "source_sha256": "2d0ba7daaf6bccfc58060935ae94c72cd943713ac55f8a76b9e5b63a22bf4f38",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/conduit/open_eye.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "66de576d9f0eb5b897fe70362ea4cf664f99d2e245dd8b0f72c3b717221e3bf6",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (open heart-of-the-sea pearl eye)",
+    "source_sha256": "f9011b13a0a4edd18e8b0561323db55473277d556bf0ecc5d6504541b3aa4ad1",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/conduit/wind.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      256,
+      128
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "ff685a3395fc0ac472893a5661b898d3baf564a08986b29610b17e8069ab67d0",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (horizontal underwater current)",
+    "source_sha256": "092424a2d663954142760839cf2ad32efb2aa25fce27317f876adc8bde316213",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/conduit/wind_vertical.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      256,
+      128
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "f208e68087e6585fc484e1764b1887a0d5e47ef030ec7377e4542740148e25d3",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (vertical underwater current)",
+    "source_sha256": "092424a2d663954142760839cf2ad32efb2aa25fce27317f876adc8bde316213",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/decorated_pot/angler_pottery_pattern.png": {
