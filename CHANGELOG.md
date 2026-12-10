@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.55.0-dev
+
+- Added matching pumpkin rind, crown and blossom end textures for plain pumpkins, carved pumpkins and jack-o'-lanterns.
+- Added carved faces with the same cut shape in dark and glowing versions, and shared edges for neighbouring blocks.
+- Added a gallery for all four directions and a Survival test area for shearing, harvesting, crafting and checking light.
+
 ## 0.54.0-dev
 
 - Added beeswax and all 16 dyed candle colours with matching lit and unlit textures and closed item edges.

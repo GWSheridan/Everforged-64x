@@ -147,6 +147,8 @@ Run `/function everforged:phase_3_warm_lights_enter`, then `phase_3_warm_lights_
 
 Run `/function everforged:phase_3_candles_enter` to load the candle gallery. Use `phase_3_candles_palette_1` through `phase_3_candles_palette_4` to compare every colour in lit and unlit pairs, from candle cakes through four-candle clusters. Use `phase_3_candles_cake_faces` to see the cake undersides and bite stages. The `phase_3_candles_use_enter` and `phase_3_candles_use` functions set up a dark room for stacking and lighting candles and adding them to cakes.
 
+Run `/function everforged:phase_3_pumpkins_enter`, then `phase_3_pumpkins_gallery` to compare plain pumpkins, carved pumpkins and jack-o'-lanterns in all four directions. Use `phase_3_pumpkins_above`, `phase_3_pumpkins_below` and `phase_3_pumpkins_back` to inspect the remaining faces. Use `phase_3_pumpkins_joins` for adjoining floor and wall blocks. The `phase_3_pumpkins_use_enter` and `phase_3_pumpkins_use` functions set up a dark room for carving pumpkins, crafting jack-o'-lanterns and checking their light.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.

@@ -3971,6 +3971,64 @@ def main():
     for name, commands in phase_3_candles.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    pumpkin_gallery = [
+        "fill -14 201 7837 14 201 7862 minecraft:smooth_stone",
+        "setblock -9 203 7850 minecraft:pumpkin",
+        "setblock -9 206 7850 minecraft:pumpkin",
+    ]
+    for index, direction in enumerate(("north", "east", "south", "west")):
+        x = -5 + 4 * index
+        pumpkin_gallery.extend([
+            f"setblock {x} 203 7850 minecraft:carved_pumpkin[facing={direction}]",
+            f"setblock {x} 206 7850 minecraft:jack_o_lantern[facing={direction}]",
+        ])
+    phase_3_pumpkins = {
+        "phase_3_pumpkins_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 7850",
+        ],
+        "phase_3_pumpkins_gallery": [
+            *pumpkin_gallery,
+            "tp @s -0.5 203.05 7839.35 0 1",
+        ],
+        "phase_3_pumpkins_above": [
+            "tp @s 0 208.0 7841.0 0 25",
+        ],
+        "phase_3_pumpkins_below": [
+            "tp @s 0 200.85 7840.2 0 -17",
+        ],
+        "phase_3_pumpkins_back": [
+            "tp @s -0.6 203.25 7860.55 180 0",
+        ],
+        "phase_3_pumpkins_joins": [
+            "fill -12 201 7871 12 201 7896 minecraft:smooth_stone",
+            "fill -8 202 7888 -4 205 7888 minecraft:carved_pumpkin[facing=north]",
+            "fill -3 202 7888 2 205 7888 minecraft:jack_o_lantern[facing=north]",
+            "fill 3 202 7888 7 205 7888 minecraft:pumpkin",
+            "fill -7 202 7880 -3 202 7884 minecraft:jack_o_lantern[facing=east]",
+            "fill -2 202 7880 2 202 7884 minecraft:pumpkin",
+            "fill 3 202 7880 7 202 7884 minecraft:carved_pumpkin[facing=south]",
+            "tp @s 3.3 206.1 7873.2 12 20",
+        ],
+        "phase_3_pumpkins_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 7980",
+        ],
+        "phase_3_pumpkins_use": [
+            "fill -14 201 7970 14 209 7991 minecraft:reinforced_deepslate hollow",
+            "setblock -8 202 7980 minecraft:reinforced_deepslate",
+            "setblock -8 202 7984 minecraft:reinforced_deepslate",
+            "setblock -8 203 7980 minecraft:pumpkin",
+            "setblock -8 203 7984 minecraft:pumpkin",
+            "setblock -3 202 7980 minecraft:crafting_table",
+            "setblock 7 202 7980 minecraft:reinforced_deepslate",
+            "tp @s -7.5 202 7977.22 0 0",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_pumpkins.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

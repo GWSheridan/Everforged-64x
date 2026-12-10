@@ -1206,6 +1206,18 @@
     "source_sha256": "131d26befb95b677176ebf0c45d99cc4033032c98727f8aa84deb4b70150b77d",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/carved_pumpkin.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.55.0-dev, Fancy graphics. Reviewed front, side, back, crown and blossom-end faces, all four rotations and adjoining floor and wall runs. In Survival, sheared pumpkins on two sides, verified four seeds, harvested a carved pumpkin, crafted a jack-o-lantern from it and a torch, and measured light level 15 after placing it.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5360b04a98b74ef2725711c0f9397fb6cf28e60fed7c798d13427f6d31a49160",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (recessed face shared by carved pumpkins and jack-o-lanterns)",
+    "source_sha256": "71797861f695f00c5a4ec4ffe01efd174a1ff739eacb2313903e3a8c39b00079",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/cauldron_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
@@ -2620,6 +2632,18 @@
     "source_sha256": "7920a031680ebe97d338e50ff1a17eb1597068c5372d4e3cc11e694824ae2b72",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/everforged_pumpkin_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.55.0-dev, Fancy graphics. Reviewed front, side, back, crown and blossom-end faces, all four rotations and adjoining floor and wall runs. In Survival, sheared pumpkins on two sides, verified four seeds, harvested a carved pumpkin, crafted a jack-o-lantern from it and a torch, and measured light level 15 after placing it.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "998fdbc4b39d892cb4c40838e336d22f61de36b4e5f68a3c7932a207b07ea278",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (blossom end and root scar)",
+    "source_sha256": "ab6e9147e08e098334a49bf275488e1bae0bf90bb11808fd3d5d7e16597d5539",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/everforged_soul_campfire_log.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.51.0-dev, Fancy graphics. Soul fire flame loops and adjoining bases, all four campfire rotations and visible log faces, and Survival ignition on soul soil and soul sand, placing, extinguishing, relighting and cooking.",
@@ -3185,6 +3209,18 @@
     "seamless": true,
     "sha256": "93c01aeef2d3e21e2b3b84e63ca92da1d75690a1b5c2c4e8c8c9ca2000649b13",
     "source": "OpenAI ImageGen original iron inclusions on Everforged stone artwork",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/jack_o_lantern.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.55.0-dev, Fancy graphics. Reviewed front, side, back, crown and blossom-end faces, all four rotations and adjoining floor and wall runs. In Survival, sheared pumpkins on two sides, verified four seeds, harvested a carved pumpkin, crafted a jack-o-lantern from it and a torch, and measured light level 15 after placing it.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "481c55b7a339ebf8112f38b833e065e8f199e4b228ca720eeab72bf9a90984ae",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (lit version of the same recessed face)",
+    "source_sha256": "af3e0c5aa717d32fb490a9e91c320c3a0bf5e94c69da419458b90bc6f9544936",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/jukebox_side.png": {
@@ -4725,6 +4761,30 @@
     "sha256": "510e4fbae5cd2fd6a507e81490ef27dba3fc10d650a159b33d220488ed37ebe0",
     "source": "Original OpenAI ImageGen azalea art fitted to layered or potted plant geometry",
     "source_sha256": "cf7e169b3e75edb28b8e5a21abb325df0606a8c7c0611d063b7b33d7630e07c5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pumpkin_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.55.0-dev, Fancy graphics. Reviewed front, side, back, crown and blossom-end faces, all four rotations and adjoining floor and wall runs. In Survival, sheared pumpkins on two sides, verified four seeds, harvested a carved pumpkin, crafted a jack-o-lantern from it and a torch, and measured light level 15 after placing it.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4b5d82660d89a0d9751da6d966c83d801d5f28dfe70291abf0d3ece17a929eb6",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (ribbed pumpkin rind)",
+    "source_sha256": "ab8dbefe7001c12bf4c80b8f2e6897eb1c48815c106451c2e84828cca96c5333",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pumpkin_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.55.0-dev, Fancy graphics. Reviewed front, side, back, crown and blossom-end faces, all four rotations and adjoining floor and wall runs. In Survival, sheared pumpkins on two sides, verified four seeds, harvested a carved pumpkin, crafted a jack-o-lantern from it and a torch, and measured light level 15 after placing it.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "6875aed757915c387213e2d9d9c3f22ff769f296f2b1e227ec23aa7ab9d1a3bc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (pumpkin crown and stem)",
+    "source_sha256": "2186b81bdf2f40ec1241d656ccc11ce877cdb3656dc7327d77dfc7b65164520c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/purple_candle.png": {
