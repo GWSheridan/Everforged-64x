@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.58.0-dev
+
+- Added redstone lamps with matching brass frames and separate smoked-glass and glowing faces.
+- Added daylight detectors with pale day cells, blue night cells and fitted brass housings.
+- Added face and join galleries, a day and night circuit, and a dark-room lamp test.
+
 ## 0.57.0-dev
 
 - Added a glass-shelled beacon with a pale crystal core and a neutral beam texture that takes stained-glass colours.

@@ -4159,6 +4159,66 @@ def main():
     for name, commands in phase_3_beacon_conduit.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    phase_3_redstone_lighting = {
+        "phase_3_redstone_lighting_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 8760",
+        ],
+        "phase_3_redstone_lighting_gallery": [
+            "fill -12 201 8749 12 201 8770 minecraft:smooth_stone",
+            "setblock -8 203 8760 minecraft:redstone_lamp",
+            "setblock -3 203 8761 minecraft:redstone_block",
+            "setblock -3 203 8760 minecraft:redstone_lamp[lit=true]",
+            "setblock 3 202 8760 minecraft:smooth_stone",
+            "setblock 8 202 8760 minecraft:smooth_stone",
+            "setblock 3 203 8760 minecraft:daylight_detector[inverted=false]",
+            "setblock 8 203 8760 minecraft:daylight_detector[inverted=true]",
+            "setblock 3 206 8760 minecraft:daylight_detector[inverted=false]",
+            "setblock 8 206 8760 minecraft:daylight_detector[inverted=true]",
+            "tp @s 0.2 203.25 8750.2 0 3",
+        ],
+        "phase_3_redstone_lighting_above": [
+            "tp @s 0 207.7 8750.7 0 27",
+        ],
+        "phase_3_redstone_lighting_below": [
+            "tp @s 0 201.4 8750.75 0 -9",
+        ],
+        "phase_3_redstone_lighting_joins": [
+            "fill -13 201 8781 13 201 8808 minecraft:smooth_stone",
+            "fill -10 201 8792 -6 201 8797 minecraft:redstone_block",
+            "fill -10 202 8792 -6 202 8797 minecraft:redstone_lamp[lit=true]",
+            "fill -5 202 8792 -1 202 8797 minecraft:redstone_lamp[lit=false]",
+            "fill 0 202 8792 0 202 8797 minecraft:air",
+            "fill 1 202 8792 5 202 8797 minecraft:daylight_detector[inverted=false]",
+            "fill 6 202 8792 10 202 8797 minecraft:daylight_detector[inverted=true]",
+            "fill -10 202 8802 -1 205 8802 minecraft:redstone_lamp[lit=false]",
+            "fill -10 202 8803 -6 205 8803 minecraft:redstone_block",
+            "tp @s 3.1 207.2 8782.0 11 25",
+        ],
+        "phase_3_redstone_lighting_daylight": [
+            "fill -10 202 8840 10 202 8856 minecraft:smooth_stone",
+            "setblock -5 203 8850 minecraft:daylight_detector[inverted=false]",
+            "setblock -4 203 8850 minecraft:redstone_lamp",
+            "setblock 4 203 8850 minecraft:daylight_detector[inverted=true]",
+            "setblock 5 203 8850 minecraft:redstone_lamp",
+            "tp @s 0.3 203.6 8841.1 0 9",
+        ],
+        "phase_3_redstone_lighting_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0 215 8930",
+        ],
+        "phase_3_redstone_lighting_use": [
+            "fill -10 201 8920 10 209 8940 minecraft:reinforced_deepslate hollow",
+            "setblock -4 202 8930 minecraft:stone",
+            "setblock -3 202 8930 minecraft:stone",
+            "setblock -3 203 8930 minecraft:lever[face=floor,facing=north,powered=false]",
+            "tp @s -3.5 202 8927.35 0 13",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_redstone_lighting.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

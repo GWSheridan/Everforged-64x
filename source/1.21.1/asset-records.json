@@ -2326,6 +2326,42 @@
     "source_sha256": "46b1854a2c81c529284e073f4e2a673e439447ec8a09a7556a011c88d972a02c",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/daylight_detector_inverted_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.58.0-dev, Fancy graphics. Reviewed opaque lamp and detector faces and adjoining tiles in both states. The daylight and inverted circuits switched at noon and midnight. Survival verified manual inversion and a lever-powered lamp transitioning from light level 0 to 15 and back to 0.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9c9c37c22a0fa3afb6cbf5310c8aa80779dbf71188f794422be7a1015a9acbe3",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (inverted sensing cells with matching trim)",
+    "source_sha256": "26d1874c57575d67ef06c4803bfb0fceb2f472a336328de09071a7a56d772a53",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/daylight_detector_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.58.0-dev, Fancy graphics. Reviewed opaque lamp and detector faces and adjoining tiles in both states. The daylight and inverted circuits switched at noon and midnight. Survival verified manual inversion and a lever-powered lamp transitioning from light level 0 to 15 and back to 0.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "1fe51b98e213df908452293b15ce3b67db4c81668ad987be015b6c00adc3d9d8",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (brass housing and solid underside)",
+    "source_sha256": "3c6ae4b3be6f2c1a045f3b8558b9a18dbaaa5fedb22f7fec108da8e10353bed0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/daylight_detector_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.58.0-dev, Fancy graphics. Reviewed opaque lamp and detector faces and adjoining tiles in both states. The daylight and inverted circuits switched at noon and midnight. Survival verified manual inversion and a lever-powered lamp transitioning from light level 0 to 15 and back to 0.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "350db75888f3e6068b3673e2529406d631bcb7c3ad30910f80164f934f91e081",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (day sensing cells and matching housing trim)",
+    "source_sha256": "9fe95ca178803ba57c3a6c10040dfad1892b047c9df856b820265b13bc30b196",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/dead_bush.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
@@ -5097,6 +5133,30 @@
     "sha256": "dcd4f201d6ef4e9650b89d67bc6a8d31991b52272303df188ce1b921fd1b3fc3",
     "source": "Original OpenAI ImageGen Phase 3 artwork (redstone_dust_line)",
     "source_sha256": "e99dbdb5417cbcea5a9a202f2d876da7c10c1bc1c3d995ecb1c7985b17bf1641",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/redstone_lamp.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.58.0-dev, Fancy graphics. Reviewed opaque lamp and detector faces and adjoining tiles in both states. The daylight and inverted circuits switched at noon and midnight. Survival verified manual inversion and a lever-powered lamp transitioning from light level 0 to 15 and back to 0.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7898249dd0138ea89422d10c1fe99df7ee81c37f2210be319645d080b1496ed5",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (smoked honey glass in a brass frame)",
+    "source_sha256": "df49570c53c7a2c9add935b72d194bd6eafdd49c3e5ab4c3c66078d6accc785c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/redstone_lamp_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.58.0-dev, Fancy graphics. Reviewed opaque lamp and detector faces and adjoining tiles in both states. The daylight and inverted circuits switched at noon and midnight. Survival verified manual inversion and a lever-powered lamp transitioning from light level 0 to 15 and back to 0.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9f55912deaea668a2fe586c977499d416f230f11d914a70748f92d37fe4afde7",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (the same brass frame with powered amber glass)",
+    "source_sha256": "64d21cfeca3a4073d3b003b40b37ecfd828e956cd9ed9cd46b673dd47fcc01a6",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/redstone_ore.png": {
