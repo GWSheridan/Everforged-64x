@@ -6940,6 +6940,43 @@
     "source_sha256": "d8b19ad4322fbd8b46cf4f0330d678f47cba9b927c628f841b4e0274240565e6",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/tnt_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.66.0-dev, Fancy graphics. Reviewed the six exposed TNT faces, adjoining top and side material and the solid minecart item edges. Verified that the activator primed the TNT cart, the fuse flashed and the contained blast removed the wool sample.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "76c64b4d065fcbd2c1b7c12a653900d714b4950583ebbb09044004606fbde4a9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque scarlet TNT bottom face with fitted edges)",
+    "source_sha256": "17c4210f6caac9161d11a6a91215483149b4f0558303205ff8f5586a84e8cab1",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tnt_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.66.0-dev, Fancy graphics. Reviewed the six exposed TNT faces, adjoining top and side material and the solid minecart item edges. Verified that the activator primed the TNT cart, the fuse flashed and the contained blast removed the wool sample.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "eef33260cb655a813994e9d78fa6f5987400165f57e00597fbc5843f7a662f33",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque scarlet TNT side face with fitted edges)",
+    "source_sha256": "a1eed9693139a3217115b16d1d467d64521fdd567a69f6dcc9cb99aa7e59a657",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tnt_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.66.0-dev, Fancy graphics. Reviewed the six exposed TNT faces, adjoining top and side material and the solid minecart item edges. Verified that the activator primed the TNT cart, the fuse flashed and the contained blast removed the wool sample.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "932753b864d92a58802199de5cf4763e422e49618e3c61a7bc54070312c58c93",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque scarlet TNT top face with fitted edges)",
+    "source_sha256": "b714c06a35393c9b143e3f6c514a3176a31f509f7d82f30e30ba5c0eb79201fc",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/torch.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.53.0-dev, Fancy graphics. Reviewed upright and hanging lanterns, window flicker, standing and wall torches, and chain joins on all three axes. Survival placement verified both lanterns at light level 15, both torch mounts at light level 14 and all three chain orientations.",
@@ -9949,6 +9986,17 @@
     "source_sha256": "aa833c234e3c56bde197215793c22163be5c93aaf9d44765aad8effcc9d233cf",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/furnace_minecart.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.66.0-dev, Fancy graphics. Reviewed the item front and solid edges with the shared iron hull. The idle and lit furnace were visible. Survival used one coal and the fuelled cart moved along ordinary rails.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "d2a6e4d85a8305bf8db91d2df026721d2e2eca06566701bdd11cebc26280ff50",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque iron and cargo surfaces with an isolated transparent silhouette)",
+    "source_sha256": "96dcbcf78e54e470f335a0549c0e3fc4f6a345ddf3f44221b33eeeacee48b221",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/glow_berries.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -11299,6 +11347,17 @@
     "sha256": "f1b6d09598ba2aa88216b0936f87db2b463b587dc06fc2283a0fe9c0bb2f4e13",
     "source": "Original OpenAI ImageGen Phase 3 artwork (tipped_arrow), prepared for native item and projectile UVs",
     "source_sha256": "c58a121ca3b8c2d05c9b1b82b34c254ac358502ff6c9b89943d518e9344b4dd9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/tnt_minecart.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.66.0-dev, Fancy graphics. Reviewed the six exposed TNT faces, adjoining top and side material and the solid minecart item edges. Verified that the activator primed the TNT cart, the fuse flashed and the contained blast removed the wool sample.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "c213b6470548ed05d627390a7c8c261b6b30b7f27844e56ed28fc2b4f0c77654",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque iron and cargo surfaces with an isolated transparent silhouette)",
+    "source_sha256": "ed43018f824f5a3b295b36d4a178d9e7f38ba4ca85dd85515d57b440bc1b00b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/trial_key.png": {

@@ -4597,6 +4597,59 @@ def main():
     for name, commands in phase_3_rails.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    phase_3_utility_carts = {
+        "phase_3_utility_carts_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 218 12006.5",
+        ],
+        "phase_3_utility_carts_gallery": [
+            "fill -13 201 11992 13 216 12023 minecraft:smooth_stone hollow",
+            "kill @e[tag=everforged_utility_gallery]",
+            "fill -9 202 12001 9 202 12012 minecraft:smooth_stone",
+            "fill -8 203 12003 8 203 12003 minecraft:rail[shape=east_west]",
+            'summon minecraft:furnace_minecart -4.5 203.1 12003.5 {Tags:["everforged_utility_gallery","everforged_utility_idle"]}',
+            'summon minecraft:furnace_minecart 0.5 203.1 12003.5 {Fuel:2400s,Tags:["everforged_utility_gallery","everforged_utility_hot"]}',
+            'summon minecraft:tnt_minecart 5.5 203.1 12003.5 {Tags:["everforged_utility_gallery","everforged_utility_tnt"]}',
+            "setblock -4 206 12009 minecraft:tnt",
+            "fill -1 205 12009 1 205 12010 minecraft:tnt",
+            "fill -1 206 12011 1 208 12011 minecraft:tnt",
+            'summon minecraft:item_display 7.5 205.5 12014.5 {item:{id:"minecraft:furnace_minecart",count:1},Tags:["everforged_utility_gallery"]}',
+            'summon minecraft:item_display 5.5 205.5 12014.5 {item:{id:"minecraft:tnt_minecart",count:1},Tags:["everforged_utility_gallery"]}',
+            "tp @s 0.5 204.7 11996.65 0 17",
+        ],
+        "phase_3_utility_carts_furnace_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 12043.5",
+        ],
+        "phase_3_utility_carts_furnace": [
+            "fill -14 202 12033 15 213 12053 minecraft:smooth_stone hollow",
+            "kill @e[tag=everforged_furnace_test]",
+            "fill -9 203 12041 5 203 12041 minecraft:rail[shape=east_west]",
+            "fill -9 203 12046 5 203 12046 minecraft:rail[shape=east_west]",
+            "setblock 6 203 12041 minecraft:smooth_stone",
+            "setblock 6 203 12046 minecraft:smooth_stone",
+            'summon minecraft:furnace_minecart -8.5 203.1 12041.5 {Tags:["everforged_furnace_test","everforged_furnace_moving"]}',
+            'summon minecraft:furnace_minecart -8.5 203.1 12046.5 {Tags:["everforged_furnace_test","everforged_furnace_control"]}',
+            "tp @s -11.4 203 12041.5 -90 25",
+            "gamemode creative @s",
+        ],
+        "phase_3_utility_carts_tnt_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 218 12088.5",
+        ],
+        "phase_3_utility_carts_tnt": [
+            "fill -10 202 12076 10 214 12100 minecraft:obsidian hollow",
+            "kill @e[tag=everforged_tnt_test]",
+            "setblock -1 203 12087 minecraft:rail[shape=east_west]",
+            "setblock 0 203 12087 minecraft:activator_rail[shape=east_west]",
+            "setblock 2 203 12087 minecraft:white_wool",
+            'summon minecraft:tnt_minecart 0.5 203.1 12087.5 {Tags:["everforged_tnt_test"]}',
+            "tp @s -1.1 204.8 12082.4 -16 29",
+        ],
+    }
+    for name, commands in phase_3_utility_carts.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.66.0-dev
+
+- Added opaque TNT sides, a wrapped bundle top and a folded underside with matching edges.
+- Added furnace and TNT minecart items with closed side faces that match the shared iron hull.
+- Added a showcase for both furnace states, TNT joins and cart items, plus tests for fuelling, travel and activator-rail ignition.
+
 ## 0.65.0-dev
 
 - Added forged rails and oak sleepers with matching ends on straights, corners and slopes.

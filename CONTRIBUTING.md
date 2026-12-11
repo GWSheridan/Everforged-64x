@@ -169,9 +169,11 @@ Run `/function everforged:phase_3_chests_enter`, then `phase_3_chests_gallery` t
 
 Run `/function everforged:phase_3_rails_enter`, then `phase_3_rails_gallery` to compare straight and curved joins, the slope, all three redstone rail states and the cart art. In a copy of the QA world, `phase_3_rails_use_enter` and `phase_3_rails_use` build the powered route, the unpowered control, the detector lamp and the activator pickup bay.
 
+Run `/function everforged:phase_3_utility_carts_enter`, then `phase_3_utility_carts_gallery` to inspect both furnace states, TNT faces and the cart items. In a copy of the QA world, use `phase_3_utility_carts_furnace_enter` and `phase_3_utility_carts_furnace` for the fuelled and control lanes. The `phase_3_utility_carts_tnt_enter` and `phase_3_utility_carts_tnt` functions set up the enclosed activator-rail test.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
-If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, minecart, chest minecart, hopper minecart, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, minecart, chest minecart, hopper minecart, furnace minecart, TNT minecart, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
