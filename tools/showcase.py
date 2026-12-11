@@ -4474,6 +4474,67 @@ def main():
     for name, commands in phase_3_end_storage.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    def double_chest(x, y, z, chest, facing):
+        dx, dz = {"north": (1, 0), "east": (0, 1), "south": (-1, 0), "west": (0, -1)}[facing]
+        return [
+            f"setblock {x} {y} {z} minecraft:{chest}[facing={facing},type=left]",
+            f"setblock {x + dx} {y} {z + dz} minecraft:{chest}[facing={facing},type=right]",
+        ]
+
+    chest_facings = tuple(zip((-10, -4, 2, 8), ("north", "east", "south", "west")))
+    phase_3_chests = {
+        "phase_3_chests_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 217 11262.5",
+        ],
+        "phase_3_chests_gallery": [
+            "fill -15 201 11245 15 215 11283 minecraft:smooth_stone hollow",
+            *double_chest(-4, 204, 11252, "chest", "north"),
+            *double_chest(2, 204, 11252, "trapped_chest", "north"),
+            *[
+                f"setblock {x} 204 {z} minecraft:{chest}[facing={facing},type=single]"
+                for z, chest in ((11260, "chest"), (11265, "trapped_chest"))
+                for x, facing in chest_facings
+            ],
+            *[
+                command
+                for z, chest in ((11270, "chest"), (11275, "trapped_chest"))
+                for x, facing in chest_facings
+                for command in double_chest(x, 204, z, chest, facing)
+            ],
+            "tp @s 0 206.6 11246.2 0 32",
+        ],
+        "phase_3_chests_facings": [
+            "tp @s 0 210.4 11255.5 0 25",
+        ],
+        "phase_3_chests_below": [
+            "tp @s 0 201 11246.6 0 -14",
+        ],
+        "phase_3_chests_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 11398.5",
+        ],
+        "phase_3_chests_use": [
+            "fill -11 202 11385 11 212 11408 minecraft:smooth_stone hollow",
+            "setblock -7 203 11392 minecraft:chest[facing=north,type=single]",
+            "setblock 3 203 11392 minecraft:trapped_chest[facing=north,type=single]",
+            *double_chest(-8, 203, 11400, "chest", "north"),
+            *double_chest(3, 203, 11400, "trapped_chest", "north"),
+            *[
+                command
+                for wire, lamp, z in ((-6, -5, 11392), (-6, -5, 11400), (4, 5, 11392), (2, 1, 11400), (5, 6, 11400))
+                for command in (
+                    f"setblock {wire} 203 {z} minecraft:redstone_wire",
+                    f"setblock {lamp} 203 {z} minecraft:redstone_lamp",
+                )
+            ],
+            "tp @s -6.5 203 11389.25 0 19",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_chests.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.63.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for the Ender Chest faces and open lid, all 17 shulker box variants open and closed, six box facings, adjoining shells and the living shulker. Survival confirmed shared Ender Chest contents and that the cyan shulker box kept its five emeralds after mining, pickup and replacement. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.64.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all exposed regular and trapped chest faces and centre joins. Survival verified 27-slot singles, 54-slot doubles, synchronized lid motion and strength 1 from open trapped chests. Closing returned the signal to 0, and regular chest circuits stayed at 0. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

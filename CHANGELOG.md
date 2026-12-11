@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.64.0-dev
+
+- Added oak walls, bronze fittings and dark wood interiors for single and double chests.
+- Added redstone clasps and red trim for the trapped chests, with continuous grain and lining across both halves.
+- Added a chest gallery and a Survival room for testing the lids and the trapped-chest redstone signal.
+
 ## 0.63.0-dev
 
 - Added an obsidian Ender Chest with a carved jade lid, bronze clasp and fitted interior.

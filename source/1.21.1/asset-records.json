@@ -7629,6 +7629,72 @@
     "source_sha256": "f0ddad51f023e5abed51f8f52da4c6f7f04b820b7e9820eedcea385a300de750",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/chest/normal.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.64.0-dev, Fancy graphics. Reviewed opaque faces in four directions, the lid motion and single chest interior in Survival. Checked the double chest grain and lining across the centre. Single and double regular chests kept adjacent wire at strength 0 throughout.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "a0625025f23b6557ce89011861e344263cf159b31d615e44b6d8ad5ed4f56b45",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (single chest, fitted oak walls and lid, lining and brass clasp)",
+    "source_sha256": "c2f936fab937a5d39d0b4132b89aab247202f8e6909be966d748bb6c7ee252a9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/chest/normal_left.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.64.0-dev, Fancy graphics. Reviewed opaque faces in four directions, the lid motion and double chest interior in Survival. Checked the double chest grain and lining across the centre. Single and double regular chests kept adjacent wire at strength 0 throughout.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "9ded372808c2bf7b974487d18094e33abaafcf0f6b3a74a052eefd3c1c8a2c7d",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (double chest left half, fitted oak walls and lid, lining and brass clasp)",
+    "source_sha256": "c2f936fab937a5d39d0b4132b89aab247202f8e6909be966d748bb6c7ee252a9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/chest/normal_right.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.64.0-dev, Fancy graphics. Reviewed opaque faces in four directions, the lid motion and double chest interior in Survival. Checked the double chest grain and lining across the centre. Single and double regular chests kept adjacent wire at strength 0 throughout.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "9fdd704494b3cb6d79f71439cc7eb68887651ab058a60e485a12e0dc39f7a49b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (double chest right half, fitted oak walls and lid, lining and brass clasp)",
+    "source_sha256": "c2f936fab937a5d39d0b4132b89aab247202f8e6909be966d748bb6c7ee252a9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/chest/trapped.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.64.0-dev, Fancy graphics. Reviewed opaque faces in four directions, the lid motion and single chest interior in Survival. Checked the double chest grain and lining across the centre. Both single and double trapped chests sent strength 1 to adjacent wire while open and returned to 0 when closed.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "f6eeb9d2bd7e0a1178252ac62df30337ed4e5e0b113af2889272b5098360ebf1",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (single chest, fitted oak walls and lid, lining and redstone clasp)",
+    "source_sha256": "c2f936fab937a5d39d0b4132b89aab247202f8e6909be966d748bb6c7ee252a9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/chest/trapped_left.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.64.0-dev, Fancy graphics. Reviewed opaque faces in four directions, the lid motion and double chest interior in Survival. Checked the double chest grain and lining across the centre. Both single and double trapped chests sent strength 1 to adjacent wire while open and returned to 0 when closed.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "eea1c5da4549e86b4a29aa0cafe75ea0a393f7c21bfb58a903bb097ee2178029",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (double chest left half, fitted oak walls and lid, lining and redstone clasp)",
+    "source_sha256": "c2f936fab937a5d39d0b4132b89aab247202f8e6909be966d748bb6c7ee252a9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/chest/trapped_right.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.64.0-dev, Fancy graphics. Reviewed opaque faces in four directions, the lid motion and double chest interior in Survival. Checked the double chest grain and lining across the centre. Both single and double trapped chests sent strength 1 to adjacent wire while open and returned to 0 when closed.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "7ac5cb2923788177b8e684d1a10af96fe900f0fb5001fbf388284a5f97a184eb",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (double chest right half, fitted oak walls and lid, lining and redstone clasp)",
+    "source_sha256": "c2f936fab937a5d39d0b4132b89aab247202f8e6909be966d748bb6c7ee252a9",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/conduit/base.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
