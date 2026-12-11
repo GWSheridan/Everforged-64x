@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.62.0-dev
+
+- Added opaque dragonscale artwork for the Dragon Egg with matching repeat edges.
+- Added rotating rose-glass End crystals with a faceted core, an obsidian base, and a repeating violet beam.
+- Added an End crystal item with closed side faces and galleries for both base states, the beam, and Survival use.
+
 ## 0.61.0-dev
 
 - Added carved jade and limestone End portal frames with a recessed socket and a raised faceted green eye.

@@ -16,7 +16,7 @@ ASSETS = ROOT / "source" / VERSION / "shared" / "assets" / "minecraft"
 DEPTH = (7.5, 8.5)
 ROOT_MODELS = (
     "bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick", "brush",
-    "trial_key", "ominous_trial_key", "breeze_rod", "wind_charge", "mace",
+    "trial_key", "ominous_trial_key", "breeze_rod", "wind_charge", "mace", "end_crystal",
     "bolt_armor_trim_smithing_template", "flow_armor_trim_smithing_template", "ominous_bottle",
     "lantern", "torch", "chain", "soul_lantern", "soul_torch", "campfire", "soul_campfire",
     "cake", *CANDLE_ITEMS,

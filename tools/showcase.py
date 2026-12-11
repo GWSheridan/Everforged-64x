@@ -4378,6 +4378,48 @@ def main():
     for name, commands in phase_3_end_portals.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    phase_3_end_rewards = {
+        "phase_3_end_rewards_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 220 10624.5",
+        ],
+        "phase_3_end_rewards_gallery": [
+            "fill -13 201 10608 13 216 10638 minecraft:smooth_stone hollow",
+            "kill @e[tag=everforged_end_reward_sample]",
+            "setblock -5 203 10621 minecraft:barrier",
+            "setblock -5 204 10621 minecraft:dragon_egg",
+            'summon minecraft:end_crystal 2.5 204 10624.5 {ShowBottom:1b,Invulnerable:1b,Tags:["everforged_end_reward_sample"]}',
+            'summon minecraft:end_crystal -1.5 204.5 10624.5 {ShowBottom:0b,Invulnerable:1b,Tags:["everforged_end_reward_sample"]}',
+            'summon minecraft:end_crystal 8.5 204 10629.5 {ShowBottom:1b,Invulnerable:1b,beam_target:[I;8,214,10632],Tags:["everforged_end_reward_sample"]}',
+            'summon minecraft:item_display -7.5 205.3 10625.5 {item:{id:"minecraft:end_crystal",count:1},transformation:{translation:[0f,0f,0f],scale:[1.65f,1.65f,1.65f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f]},Tags:["everforged_end_reward_sample"]}',
+            "tp @s 0.5 205 10614.5 0 3",
+        ],
+        "phase_3_end_rewards_above": [
+            "tp @s -2 209 10617.4 6 41",
+        ],
+        "phase_3_end_rewards_below": [
+            "tp @s -3 200.9 10617.9 5 -23",
+        ],
+        "phase_3_end_rewards_beam": [
+            "tp @s 11 206.6 10619.6 16 -13",
+        ],
+        "phase_3_end_rewards_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:the_end run tp @s 0.5 221 10740.5",
+        ],
+        "phase_3_end_rewards_use": [
+            "fill -22 196 10718 22 203 10762 minecraft:smooth_stone",
+            "fill -11 204 10731 11 211 10752 minecraft:air",
+            "setblock -5 204 10740 minecraft:dragon_egg",
+            "setblock 6 203 10740 minecraft:obsidian",
+            "setblock 3 204 10745 minecraft:torch",
+            "tp @s -4.5 204 10737.35 0 14",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_end_rewards.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

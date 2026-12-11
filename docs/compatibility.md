@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.61.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for both End portal frame states in all four directions, opaque exposed faces, rotated joins and the moving starfield on the portal and gateway. Survival verified that the last Eye activated all nine portal blocks at light level 15 and that the portal carried the player to the End arrival platform. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.62.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for opaque Dragon Egg faces, rotating crystal layers, both base states, the beam and the item edge. Survival in the End verified egg teleportation, torch recovery and crystal placement on obsidian. The placed crystal rendered its target beam. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

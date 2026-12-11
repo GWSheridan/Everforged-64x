@@ -2574,6 +2574,18 @@
     "source_sha256": "ff2c799c2f7c1c2395acb7589d2f8e215b68cd4b09f91730cf1e59d1095176fc",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/dragon_egg.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.62.0-dev, Fancy graphics. Reviewed the opaque crown, sides and underside. Right-click moved the egg and a falling egg dropped onto a torch and was picked up in Survival in the End.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "6bfdbd0aa8ebf17273322657810ef99d07327d1fc67c153dec8a3b5970afe144",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque, iridescent dark dragonscale)",
+    "source_sha256": "a0927465414575e3e6be03a899d33550fd0a250b025ae6bff26c15c19e33f6dd",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/dripstone_block.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
@@ -7806,6 +7818,29 @@
     "source_sha256": "6839c3f059c3f0e9f1785221c63723c6a13088b3f3fc0652da880f44f52b8474",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/end_crystal/end_crystal.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.62.0-dev, Fancy graphics. Reviewed rotation, visible core and glass rails, obsidian base, and the base-free crystal placed in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "7c39d98812242dc41fec4d2228034533dc04193258c4f69472e348dea3acad1b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (rose glass rails, faceted inner jewel and Everforged obsidian cradle)",
+    "source_sha256": "8eecc26125ef2de15c3a7660aa29af7cb77ab71307d308807f0616eb259193ab",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/end_crystal/end_crystal_beam.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.62.0-dev, Fancy graphics. Reviewed the violet beam against the Overworld gallery and from the crystal placed in the End with a set target.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "76bc143d593993e03b5284c331f7efa8a1741d39016344904174401f9e4780eb",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (lengthwise lavender currents with transparent gaps)",
+    "source_sha256": "e47bd89ca152d4f64e89790606eda6661ea009fefc9af95b15937ec7a146e48b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/end_portal.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.61.0-dev, Fancy graphics. Reviewed the moving starfield on the End portal and End gateway. The active portal measured light level 15 and carried the Survival player to the End arrival platform.",
@@ -9213,6 +9248,17 @@
     "sha256": "9f53ff6cf787286d6fe74a6b2cc8e5a45cc035e44433c6f2a0c6a405bbe27eed",
     "source": "Original OpenAI ImageGen Phase 3 artwork (disc_fragment_5)",
     "source_sha256": "bd3c42b706555b0e409b6a13bdc4b74cd93ee9d0d51c82ce1c5b56baabbbd46f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/end_crystal.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.62.0-dev, Fancy graphics. Reviewed front and edge views, the held item and Survival placement of the crystal on obsidian in the End.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "8adfbb3fa64f51f0f345783c2c4a95d80cc5d4e2fb24869c3ee54095866969bd",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (rose glass and raspberry crystal on an obsidian cradle)",
+    "source_sha256": "79e66240294f0a551d207e3c08e12d52eafdfb3e00eafce10294d945a507e508",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/explorer_pottery_sherd.png": {
