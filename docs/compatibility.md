@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.59.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all five respawn anchor charge states, the crystal animation, lodestone faces and floor and wall joins. Survival confirmed that charging raised the anchor from light level 0 to 15, setting the Nether spawn worked, respawning spent one charge, and the compass stored the correct lodestone position and dimension. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.60.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for solid crying obsidian faces, floor and wall joins, and the translucent Nether portal animation on both axes. Survival verified light level 10 for crying obsidian, ignition of a regular obsidian frame at light level 11, and round-trip travel through the linked Overworld and Nether portals. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

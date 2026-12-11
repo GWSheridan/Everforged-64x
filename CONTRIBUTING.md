@@ -157,6 +157,8 @@ Run `/function everforged:phase_3_redstone_lighting_enter`, then `phase_3_redsto
 
 Run `/function everforged:phase_3_nether_devices_enter`, then `phase_3_nether_devices_gallery` to see all five anchor charge states and the lodestone. Use `phase_3_nether_devices_above`, `phase_3_nether_devices_below` and `phase_3_nether_devices_joins` for the remaining faces and adjoining blocks. The `phase_3_nether_devices_use_enter` and `phase_3_nether_devices_use` functions set up a Nether room for charging the anchor and binding a compass. Use a copy of the QA world to check respawning. Enable Night Vision to inspect the uncharged surfaces.
 
+In a copy of the QA world, run `/function everforged:phase_3_nether_portals_enter`, then `phase_3_nether_portals_gallery` to inspect the portal on both axes and the crying obsidian sample. Run `phase_3_nether_portals_joins` for the repeated solid block faces. To test travel, run `phase_3_nether_portals_nether_enter` and `phase_3_nether_portals_nether_station` first. Then run `phase_3_nether_portals_overworld_enter` and `phase_3_nether_portals_overworld_station`, light the frame and enter it in Survival.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.

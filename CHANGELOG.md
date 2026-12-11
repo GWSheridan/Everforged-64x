@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.60.0-dev
+
+- Added crying obsidian with violet mineral veins, visible mineral tears and opaque edges that join on all six faces.
+- Added a translucent 32-frame Nether portal animation with matching edges for both portal orientations.
+- Added a portal and crying obsidian gallery plus linked Overworld and Nether rooms for Survival travel tests.
+
 ## 0.59.0-dev
 
 - Added a violet obsidian respawn anchor with four visible charge sockets, a dormant top and a 32-frame crystal pulse.

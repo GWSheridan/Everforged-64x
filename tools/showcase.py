@@ -4264,7 +4264,69 @@ def main():
     for name, commands in phase_3_nether_devices.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
-    for value in (0, 3, 4, 8, 10, 12, 14, 15):
+    def nether_portal_frame(x, y, z, axis, width=2, height=3, lit=False):
+        def position(offset, level):
+            return f"{x + (offset if axis == 'x' else 0)} {y + level} {z + (offset if axis == 'z' else 0)}"
+
+        blocks = [
+            f"fill {position(-1, -1)} {position(width, -1)} minecraft:obsidian",
+            f"fill {position(-1, height)} {position(width, height)} minecraft:obsidian",
+            f"fill {position(-1, 0)} {position(-1, height - 1)} minecraft:obsidian",
+            f"fill {position(width, 0)} {position(width, height - 1)} minecraft:obsidian",
+        ]
+        if lit:
+            blocks.append(f"fill {position(0, 0)} {position(width - 1, height - 1)} minecraft:nether_portal[axis={axis}]")
+        return blocks
+
+    phase_3_nether_portals = {
+        "phase_3_nether_portals_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 9353.5",
+        ],
+        "phase_3_nether_portals_gallery": [
+            "fill -15 200 9340 15 215 9374 minecraft:smooth_stone hollow",
+            "fill -10 201 9373 -3 209 9373 minecraft:light_gray_concrete",
+            "fill -10 201 9373 -8 209 9373 minecraft:polished_blackstone",
+            "fill -5 201 9373 -3 209 9373 minecraft:polished_blackstone",
+            *nether_portal_frame(-8, 203, 9358, "x", width=4, height=5, lit=True),
+            *nether_portal_frame(7, 203, 9357, "z", width=4, height=5, lit=True),
+            "setblock -9 202 9358 minecraft:crying_obsidian",
+            "setblock -4 208 9358 minecraft:crying_obsidian",
+            "setblock 0 204 9352 minecraft:crying_obsidian",
+            "tp @s -6 204 9351.6 0 1",
+        ],
+        "phase_3_nether_portals_joins": [
+            "fill -3 201 9363 4 201 9368 minecraft:crying_obsidian",
+            "fill -3 202 9368 4 205 9368 minecraft:crying_obsidian",
+            "tp @s 1.5 205.7 9359.3 0 29",
+        ],
+        "phase_3_nether_portals_nether_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:the_nether run tp @s 0.5 100 1250.5",
+        ],
+        "phase_3_nether_portals_nether_station": [
+            "fill -8 86 1243 8 97 1258 minecraft:polished_blackstone hollow",
+            *nether_portal_frame(0, 88, 1250, "z", lit=True),
+            "setblock 3 87 1250 minecraft:crying_obsidian",
+            "tp @s 3.5 88 1250.5 90 0",
+        ],
+        "phase_3_nether_portals_overworld_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 10000.5",
+        ],
+        "phase_3_nether_portals_overworld_station": [
+            "fill -8 201 9992 8 212 10008 minecraft:smooth_stone hollow",
+            "fill -2 202 9995 3 202 9999 minecraft:smooth_stone",
+            *nether_portal_frame(0, 203, 10000, "x"),
+            "setblock -7 203 9993 minecraft:crying_obsidian",
+            "tp @s 0.5 203 9997.35 0 28",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_nether_portals.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
             "predicate": {"light": {"light": value}},

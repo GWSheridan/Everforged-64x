@@ -2204,6 +2204,18 @@
     "source_sha256": "9d33baaf23d4f70ba25853303adf05cb84e4ed6eaf35d73ee2bd2d67161808a7",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/crying_obsidian.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.60.0-dev, Fancy graphics. Reviewed all six opaque faces and adjacent floor and wall blocks. Verified light level 10 and used the material for decorative portal corners. A crying obsidian edge prevented ignition until replaced with regular obsidian.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4709f04bac1c31f364912473663d2f603a8a1e2d37ef2581be70297dea49faeb",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (fused obsidian with violet veins and mineral tears)",
+    "source_sha256": "e351c779e35c3669caaac93878af080cb716faea28dd1f14c6a467494fe50669",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/cut_copper.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.14.0-dev, Fancy review of all four copper oxidation stages and their waxed variants, opaque faces and cut tuff caps, adjoining copper floors and walls, and mixed grates from the front, back and underneath",
@@ -3997,6 +4009,22 @@
     "sha256": "77dd194def5902bea11125822f31fc4f332acfd22395ab49c5c2b0050e4788a3",
     "source": "Original OpenAI ImageGen mineral inserts composited into Everforged netherrack",
     "source_sha256": "b082646d7705f49223daa270bd566679dda6c18ade6b8fde847081efe82046bc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/nether_portal.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.60.0-dev, Fancy graphics. Reviewed both axes, adjoining translucent panels, and the repeating current over pale and dark stone. Survival ignited a regular obsidian frame at light level 11 and travelled to the linked Nether frame and back.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "53795d857d9e80f2644e87c4aa571e3f9a122797e7f2c93fe3a5baeb0ff4d285",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (translucent violet current with a repeating 32-frame flow)",
+    "source_sha256": "a9f285aba941593c594cc4c3426ace874ec7ac831b5400ff46b84ea6ef7b45a0",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/nether_quartz_ore.png": {
