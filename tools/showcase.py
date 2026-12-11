@@ -4326,6 +4326,58 @@ def main():
     for name, commands in phase_3_nether_portals.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    end_frame_ring = (
+        [(x, 3, "north") for x in range(-1, 2)]
+        + [(x, -1, "south") for x in range(-1, 2)]
+        + [(-2, z, "east") for z in range(3)]
+        + [(2, z, "west") for z in range(3)]
+    )
+
+    phase_3_end_portals = {
+        "phase_3_end_portals_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 10316.5",
+        ],
+        "phase_3_end_portals_gallery": [
+            "fill -13 201 10301 13 214 10332 minecraft:smooth_stone hollow",
+            *[
+                f"setblock {x} 204 {z} minecraft:end_portal_frame[eye={eye},facing={facing}]"
+                for z, eye in ((10314, "false"), (10318, "true"))
+                for x, facing in zip((-6, -3, 0, 3), ("north", "east", "south", "west"))
+            ],
+            "setblock 8 204 10318 minecraft:end_gateway{Age:240L}",
+            "tp @s -1 208.9 10306.4 0 30",
+        ],
+        "phase_3_end_portals_below": [
+            "tp @s -1 202 10307.3 0 -4",
+        ],
+        "phase_3_end_portals_joins": [
+            *[
+                f"setblock {x} 204 {z} minecraft:end_portal_frame[eye={str((x + z) % 2 == 0).lower()},facing={facing}]"
+                for z in range(10323, 10327)
+                for x, facing in zip((-5, -4, -3, -2), ("north", "east", "south", "west"))
+            ],
+            "tp @s -3 207.2 10320.6 0 49",
+        ],
+        "phase_3_end_portals_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 10401.5",
+        ],
+        "phase_3_end_portals_use": [
+            "fill -8 202 10393 8 213 10410 minecraft:stone_bricks hollow",
+            "fill -2 205 10393 2 205 10395 minecraft:smooth_stone",
+            *[
+                f"setblock {x} 203 {10400 + z} minecraft:end_portal_frame"
+                f"[eye={str((x, z) != (0, -1)).lower()},facing={facing}]"
+                for x, z, facing in end_frame_ring
+            ],
+            "tp @s 0.5 203 10396.55 0 16",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_end_portals.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

@@ -159,6 +159,8 @@ Run `/function everforged:phase_3_nether_devices_enter`, then `phase_3_nether_de
 
 In a copy of the QA world, run `/function everforged:phase_3_nether_portals_enter`, then `phase_3_nether_portals_gallery` to inspect the portal on both axes and the crying obsidian sample. Run `phase_3_nether_portals_joins` for the repeated solid block faces. To test travel, run `phase_3_nether_portals_nether_enter` and `phase_3_nether_portals_nether_station` first. Then run `phase_3_nether_portals_overworld_enter` and `phase_3_nether_portals_overworld_station`, light the frame and enter it in Survival.
 
+Run `/function everforged:phase_3_end_portals_enter`, then `phase_3_end_portals_gallery` to see the eight frame states and the End gateway. Use `phase_3_end_portals_below` for the undersides and `phase_3_end_portals_joins` for adjoining frames. In a copy of the QA world, run `phase_3_end_portals_use_enter` and `phase_3_end_portals_use`, then insert an Eye of Ender in the remaining socket and enter the portal in Survival.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.

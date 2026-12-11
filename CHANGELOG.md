@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.61.0-dev
+
+- Added carved jade and limestone End portal frames with a recessed socket and a raised faceted green eye.
+- Added a starfield shared by the native End portal and End gateway renderers.
+- Added galleries for both eye states, rotated joins and the gateway, plus a Survival test for activating the portal and travelling to the End.
+
 ## 0.60.0-dev
 
 - Added crying obsidian with violet mineral veins, visible mineral tears and opaque edges that join on all six faces.

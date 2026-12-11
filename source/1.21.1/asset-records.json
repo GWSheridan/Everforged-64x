@@ -2657,6 +2657,42 @@
     "source_sha256": "476edc0a22feedea8b76ff8d4981f9f7d00e6d843dbb8b101c1fba146ac37b0f",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/end_portal_frame_eye.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.61.0-dev, Fancy graphics. Reviewed the visible faces of all eight frame states, including the raised iris, End stone undersides and adjoining rotated frames. Inserting the last Eye completed all nine portal blocks in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "0f4ec234a0279a0cfd7d8d945d408ecb355dad2f8c7c8f4d36bf04d530c2d7cb",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (faceted green iris and opaque raised eye faces)",
+    "source_sha256": "1bb40a8e393c9a54ea1cf75aaffccb18089f6e20636eb5290512d8c5ffd2acdc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/end_portal_frame_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.61.0-dev, Fancy graphics. Reviewed the visible faces of all eight frame states, including the raised iris, End stone undersides and adjoining rotated frames. Inserting the last Eye completed all nine portal blocks in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "x",
+    "seamless": true,
+    "sha256": "0c5d564fd4d8068646ce08cc259b2a205742ff83c36f261cb82958e982fc300b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matching jade courses and limestone, fitted to the 13-pixel native side UV)",
+    "source_sha256": "5b7ef409371d089bf1a8f43196a9bf64b77539631c742115e987879d0d0a3793",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/end_portal_frame_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.61.0-dev, Fancy graphics. Reviewed the visible faces of all eight frame states, including the raised iris, End stone undersides and adjoining rotated frames. Inserting the last Eye completed all nine portal blocks in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7844e4cca4fd571836603c69384bc46a60aae3e57adcda7f3526f51c7cffca60",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (carved jade socket and continuous top edges)",
+    "source_sha256": "9fdded6071855da3d9b18c1ded9e9bfc2001b4b741df5e3fb2fd21b19dbd1808",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/end_rod.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
@@ -7768,6 +7804,18 @@
     "sha256": "55b7a7f79677366b4e4e57ce6380bbc0738cf9fdb681cfb5bab4162c4c71d307",
     "source": "Original OpenAI ImageGen Phase 3 artwork (enchanting_book_cover, enchanting_book_pages)",
     "source_sha256": "6839c3f059c3f0e9f1785221c63723c6a13088b3f3fc0652da880f44f52b8474",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/end_portal.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.61.0-dev, Fancy graphics. Reviewed the moving starfield on the End portal and End gateway. The active portal measured light level 15 and carried the Survival player to the End arrival platform.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4f04d2f433e18481752c6f60b36a6b3cc92e216f1aa9e562b4713fc2a7ba0958",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (sparse starfield for the native End portal and gateway layers)",
+    "source_sha256": "631913517e7fbdb9adc58bcefcefdb08ec6131cf86446f2a335fff308b71d7f5",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/fishing_hook.png": {
