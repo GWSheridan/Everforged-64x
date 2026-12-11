@@ -4219,6 +4219,51 @@ def main():
     for name, commands in phase_3_redstone_lighting.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    phase_3_nether_devices = {
+        "phase_3_nether_devices_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:the_nether run tp @s 1 215 9060",
+        ],
+        "phase_3_nether_devices_gallery": [
+            "fill -15 198 9047 15 214 9072 minecraft:smooth_stone hollow",
+            *[
+                f"setblock {x} 203 9060 minecraft:respawn_anchor[charges={charges}]"
+                for charges, x in enumerate(range(-7, 6, 3))
+            ],
+            "setblock 8 203 9060 minecraft:lodestone",
+            "tp @s 1 202.05 9051 0 1",
+        ],
+        "phase_3_nether_devices_above": [
+            "tp @s 1 208.2 9052.4 0 38",
+        ],
+        "phase_3_nether_devices_below": [
+            "tp @s 1 199 9052.1 0 -22",
+        ],
+        "phase_3_nether_devices_joins": [
+            "fill -13 200 9074 13 212 9092 minecraft:smooth_stone hollow",
+            "fill -8 201 9080 -5 201 9084 minecraft:respawn_anchor[charges=0]",
+            "fill -4 201 9080 -1 201 9084 minecraft:respawn_anchor[charges=4]",
+            "fill 1 201 9080 8 201 9084 minecraft:lodestone",
+            "fill -8 201 9085 -5 204 9085 minecraft:respawn_anchor[charges=0]",
+            "fill -4 201 9085 -1 204 9085 minecraft:respawn_anchor[charges=4]",
+            "fill 1 201 9085 8 204 9085 minecraft:lodestone",
+            "tp @s 0 205 9075 0 25",
+        ],
+        "phase_3_nether_devices_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:the_nether run tp @s 0 215 9120",
+        ],
+        "phase_3_nether_devices_use": [
+            "fill -8 202 9113 8 208 9127 minecraft:polished_blackstone hollow",
+            "setblock -4 203 9120 minecraft:respawn_anchor[charges=0]",
+            "setblock 4 203 9120 minecraft:lodestone",
+            "tp @s -3.5 203 9117.35 0 21",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_nether_devices.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

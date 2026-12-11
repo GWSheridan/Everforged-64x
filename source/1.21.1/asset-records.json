@@ -3587,6 +3587,30 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/lodestone_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Bound a Survival compass and verified the stored lodestone position and dimension.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "54215d1416c61d9393e3f2ce1b33458721a29918ca624277626c265b370c69f6",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (continuous iron and magnetite bands)",
+    "source_sha256": "8bb6a1b8c2aa41968765d5f5e54ba6639a7d07ca0b1f48c0f1bb0d8aca978ada",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lodestone_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Bound a Survival compass and verified the stored lodestone position and dimension.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5478f67db59f42f7ea3c1a683798550a34e2c44c0852c58fb22d3d85b695e1fc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (carved compass rose in magnetite)",
+    "source_sha256": "d4361344636db9c55171f32c0299880bef415d2d557bdc540e6991b7ff793a57",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/loom_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
@@ -5252,6 +5276,106 @@
     "sha256": "b2401547a29a77638633efcd18f8fc91f4abb8b4cf86ecdff3c2cac04b8ebb44",
     "source": "Original OpenAI ImageGen Phase 3 artwork (repeater)",
     "source_sha256": "0091c96e2702e7cb692214390acb014041b713d21b43a6fd640c756082a11f6b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/respawn_anchor_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Observed all five charge states and the crystal pulse. Charged it from light level 0 to 15, set the spawn point, and respawned with one charge spent.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f9e4ea5fc152274606721a1cd1d86593b4f5b09c9b14c1fa83df74a2bee15fcd",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (solid violet obsidian underside)",
+    "source_sha256": "47e7626b62fc364f039b5ed59244c385f15fcf787983f707d326ad24dae73054",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/respawn_anchor_side0.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Observed all five charge states and the crystal pulse. Charged it from light level 0 to 15, set the spawn point, and respawned with one charge spent.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9d437e89ae0272afccae96bd3c3403ca74167a6b3ebd50391b44b2cab75def5e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dormant sockets set into a violet obsidian casing)",
+    "source_sha256": "47e7626b62fc364f039b5ed59244c385f15fcf787983f707d326ad24dae73054",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/respawn_anchor_side1.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Observed all five charge states and the crystal pulse. Charged it from light level 0 to 15, set the spawn point, and respawned with one charge spent.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "3bcfe554df3645dd2d2d05ed45a91c6ee8c54f509caa33d061371ea298ef630b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (obsidian casing with 1 active charge sockets)",
+    "source_sha256": "47e7626b62fc364f039b5ed59244c385f15fcf787983f707d326ad24dae73054",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/respawn_anchor_side2.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Observed all five charge states and the crystal pulse. Charged it from light level 0 to 15, set the spawn point, and respawned with one charge spent.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9fa39433950ed57bb0958ff68e52e1bc447b57438f377292038b31133d70adde",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (obsidian casing with 2 active charge sockets)",
+    "source_sha256": "47e7626b62fc364f039b5ed59244c385f15fcf787983f707d326ad24dae73054",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/respawn_anchor_side3.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Observed all five charge states and the crystal pulse. Charged it from light level 0 to 15, set the spawn point, and respawned with one charge spent.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "859365a765d9ea5cfba3db895fcb5e4ca55651d69d0d40d8c5ca97ec0316a3a4",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (obsidian casing with 3 active charge sockets)",
+    "source_sha256": "47e7626b62fc364f039b5ed59244c385f15fcf787983f707d326ad24dae73054",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/respawn_anchor_side4.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Observed all five charge states and the crystal pulse. Charged it from light level 0 to 15, set the spawn point, and respawned with one charge spent.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "302714f4f6474fb8d78e54a48d1c785dd5d80d0449bdc850f18c6364c11575bd",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (obsidian casing with 4 active charge sockets)",
+    "source_sha256": "47e7626b62fc364f039b5ed59244c385f15fcf787983f707d326ad24dae73054",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/respawn_anchor_top.png": {
+    "automated_validation": "passed",
+    "frame_size": [
+      64,
+      64
+    ],
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Observed all five charge states and the crystal pulse. Charged it from light level 0 to 15, set the spawn point, and respawned with one charge spent.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "647a9abe4c8eadf3deb3d668c154662877b070f488fcdc448186f59ac6689d40",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (crystal reservoir with a 32-frame violet pulse)",
+    "source_sha256": "b44fe348cd5b1beef80dbec49d1466dad3231aa1872b458df8d6e7ff82b6d495",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/respawn_anchor_top_off.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Observed all five charge states and the crystal pulse. Charged it from light level 0 to 15, set the spawn point, and respawned with one charge spent.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "b92d2418ad536fc0a666a911fed61aa925c956efb398ec21d7a87c1eb455f9a7",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dormant crystal reservoir)",
+    "source_sha256": "b44fe348cd5b1beef80dbec49d1466dad3231aa1872b458df8d6e7ff82b6d495",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/rooted_dirt.png": {

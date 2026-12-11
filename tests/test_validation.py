@@ -71,6 +71,21 @@ class PackTests(unittest.TestCase):
         self.assertEqual(self.errors("standard"), [])
         self.assertTrue(any("release approval" in error for error in self.errors("standard", release=True)))
 
+    def test_animated_respawn_anchor_cap_requires_an_opaque_replacement(self):
+        anchor = TEXTURES + "block/respawn_anchor_top.png"
+        self.config["minecraft_version"] = "1.21.1"
+        self.files[anchor] = self.files.pop(self.base)
+        self.files[anchor + ".mcmeta"] = self.files.pop(self.base + ".mcmeta")
+        native = self.inventory["textures"].pop(self.base)
+        self.inventory["textures"][anchor] = {**native, "alpha": "transparency"}
+        self.inventory["resources"] = [anchor, anchor + ".mcmeta"]
+        self.assertEqual(self.errors("standard"), [])
+
+        replacement = Image.open(BytesIO(self.files[anchor])).convert("RGBA")
+        replacement.putpixel((32, 32), (100, 70, 20, 160))
+        self.files[anchor] = encode(replacement)
+        self.assertTrue(any("translucent replacement pixels" in error for error in self.errors("standard")))
+
     def test_standard_forbids_materials(self):
         self.add_material()
         self.assertTrue(any("cannot contain PBR" in error for error in self.errors("standard")))

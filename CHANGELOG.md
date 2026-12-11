@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.59.0-dev
+
+- Added a violet obsidian respawn anchor with four visible charge sockets, a dormant top and a 32-frame crystal pulse.
+- Added banded magnetite lodestone faces with a carved compass rose.
+- Added Nether galleries for every charge state, matching floor and wall joins, and a Survival station for charging, respawning and compass binding.
+
 ## 0.58.0-dev
 
 - Added redstone lamps with matching brass frames and separate smoked-glass and glowing faces.

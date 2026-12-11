@@ -256,9 +256,13 @@ def validate_pack(files, config, edition, inventory, records, release=False):
                     raise ValueError("animated vanilla texture requires animation metadata")
                 if set(native["metadata_sections"]) - meta.keys():
                     raise ValueError("required vanilla metadata section is missing")
-                if native["alpha"] == "opaque" and alpha_min != 255:
+                alpha = native["alpha"]
+                # In 1.21.1 the anchor uses the solid render layer, including its animated cap.
+                if path == TEXTURES + "block/respawn_anchor_top.png" and config.get("minecraft_version") == "1.21.1":
+                    alpha = "opaque"
+                if alpha == "opaque" and alpha_min != 255:
                     raise ValueError("opaque vanilla asset has translucent replacement pixels")
-                if native["alpha"] == "transparency" and alpha_min == 255:
+                if alpha == "transparency" and alpha_min == 255:
                     raise ValueError("vanilla alpha layout has been lost")
                 downscale = rgba.resize(tuple(native["vanilla_size"]), resample=Image.Resampling.NEAREST)
                 if pixel_hash(rgba) == native["pixel_sha256"] or pixel_hash(downscale) == native["pixel_sha256"]:
