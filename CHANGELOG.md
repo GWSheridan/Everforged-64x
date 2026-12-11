@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.63.0-dev
+
+- Added an obsidian Ender Chest with a carved jade lid, bronze clasp and fitted interior.
+- Added matching shulker shell and particle artwork for the undyed box and all 16 dye colours, plus a new head on the atlas shared with living shulkers.
+- Added galleries for the closed and open shells, adjoining boxes and all facings, plus Survival storage and portability tests.
+
 ## 0.62.0-dev
 
 - Added opaque dragonscale artwork for the Dragon Egg with matching repeat edges.

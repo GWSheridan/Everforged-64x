@@ -163,6 +163,8 @@ Run `/function everforged:phase_3_end_portals_enter`, then `phase_3_end_portals_
 
 Run `/function everforged:phase_3_end_rewards_enter`, then `phase_3_end_rewards_gallery` to compare the Dragon Egg, both End crystal base states and the item. Use `phase_3_end_rewards_above`, `phase_3_end_rewards_below` and `phase_3_end_rewards_beam` for the exposed faces and beam. In a copy of the QA world, run `phase_3_end_rewards_use_enter` and `phase_3_end_rewards_use` to test egg relocation, torch recovery and crystal placement on obsidian in the End.
 
+Run `/function everforged:phase_3_end_storage_enter`, then `phase_3_end_storage_gallery` to see the Ender Chests, all shulker box colours and the living shulker. Use `phase_3_end_storage_palette` and `phase_3_end_storage_joins` for the full palette and adjoining shells. In a copy of the QA world, run `phase_3_end_storage_use_enter` and `phase_3_end_storage_use` to test shared Ender Chest contents and verify that a mined and replaced shulker box retains its items in Survival.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.

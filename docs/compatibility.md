@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.62.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for opaque Dragon Egg faces, rotating crystal layers, both base states, the beam and the item edge. Survival in the End verified egg teleportation, torch recovery and crystal placement on obsidian. The placed crystal rendered its target beam. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.63.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for the Ender Chest faces and open lid, all 17 shulker box variants open and closed, six box facings, adjoining shells and the living shulker. Survival confirmed shared Ender Chest contents and that the cyan shulker box kept its five emeralds after mining, pickup and replacement. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

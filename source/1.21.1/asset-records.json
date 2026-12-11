@@ -802,6 +802,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/black_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "8f8ff3205c7051499f61db6e591964afffabf61fac89ec99a372c7ff481772fc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (black matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/blackstone.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.11.0-dev, Fancy review in Basalt Deltas and Soul Sand Valley, mixed regular and cracked walls, exposed ends and undersides, and native glowstone lighting",
@@ -908,6 +920,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/blue_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "dee2ab769ff638311995307d4f7a61cc6c929bb54f959d22af42e690fbeff998",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (blue matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/bookshelf.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.26.0-dev, Fancy graphics. Reviewed bookshelf and lectern faces, undersides, joins and four orientations. Stored books in all six cubbies with comparator strengths 1 through 6. Turned the written book through three lectern pages, verified their signal levels, and checked a level-30 enchanting offer with the bookshelf ring.",
@@ -1003,6 +1027,18 @@
     "sha256": "48b6d42d4e840790ecbbdc20ef57933906cf0c7239eb773e19a31fdf92786f81",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "3d78fedb943b3845328d9711591f10a33a3a318ffe1fa15f5c32d319abed3553",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/brown_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "1831746def0f416ea5ba6210d3c0dd16479d67d8982b972538ddcafac5bc017c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (brown matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/budding_amethyst.png": {
@@ -2277,6 +2313,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/cyan_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4ea4a6ee6ae7ac562d2172423d5d25f74b7a5c48a9ea4330194bef6742efa68a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (cyan matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/dark_oak_leaves.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.6.0-dev, native Fancy graphics gallery, mushrooms, layered canopy, solid underside and repeatable surface captures",
@@ -3212,6 +3260,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/gray_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5265024f475df5f5c17bcf2bea2863267c1c159272d4f654131e2f28eb083560",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (gray matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/green_candle.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
@@ -3234,6 +3294,18 @@
     "sha256": "b973c5877a8690046f9a6ffcb4d182ced1e9b374ef46c3295a3afbc6ea4d4b92",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/green_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "fdfdb621729ca3b41f878095b537ee92474486e831ece1dba65251bd28644b68",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (green matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/grindstone_pivot.png": {
@@ -3551,6 +3623,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/light_blue_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "e5cb728be09f0c0954b7247ede4017451208c9e74b5127d2ac26f978e2600464",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (light blue matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/light_gray_candle.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
@@ -3573,6 +3657,18 @@
     "sha256": "31834cac030880d3f14203337ed62d87908799af1233c7a8080de66e906fe991",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/light_gray_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ac1ed10364275e45c8956f1af1b7c6ca5b8b0fd045314da0215b5517d501bbf8",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (light gray matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/lightning_rod.png": {
@@ -3645,6 +3741,18 @@
     "sha256": "3652f866933c6f17b4ebc043d32052be49f642a1e5ad422973e0cdcfa7796075",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lime_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9a1d100c88c94fa87ad4cb33a712f137efb3630b3cfef45cca48ec00a62624ab",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (lime matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/lodestone_side.png": {
@@ -3742,6 +3850,18 @@
     "sha256": "6bf782880e8bb37505f836b09a7c471c3e2ec685ee5f2286535240c4b22ae74a",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (matched dyed wax with a lit wick)",
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/magenta_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "be34b7d3a54ff10a3c7cd5dbcb830f6e79f3cadf117b83f4116fde806f8f085a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (magenta matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/magma.png": {
@@ -4334,6 +4454,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/orange_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7095c43a399257063113833aeda0968dd031072ce6c9176004cb0e1004b26487",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (orange matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/oxeye_daisy.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.3.0-dev, Fancy daylight, native gallery, grove, underside and leaf depth captures",
@@ -4560,6 +4692,18 @@
     "sha256": "9df66523ae450ab03d918ca7e1d0f2fd586bd7937f4dadd5404f1072cd2e6c1b",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "b55a388524e4523b72c62f7042c5fc27f4d5adc27bf62fc144d78704b3d9bc97",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/pink_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "7347a1775eeb9e340cdd71143d36659b9dae5c4a81d8db99fc71e251f2abd7e7",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (pink matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/pink_terracotta.png": {
@@ -4983,6 +5127,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/purple_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5f61adedcd3a9edba89bbe1f3c722b33f5048f3ade4321533befd278f228f90b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (purple matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/purpur_block.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.13.0-dev, Fancy review in the End Highlands of End stone and purpur joints and cut ends, all end rod orientations, upright and branching chorus, all blossom ages, and both held fruit sprites",
@@ -5197,6 +5353,18 @@
     "sha256": "673326769bfb9cc357684c07a8d69e8e3963e3c31f3df9fce7206ddbd26f24ba",
     "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
     "source_sha256": "449e636a8df730599e9ea631e1a125f33dd57156b2a088183a654273e5d0bfed",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/red_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "8df9e2d418b4f56cc46a6277ee46a39e2929460e8f9f4fcb5a69393930566afe",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (red matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/redstone_dust_dot.png": {
@@ -5791,6 +5959,18 @@
     "sha256": "c77e8ec2ce133d8ee2a478b3af2abc33fc17e3ec7755e70580a24ef181eecaab",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "10b0382714320cfdfaf0fa26eae91b80547ba4e0341b1297c3fb9fa1d7af6ee0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "26804574bc2a44c67026737ac4eb3153b81086a8fe0786affacbe729e82c2964",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (undyed matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/small_amethyst_bud.png": {
@@ -7366,6 +7546,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/white_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "8bea190ca2a170534e0eb198a2a845664623283982cdc688bb45283133d47ee3",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (white matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/white_terracotta.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
@@ -7402,6 +7594,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/yellow_shulker_box.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "8c0a66873eedbd2dccdf848f810bda61b9b3877213262fa58cf44c561543ebee",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (yellow matching opaque shulker box particle material)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/beacon_beam.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed the crystal and clear casing, white and stained beams, and a paid Speed effect from a tier-one beacon in Survival.",
@@ -7412,6 +7616,17 @@
     "sha256": "2f684cb369699e45fdfbe69b4ceb2bc9cda92d53c8aa15b1dd6313e502f55348",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (neutral scrollable beam for stained-glass colour)",
     "source_sha256": "9dbd3d425da902b6bf2afd2deed6c195863f87fb6d246a002037ff679fed3bf2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/chest/ender.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed four facings, lid, clasp, rear and underside, and the open interior. Survival stored seven amethyst shards in the first Ender Chest and retrieved them through a second.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "7a1a500cd7ae91185dba4a33b2e067a1b9f348023664cca3c6b28b6b422b89b5",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (obsidian walls and engraved jade lid with fitted bronze clasp and closed interior)",
+    "source_sha256": "f0ddad51f023e5abed51f8f52da4c6f7f04b820b7e9820eedcea385a300de750",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/conduit/base.png": {
@@ -7911,6 +8126,193 @@
     "sha256": "1fd990a175116526bdefa8fcdea4bd52417e5452b89d58c83bc135be85a0c9ec",
     "source": "Original OpenAI ImageGen Phase 3 Wind Charge projectile UV atlas artwork, fitted to Minecraft 1.21.1",
     "source_sha256": "b796b44d70b7cd68912c121f642f749ab1f7089719c6a5c993eb05a33b490adf",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "68103dbf176ac6176d1ab0f4538cf0f6489a326792fe3db4c8b6e25ddc561feb",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (undyed chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_black.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "5df2f85565d80de705613b21311389c1d0a186e59ca6861b9f1e983be6803311",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (black chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_blue.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "4258a0c010b097cfcd1a644175f7557c78adfd588c0c909efc6acca1a4deecb9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (blue chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_brown.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "11d7f3642464a0b6eb5b4509a72f1f1f0e23e5de4984eddec84462f13c922825",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (brown chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_cyan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "1a7b1127f362b54756aca87d69fc1e9f08cb37b732f8889453b466e81a92c17e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (cyan chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_gray.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "20a06c9843e7a7aa51b07507a39179306cf86c875790eca4b9cee6cddc650603",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (gray chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_green.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "8e8de3556a54ae6c0122fc6737aa3266c6a9cb0bb139f9bb045af61fe8261d88",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (green chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_light_blue.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "ce21ee7e3f8df8f44bbf241ca019dcae10c558b93efd12a42654f04d215278cb",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (light blue chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_light_gray.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "bd531d825b157735ef7bc5b32d88cf0f09fae8d207e84cfc78daf53a4b1305c6",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (light gray chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_lime.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "8587468d59cd3f0f61cbbba0165ff375d9fe0996cb3d969ab19e02037aebdbff",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (lime chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_magenta.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "cd97fe96d73864e084003167135a9002307a9868b72b9c6f923bcb8afeef852b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (magenta chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_orange.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "7c498ac2c2fe1a7c68498ca9cbc79a0dab2f0c702faed61bdcee09b5ce51b557",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (orange chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_pink.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "6b9d7f5dd22c7b76b70bfdb19b177796ec79caa2bc14dcc14b4472ca043cb225",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (pink chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_purple.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "d4c8180d9bd12dc3cb3719ece4902dc5add2a03bde0e14872e93b5a52ef2ae97",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (purple chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_red.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "a0fd86304b5102a64a809b3254e4e494182004a9164b061c357a98bf22684729",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (red chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_white.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "d1cb75fd926aafb709389ee7010f9d8f4b098a3e20b6738dbfd4656ef160b18e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (white chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/shulker/shulker_yellow.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "2eb56c95f25ab18509c8187e564e78dc9fc0361bdcaba68d0f169f1712c7d5f0",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (yellow chitin on native shell and lid faces with a shared ivory shulker head)",
+    "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/amethyst_shard.png": {

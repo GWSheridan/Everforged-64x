@@ -4420,6 +4420,60 @@ def main():
     for name, commands in phase_3_end_rewards.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    shulker_colours = (
+        "", "white", "light_gray", "gray", "black", "brown", "red", "orange", "yellow",
+        "lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink",
+    )
+    phase_3_end_storage = {
+        "phase_3_end_storage_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 217 10954.5",
+        ],
+        "phase_3_end_storage_gallery": [
+            "fill -13 201 10935 13 216 10975 minecraft:smooth_stone hollow",
+            "kill @e[tag=everforged_end_storage_shulker]",
+            *[
+                f"setblock {x} 204 10947 minecraft:ender_chest[facing={facing}]"
+                for x, facing in zip((-7, -3, 1, 5), ("north", "east", "south", "west"))
+            ],
+            "setblock -1 204 10949 minecraft:ender_chest[facing=north]",
+            "setblock 0 204 10949 minecraft:ender_chest[facing=north]",
+            *[
+                f"setblock {2 * (index % 9) - 8} 204 {10956 + 3 * (index // 9)} minecraft:"
+                f"{colour + '_' if colour else ''}shulker_box[facing=up]"
+                for index, colour in enumerate(shulker_colours)
+            ],
+            "fill -4 204 10964 0 204 10966 minecraft:cyan_shulker_box[facing=up]",
+            *[
+                f"setblock {x} 204 10970 minecraft:{colour}_shulker_box[facing={facing}]"
+                for x, colour, facing in zip(range(-6, 6, 2), shulker_colours[11:17],
+                                             ("down", "north", "east", "south", "west", "up"))
+            ],
+            'summon minecraft:shulker 9.5 202 10947.5 {NoAI:1b,Silent:1b,Invulnerable:1b,PersistenceRequired:1b,Peek:100b,Rotation:[180f,0f],Tags:["everforged_end_storage_shulker"]}',
+            "tp @s -0.5 205 10938.8 0 15",
+        ],
+        "phase_3_end_storage_palette": [
+            "tp @s 0.5 208.1 10947.8 0 34",
+        ],
+        "phase_3_end_storage_joins": [
+            "tp @s -0.3 207.7 10959.8 21 43",
+        ],
+        "phase_3_end_storage_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 11040.5",
+        ],
+        "phase_3_end_storage_use": [
+            "fill -10 202 11029 11 212 11052 minecraft:smooth_stone hollow",
+            "setblock -6 203 11040 minecraft:ender_chest[facing=north]",
+            "setblock -2 203 11040 minecraft:ender_chest[facing=north]",
+            "setblock 3 203 11040 minecraft:cyan_shulker_box[facing=up]",
+            "tp @s -5.5 203 11037.3 0 19",
+            "gamemode creative @s",
+        ],
+    }
+    for name, commands in phase_3_end_storage.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
