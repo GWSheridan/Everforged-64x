@@ -12,6 +12,7 @@ ASSETS = Path(__file__).resolve().parents[1] / "source/1.21.1/shared/assets/mine
 ROOT_MODELS = (
     "bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick", "brush",
     "breeze_rod", "wind_charge", "mace", "end_crystal",
+    "minecart", "chest_minecart", "hopper_minecart",
     "bolt_armor_trim_smithing_template", "flow_armor_trim_smithing_template", "ominous_bottle",
     "lantern", "torch", "chain", "soul_lantern", "soul_torch", "campfire", "soul_campfire",
     "cake", *CANDLE_ITEMS,

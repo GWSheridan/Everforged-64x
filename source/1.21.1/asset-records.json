@@ -363,6 +363,32 @@
     "source_sha256": "ca906f7b6d2f86135cbd4bafe5e1cc50ed99118a00962e99af09ccb55709448b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/activator_rail.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the rail track joins and active and idle states. A powered cart climbed and rounded a bend, the detector signalled at strength 15, and the activator toggled hopper pickup.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "y",
+    "seamless": true,
+    "sha256": "6b0b6003af84fcaebeee17004d1be38309c9d82f8da2949e506dae1fe43af042",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
+    "source_sha256": "6b66df8c8582ec26d9d6184e2f7393380c58b4aeec0e05e6c88e1f9227ecc375",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/activator_rail_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the rail track joins and active and idle states. A powered cart climbed and rounded a bend, the detector signalled at strength 15, and the activator toggled hopper pickup.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "y",
+    "seamless": true,
+    "sha256": "5ee0c290416ede40e6cc752298a6ee9002dea1999a4721431da1c5475934b04c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
+    "source_sha256": "6b66df8c8582ec26d9d6184e2f7393380c58b4aeec0e05e6c88e1f9227ecc375",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/amethyst_block.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.37.0-dev, Fancy graphics. Reviewed the solid joins and visually inspected every growth stage on floor and wall. A Survival iron pickaxe harvested four shards from a mature cluster.",
@@ -2564,6 +2590,32 @@
     "sha256": "25cfe1f070ed290cd444ef0aaf18eda3c36c090ff122b4f4d6bc7948b17dad9f",
     "source": "OpenAI ImageGen original for deepslate_top",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/block/detector_rail.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the rail track joins and active and idle states. A powered cart climbed and rounded a bend, the detector signalled at strength 15, and the activator toggled hopper pickup.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "y",
+    "seamless": true,
+    "sha256": "91cab67fa5a942cad3cc9fb6aeb30e3fd1b5f631faf48dc1451ca9afe2f696c9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
+    "source_sha256": "6b66df8c8582ec26d9d6184e2f7393380c58b4aeec0e05e6c88e1f9227ecc375",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/detector_rail_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the rail track joins and active and idle states. A powered cart climbed and rounded a bend, the detector signalled at strength 15, and the activator toggled hopper pickup.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "y",
+    "seamless": true,
+    "sha256": "ff3ac9f7c7928ecc5fc2a9b0c0cb5e529026492199ec97e70e84034a491c93fc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
+    "source_sha256": "6b66df8c8582ec26d9d6184e2f7393380c58b4aeec0e05e6c88e1f9227ecc375",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/diamond_ore.png": {
     "automated_validation": "passed",
@@ -5079,6 +5131,32 @@
     "source_sha256": "cf7e169b3e75edb28b8e5a21abb325df0606a8c7c0611d063b7b33d7630e07c5",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/powered_rail.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the rail track joins and active and idle states. A powered cart climbed and rounded a bend, the detector signalled at strength 15, and the activator toggled hopper pickup.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "y",
+    "seamless": true,
+    "sha256": "e555a33e31eb5bb55dae81552d3657b12b96a1b82ae9550da4a7695027cbf8fa",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
+    "source_sha256": "6b66df8c8582ec26d9d6184e2f7393380c58b4aeec0e05e6c88e1f9227ecc375",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/powered_rail_on.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the rail track joins and active and idle states. A powered cart climbed and rounded a bend, the detector signalled at strength 15, and the activator toggled hopper pickup.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "y",
+    "seamless": true,
+    "sha256": "ee30877a2aa1f86343339034f44a94cf939b33de7fdf0e4894cefef6d8b25afa",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
+    "source_sha256": "6b66df8c8582ec26d9d6184e2f7393380c58b4aeec0e05e6c88e1f9227ecc375",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/pumpkin_side.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.55.0-dev, Fancy graphics. Reviewed front, side, back, crown and blossom-end faces, all four rotations and adjoining floor and wall runs. In Survival, sheared pumpkins on two sides, verified four seeds, harvested a carved pumpkin, crafted a jack-o-lantern from it and a torch, and measured light level 15 after placing it.",
@@ -5245,6 +5323,30 @@
     "sha256": "d4396339f4e7bb38c2e72808b32682fbd193453b8ef84e8902f75b35e8e10188",
     "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
     "source_sha256": "35e6f33c852b3edce48fd34c6c1c930e184b4253508dc4f74c65f750cabd888b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/rail.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the rail track joins and active and idle states. A powered cart climbed and rounded a bend, the detector signalled at strength 15, and the activator toggled hopper pickup.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seam_axes": "y",
+    "seamless": true,
+    "sha256": "296e694ff7361c4ad9aca9961d92e31b35666daeacd98b84c8bf8de7a3d9e8f2",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
+    "source_sha256": "b1c12a5a9897cf7a815d6b23af6110aba84ac5767289023b72bdb45b75117bfc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/rail_corner.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the rail track joins and active and idle states. A powered cart climbed and rounded a bend, the detector signalled at strength 15, and the activator toggled hopper pickup.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "7aa31a2466a172a77886430250dbb620f1a6f8a2dcb3fc375b9e717f7593bc28",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
+    "source_sha256": "b1c12a5a9897cf7a815d6b23af6110aba84ac5767289023b72bdb45b75117bfc",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/red_candle.png": {
@@ -8146,6 +8248,17 @@
     "source_sha256": "838209a30529d766d6489e75f8cf4d9728eb802363fa9b85b0b4bb40cc7b8092",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/entity/minecart.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the cart hull, underside and the three item models. The chest cart opened its 27-slot inventory in Survival, and the hopper cart collected three gold ingots after the activator switched off.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "73bb20d8d832db43ed3ed9d311f57aee9a436a1cc7963ed960dcf450c1906c48",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (closed iron cart hull, underside, side rim and inner floor)",
+    "source_sha256": "f2cc6d582944123a4cb93b1671f7dd1b76214f91317fc1f11a96ac2897a6641d",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/entity/projectiles/arrow.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.33.0-dev, Fancy graphics. Checked the idle and three draw sprites for the bow and crossbow, both loaded crossbow sprites, and the ordinary arrow item and embedded projectile. The bow and crossbow each consumed and fired one ordinary arrow. The crossbow also loaded and launched an offhand firework.",
@@ -8698,6 +8811,17 @@
     "sha256": "e70f94e72f7b131f9c70ac89122f13fcd14115ab71e96e60d1221615851ff49c",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft 1.21.1 (wrought-iron chain held and inventory sprite)",
     "source_sha256": "8a5d741144dc88b28307763490d5fd7354e6d1872ddf87076b1d3717017f722b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/chest_minecart.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the cart hull, underside and the three item models. The chest cart opened its 27-slot inventory in Survival, and the hopper cart collected three gold ingots after the activator switched off.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "9bb6c226b184ec2a068b47ad91f2b34904dae13eaa927904af72fae20822dbe3",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (finished minecart sprite with transparent silhouette)",
+    "source_sha256": "9e61c086288c2941c11cca9fb8226f167c2d6e5d9f58587a736030399882599d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/chorus_fruit.png": {
@@ -9976,6 +10100,17 @@
     "source_sha256": "3217910b605eddb094fb4b6391ee06e16e1b6a1f38174b08b233233b8969d5e4",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/hopper_minecart.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the cart hull, underside and the three item models. The chest cart opened its 27-slot inventory in Survival, and the hopper cart collected three gold ingots after the activator switched off.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "c64a67feb2d4076a7c87c9ae4949a95d0ab7fe8c79d9101a1e33d21692e8eec2",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (finished minecart sprite with transparent silhouette)",
+    "source_sha256": "9cc7eb5c8f79192da5cb816c1617c1f5b259bdd0166aa475f9c39c1d840afe53",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/howl_pottery_sherd.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.40.0-dev, Fancy graphics. Excavated all seven sherds from the seeded vanilla rare Trail Ruins loot table. Reviewed each sherd and matching placed pot motif and crafted and placed a pot using four excavated sherds.",
@@ -10137,6 +10272,17 @@
     "sha256": "fb32ef3ad0523a3f5be3720ca7c49a9cbba3ed2d78fbf2126a97154dc9c1a4e7",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "df10e0491c666309f8e14bb663d25efec786df2c0d9efd4e5ed5d2772b786e39",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/minecart.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.65.0-dev, Fancy graphics. Reviewed the cart hull, underside and the three item models. The chest cart opened its 27-slot inventory in Survival, and the hopper cart collected three gold ingots after the activator switched off.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "f826dbcda78a2aa5e0aa673f19cf5c335687eb1cc584f853a604842a4e65b419",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (finished minecart sprite with transparent silhouette)",
+    "source_sha256": "32c9e8f5d51503f4ea78b99a76898a648be7f5f50734a5438d97fb2ff52d3070",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/miner_pottery_sherd.png": {

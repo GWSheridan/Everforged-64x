@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.65.0-dev
+
+- Added forged rails and oak sleepers with matching ends on straights, corners and slopes.
+- Added distinct inactive and active artwork for powered, detector and activator rails.
+- Added a closed iron minecart hull and matching plain, chest and hopper minecart item models.
+- Added a rail gallery and tests for powered travel, detector output, cart storage and activator-controlled pickup.
+
 ## 0.64.0-dev
 
 - Added oak walls, bronze fittings and dark wood interiors for single and double chests.

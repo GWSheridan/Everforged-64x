@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.64.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all exposed regular and trapped chest faces and centre joins. Survival verified 27-slot singles, 54-slot doubles, synchronized lid motion and strength 1 from open trapped chests. Closing returned the signal to 0, and regular chest circuits stayed at 0. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.65.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for track joins, the cart hull and item sprites. A powered cart climbed and rounded a bend while an unpowered control stayed put. The detector gave strength 15 and reset after removal. Survival verified the chest cart inventory and three gold ingots collected after the activator re-enabled the hopper cart. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

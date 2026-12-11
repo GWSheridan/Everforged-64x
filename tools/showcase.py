@@ -4535,6 +4535,68 @@ def main():
     for name, commands in phase_3_chests.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    phase_3_rails = {
+        "phase_3_rails_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 11760.5",
+        ],
+        "phase_3_rails_gallery": [
+            "fill -13 201 11744 13 216 11778 minecraft:smooth_stone hollow",
+            "kill @e[tag=everforged_rail_gallery]",
+            "fill -10 202 11752 10 202 11762 minecraft:smooth_stone",
+            "fill -9 203 11754 -6 203 11754 minecraft:rail[shape=east_west]",
+            "setblock -5 203 11754 minecraft:rail[shape=south_west]",
+            "fill -5 203 11755 -5 203 11756 minecraft:rail[shape=north_south]",
+            "setblock -5 203 11757 minecraft:rail[shape=north_east]",
+            "fill -4 203 11757 8 203 11757 minecraft:rail[shape=east_west]",
+            "setblock -4 203 11757 minecraft:powered_rail[shape=east_west]",
+            "setblock -2 202 11757 minecraft:redstone_block",
+            "setblock -2 203 11757 minecraft:powered_rail[shape=east_west]",
+            "setblock 0 203 11757 minecraft:detector_rail[shape=east_west]",
+            "setblock 1 203 11757 minecraft:detector_rail[shape=east_west]",
+            "setblock 4 203 11757 minecraft:activator_rail[shape=east_west]",
+            "setblock 7 202 11757 minecraft:redstone_block",
+            "setblock 7 203 11757 minecraft:activator_rail[shape=east_west]",
+            "fill -7 203 11761 4 203 11761 minecraft:rail[shape=east_west]",
+            "fill 1 203 11761 4 203 11761 minecraft:smooth_stone",
+            "setblock 0 203 11761 minecraft:rail[shape=ascending_east]",
+            "fill 1 204 11761 4 204 11761 minecraft:rail[shape=east_west]",
+            'summon minecraft:minecart -7.5 203.1 11754.5 {Tags:["everforged_rail_gallery"]}',
+            'summon minecraft:chest_minecart 1.5 203.1 11757.5 {Tags:["everforged_rail_gallery"]}',
+            'summon minecraft:hopper_minecart -3.5 203.1 11761.5 {Tags:["everforged_rail_gallery"]}',
+            'summon minecraft:minecart 9.5 205.2 11767.5 {NoGravity:1b,Tags:["everforged_rail_gallery"]}',
+            'summon minecraft:item_display 3.5 205 11768.5 {item:{id:"minecraft:minecart",count:1},Tags:["everforged_rail_gallery"]}',
+            'summon minecraft:item_display 0.5 205 11768.5 {item:{id:"minecraft:chest_minecart",count:1},Tags:["everforged_rail_gallery"]}',
+            'summon minecraft:item_display -2.5 205 11768.5 {item:{id:"minecraft:hopper_minecart",count:1},Tags:["everforged_rail_gallery"]}',
+            "tp @s -1 208 11747.6 0 32",
+        ],
+        "phase_3_rails_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 11849.5",
+        ],
+        "phase_3_rails_use": [
+            "fill -14 202 11834 13 213 11864 minecraft:smooth_stone hollow",
+            "setblock -11 203 11840 minecraft:smooth_stone",
+            "fill -10 203 11840 -4 203 11840 minecraft:powered_rail[shape=east_west]",
+            "setblock -3 203 11840 minecraft:powered_rail[shape=ascending_east]",
+            "fill -2 203 11840 4 203 11840 minecraft:smooth_stone",
+            "fill -2 204 11840 3 204 11840 minecraft:rail[shape=east_west]",
+            "setblock 4 204 11840 minecraft:rail[shape=south_west]",
+            "fill 4 203 11841 4 203 11846 minecraft:smooth_stone",
+            "fill 4 204 11841 4 204 11845 minecraft:rail[shape=north_south]",
+            "setblock 4 204 11846 minecraft:smooth_stone",
+            "setblock -11 203 11844 minecraft:smooth_stone",
+            "fill -10 203 11844 -7 203 11844 minecraft:powered_rail[shape=east_west]",
+            "setblock -4 203 11851 minecraft:detector_rail[shape=east_west]",
+            "setblock -4 203 11852 minecraft:redstone_wire",
+            "setblock -4 203 11853 minecraft:redstone_lamp",
+            "setblock 4 203 11857 minecraft:activator_rail[shape=east_west]",
+            "tp @s 0.5 207 11835.8 0 22",
+        ],
+    }
+    for name, commands in phase_3_rails.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

@@ -167,9 +167,11 @@ Run `/function everforged:phase_3_end_storage_enter`, then `phase_3_end_storage_
 
 Run `/function everforged:phase_3_chests_enter`, then `phase_3_chests_gallery` to compare both chest families and inspect the double joins. Use `phase_3_chests_facings` and `phase_3_chests_below` for the rotated models and undersides. In a copy of the QA world, run `phase_3_chests_use_enter` and `phase_3_chests_use` to open and close the single and double chests in Survival and compare the adjacent dust and lamps.
 
+Run `/function everforged:phase_3_rails_enter`, then `phase_3_rails_gallery` to compare straight and curved joins, the slope, all three redstone rail states and the cart art. In a copy of the QA world, `phase_3_rails_use_enter` and `phase_3_rails_use` build the powered route, the unpowered control, the detector lamp and the activator pickup bay.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
-If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, minecart, chest minecart, hopper minecart, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 
