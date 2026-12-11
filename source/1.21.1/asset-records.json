@@ -1400,6 +1400,54 @@
     "source_sha256": "67e574435d0dc203bcf0ee5ff7e5110897ec23c5f4a5ad77d096df88f7e42096",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/chain_command_block_back.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "deb0af68e2a688b8f60cd00a94089b68c6f6f7fdf34006eaff3057976944c0ea",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (chain command block back, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "249f63d181e143b698bf4d94aee1eec4f501440efcf44fcdbd1385e6183274d8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chain_command_block_conditional.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "dbba894c0b7c6475c37a6c17688ab70c8e13d83c3090d4e9d0552d7c9d79d902",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (chain command block conditional, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "ff7a16cc048245c2dfda3c0e8e7db565b9ee36d99c108b0306d1ec2c25cbac3e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chain_command_block_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "40a7d0011b0f806983abae95cd834c4c90cca2123be2d067d6f687dcb449d3f2",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (chain command block front, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "8070bcd895e53e993a4b60368c00bbd71c3f8fca94a513ea844c3ba60b8ce0be",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/chain_command_block_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "2bc44b4f1c389dbb65e46b0421e13eadd8ff8340bccbd49e33f1a6ab76300068",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (chain command block side, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "dcb4141fa5261e06025cb5cb1f51c4714fc72e428e53b691d9aa3d4b7f728f8c",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/cherry_leaves.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.8.0-dev, native Fancy graphics gallery, all petal placements and held sprite, layered canopy, exposed faces and adjoining floors and walls",
@@ -1756,6 +1804,54 @@
       "cocoa_stem": "c3eefb78f5ed9d9c5098e8c4db15ac4a5440d44bce65fad3659b97ff90b66153"
     },
     "source_sha256": "e27966b667cf4121f2efeaf2ab9e49e448e25e894df0bbabf3f8019f236e5e9c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/command_block_back.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "a63ec28205d56345c5dcc0a8217e4d2e91ecf2312d0562cd234133b627a4043e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (command block back, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "249f63d181e143b698bf4d94aee1eec4f501440efcf44fcdbd1385e6183274d8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/command_block_conditional.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "05bd13e284092afd0f86fd9abb861c485eeb4b86a4724eda218b4f424ee78745",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (command block conditional, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "ff7a16cc048245c2dfda3c0e8e7db565b9ee36d99c108b0306d1ec2c25cbac3e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/command_block_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "05cfceb8304fef39a3dedaef4d6623ebbfb886bea7ff7a9370e12cbe702f1bb8",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (command block front, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "8070bcd895e53e993a4b60368c00bbd71c3f8fca94a513ea844c3ba60b8ce0be",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/command_block_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "3c2e09d4666a52202d2bef5627bfc0671e44e31fa52ee1b58ec86a7d738d650c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (command block side, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "dcb4141fa5261e06025cb5cb1f51c4714fc72e428e53b691d9aa3d4b7f728f8c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/comparator.png": {
@@ -5624,6 +5720,54 @@
     "source_sha256": "0091c96e2702e7cb692214390acb014041b713d21b43a6fd640c756082a11f6b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/repeating_command_block_back.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c5cbf94956c58735e59d971ab6483cb48e22a3ac1a67a980f0bd144b84df76e1",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (repeating command block back, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "249f63d181e143b698bf4d94aee1eec4f501440efcf44fcdbd1385e6183274d8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/repeating_command_block_conditional.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "d2c33a6e42be2599f0505831dfb7c287739b1d6fc2af8dd1f5908f887c39d2d1",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (repeating command block conditional, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "ff7a16cc048245c2dfda3c0e8e7db565b9ee36d99c108b0306d1ec2c25cbac3e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/repeating_command_block_front.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "07af49fba4b463a9e31d67362669523504a918fcdacfdd56f994083818ea1de7",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (repeating command block front, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "8070bcd895e53e993a4b60368c00bbd71c3f8fca94a513ea844c3ba60b8ce0be",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/repeating_command_block_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed opaque fronts, backs, sides and conditional chevrons, adjoining surfaces and lamp animation. Verified impulse, conditional chain and repeating execution with redstone in the showcase.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "d0da6920af5c85c82e567d8ecebd5f6e444ae4ebe232c4d21cc41edecb7138b3",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (repeating command block side, four animated lamp frames and rotation-matched edges)",
+    "source_sha256": "dcb4141fa5261e06025cb5cb1f51c4714fc72e428e53b691d9aa3d4b7f728f8c",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/respawn_anchor_bottom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.59.0-dev, Fancy graphics. Reviewed solid faces and floor and wall joins in the Nether. Observed all five charge states and the crystal pulse. Charged it from light level 0 to 15, set the spawn point, and respawned with one charge spent.",
@@ -9407,6 +9551,17 @@
     "sha256": "750f29baa6a7e3e1f5db5b0c9f40b71b29c1f72bebd8925bbc40f23e265144e5",
     "source": "OpenAI ImageGen original for coal",
     "stage": "automated_validation_passed"
+  },
+  "assets/minecraft/textures/item/command_block_minecart.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.67.0-dev, Fancy graphics. Reviewed the cart cargo, inventory icon and closed sprite edges. The command ran on the powered activator and stopped after the signal was removed.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "200b0648818a6a86a81e9c12d591519d2b4a07847ee08ab97743141be2c6145a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (programmable terracotta cargo in a forged iron minecart)",
+    "source_sha256": "a5a39946c9404a741efcdd4b441fc0a26c75ce00e2f97a830116f37a84ddfdac",
+    "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/comparator.png": {
     "automated_validation": "passed",

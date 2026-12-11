@@ -4650,6 +4650,63 @@ def main():
     for name, commands in phase_3_utility_carts.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    command_blocks = ("command_block", "chain_command_block", "repeating_command_block")
+    command_gallery = [
+        "fill -14 202 12236 14 216 12273 minecraft:smooth_stone hollow",
+        "kill @e[tag=everforged_command_gallery]",
+        "setblock 0 205 12246 minecraft:command_block[facing=north]",
+        "setblock 8 203 12248 minecraft:rail[shape=east_west]",
+        'summon minecraft:command_block_minecart 8.5 203.1 12248.5 {Tags:["everforged_command_gallery"]}',
+        'summon minecraft:item_display 10.5 204.5 12248.5 {item:{id:"minecraft:command_block_minecart",count:1},Tags:["everforged_command_gallery"]}',
+    ]
+    for block, x in zip(command_blocks, (-6, -1, 4)):
+        command_gallery.append(f"fill {x} 204 12253 {x + 2} 206 12253 minecraft:{block}[facing=east]")
+        command_gallery.append(f"fill {x} 204 12254 {x + 2} 204 12256 minecraft:{block}[facing=north]")
+        command_gallery.append(f"setblock {x + 1} 209 12250 minecraft:{block}[facing=down]")
+    facings = ("up", "east", "north", "south", "west", "down")
+    for level, block in enumerate(command_blocks):
+        for x, facing in zip(range(-10, 11, 4), facings):
+            y = 204 + 3 * level
+            for z, conditional in ((12262, "false"), (12266, "true")):
+                command_gallery.append(f"setblock {x} {y} {z} minecraft:{block}[facing={facing},conditional={conditional}]")
+    command_gallery.append("tp @s 0.5 205 12241.8 0 8")
+    command_use = [
+        "fill -14 202 12324 14 211 12348 minecraft:smooth_stone hollow",
+        "kill @e[tag=everforged_command_test]",
+        "gamerule commandBlockOutput false",
+        "scoreboard objectives add everforged_cmd dummy",
+        "setblock -8 203 12331 air",
+        "setblock -8 203 12336 air",
+        "setblock 0 203 12335 air",
+        "setblock 6 202 12335 minecraft:smooth_stone",
+        "setblock 6 203 12335 minecraft:activator_rail[shape=east_west]",
+    ]
+    for name in ("impulse", "chain", "failed", "skipped", "repeat", "cart"):
+        command_use.append(f"scoreboard players set #{name} everforged_cmd 0")
+    command_use.extend([
+        'setblock -7 203 12331 minecraft:command_block[facing=east]{Command:"scoreboard players add #impulse everforged_cmd 1"}',
+        'setblock -6 203 12331 minecraft:chain_command_block[facing=east,conditional=true]{auto:1b,Command:"scoreboard players add #chain everforged_cmd 1"}',
+        'setblock -7 203 12336 minecraft:command_block[facing=east]{Command:"execute if score #failed everforged_cmd matches 1 run scoreboard players add #failed everforged_cmd 1"}',
+        'setblock -6 203 12336 minecraft:chain_command_block[facing=east,conditional=true]{auto:1b,Command:"scoreboard players add #skipped everforged_cmd 1"}',
+        'setblock 0 203 12336 minecraft:repeating_command_block[facing=north]{auto:0b,Command:"scoreboard players add #repeat everforged_cmd 1"}',
+        'summon minecraft:command_block_minecart 6.5 203.1 12335.5 {Tags:["everforged_command_test"],Command:"scoreboard players add #cart everforged_cmd 1"}',
+        "tp @s 0.5 205.2 12328.3 0 20",
+    ])
+    phase_3_command_controls = {
+        "phase_3_command_controls_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 218 12251.5",
+        ],
+        "phase_3_command_controls_gallery": command_gallery,
+        "phase_3_command_controls_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 215 12335.5",
+        ],
+        "phase_3_command_controls_use": command_use,
+    }
+    for name, commands in phase_3_command_controls.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

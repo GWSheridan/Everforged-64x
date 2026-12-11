@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.66.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all TNT faces, adjoining blocks, both furnace states and the two cart items. Survival used one coal to fuel a furnace cart that travelled on ordinary rails. The activator primed the TNT cart, the fuse flashed and the blast cleared the wool sample in the enclosed test bay. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.67.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for solid command block faces, adjoining tiles, conditional rotations, moving indicator lights and command block minecart items. Native redstone tests covered one-shot impulse and conditional chain activation, a failed conditional chain, sustained repeating execution and a powered activator rail. Repeating execution and the cart both stopped after power was removed. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

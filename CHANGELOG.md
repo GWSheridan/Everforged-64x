@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.67.0-dev
+
+- Added distinct animated command block artwork for impulse, chain and repeating blocks. All four face textures per type have matching edges in every rotation.
+- Added the command block minecart item with closed side faces. The cart uses the forged iron hull and the new impulse command block textures.
+- Added a showcase for adjoining surfaces and conditional orientations, with fixtures for impulse, conditional chain, repeating and powered activator-rail execution.
+
 ## 0.66.0-dev
 
 - Added opaque TNT sides, a wrapped bundle top and a folded underside with matching edges.
