@@ -8862,6 +8862,17 @@
     "source_sha256": "c3fc6d2d2fe56747a77096e357503179abea8ad0816352b4e6235010a67a1136",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/barrier.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the open marker and closed held-item edges. Creative showed markers while holding a barrier. After the markers expired, the joined wall still stopped the Survival player.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "cd64901343ebbea4fdbb0c9c21c7576f41d9b9e14288dc2ca9bed8109b8d7bb4",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (red enamel barrier item and block marker with open gaps)",
+    "source_sha256": "2d895d7f14119b5d16e9c922e949ae1592a08ed8822d0020d383406f27ce27a8",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/black_candle.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
@@ -10511,6 +10522,193 @@
     "sha256": "2914eb439100d55c2cb377fabbbc68bc1b677f9c414abc12f4c5dad5f4821233",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft 1.21.1 (amber lantern held and inventory sprite)",
     "source_sha256": "0e0d6fa343b0986b53dc5f090c952c1f769c29644287501b8a4b4df3177f3f97",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "9f8c4da583e60f39a3e7da052b4f8d1a146a55a90396620265afe43e4381f58f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber lamp base item sprite)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_00.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "b6cde8015f239605d32888c4100d1ea29fa2c68786193986982ae7c4555b56da",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 0, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_01.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "5672db739726ba84f9ec3d089a1fd71aaf8c837f2deeee72177aebbf1dde6ece",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 1, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_02.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "e6003c60965faad8b564424e7d12345eecf2f5e17af6d46f7e8fd389f28ff0ed",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 2, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_03.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "bb9386ccf75c106ee5ad42de0ca24f020c0495e30759bc1ddf95239920f01968",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 3, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_04.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "a4cc620f0c5f31c66e9932af07008b0d654b93d3a84fa4cd3c1047c614b7aee7",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 4, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_05.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "ee9e2bfa5b4d13f92532b3eb3d87a6ebf649dbdaa7176db7f918020bcf496562",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 5, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_06.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "b583b102219fc464f01975c450f6fd3c84739daa7551e313f429b7ed49329920",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 6, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_07.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "6e591a1d650623e60471e072a2e6542d5b0e526270b121b69bee8328c0137617",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 7, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_08.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "a7de588b7995ce47c8f8d22de853a3691b87335f533258d0b370dacae6e49f75",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 8, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_09.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "0f43bd505671e735de89b29e4d11ad54ae59dc0f7ef8fbde6e8a50a7735c86ee",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 9, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_10.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "0e02ecf8b7bb72fb6284615cf3248f36d4a33b9c27854822b76a45e1b33cdbcf",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 10, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_11.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "517957c30baedee1d15aedca172206ad747130a326150a7bcb5fb3a6e37c009b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 11, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_12.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "e403c12b531a4d19ed4b9648b688be76f47a6b0b4dc6a6283673d2ea53ce4149",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 12, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_13.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "54c8003c6151ce382ff232d50797a8eb8ff74cf1e46bf578e607b44dd2754713",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 13, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_14.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "a6778d5d525575b089f8f5c7e6650bbb8556abc224687eaeaca7d5839062636c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 14, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/light_15.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.69.0-dev, Fancy graphics. Reviewed the sixteen native item levels and shared closed sides. Survival walked through the Light block plane. The sealed rooms measured levels 0, 7 and 15. Creative use cycled 15 to 0 to 1.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "8ebf8c4893619677347e13cb3264413a158d2482fc3b446014b44ad63d1ec95f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (amber light item and block marker for level 15, with fitted pixel numerals)",
+    "source_sha256": "4dec6a6a075d30b508dcd44fa5709698d1b7a0e1f2be17618b978be1895dd9f5",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/light_blue_candle.png": {

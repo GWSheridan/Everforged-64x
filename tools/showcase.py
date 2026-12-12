@@ -4776,7 +4776,52 @@ def main():
     for name, commands in phase_3_structure_controls.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
-    for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
+    utility_markers_gallery = [
+        "fill -13 202 12844 13 216 12870 minecraft:smooth_stone hollow",
+        "kill @e[tag=everforged_utility_markers]",
+    ]
+    for level in range(16):
+        x = 3.5 - (level % 4) * 2
+        y = 210.15 - (level // 4) * 1.72
+        utility_markers_gallery.append(
+            f'summon minecraft:item_display {x} {y:.2f} 12860.5 '
+            f'{{item:{{id:"minecraft:light",count:1,components:{{"minecraft:block_state":{{level:"{level}"}}}}}},'
+            f'Tags:["everforged_utility_markers","everforged_light_{level:02d}"]}}'
+        )
+    utility_markers_gallery.extend([
+        'summon minecraft:item_display -5.5 207.6 12860.5 {item:{id:"minecraft:barrier",count:1},Tags:["everforged_utility_markers"]}',
+        'summon minecraft:item_display 6.5 207.6 12860.5 {item:{id:"minecraft:light",count:1},Tags:["everforged_utility_markers"]}',
+        "tp @s 0.5 205.6 12853.1 0 0",
+    ])
+    phase_3_utility_markers = {
+        "phase_3_utility_markers_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 217 12856.5",
+        ],
+        "phase_3_utility_markers_gallery": utility_markers_gallery,
+        "phase_3_utility_markers_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 12930.5",
+        ],
+        "phase_3_utility_markers_use": [
+            "fill -14 202 12908 14 213 12951 minecraft:smooth_stone hollow",
+            "fill -4 203 12929 -4 212 12950 minecraft:smooth_stone",
+            "fill 4 203 12929 4 212 12950 minecraft:smooth_stone",
+            "fill -13 203 12929 13 212 12929 minecraft:smooth_stone",
+            "fill -4 203 12920 4 205 12920 minecraft:barrier",
+            "setblock -8 205 12935 minecraft:light[level=0]",
+            "setblock 0 205 12935 minecraft:light[level=7]",
+            "setblock 8 205 12935 minecraft:light[level=15]",
+            "clear @s",
+            "gamemode creative @s",
+            "item replace entity @s weapon.mainhand with minecraft:barrier",
+            "tp @s .5 203 12916.3 0 -8",
+        ],
+    }
+    for name, commands in phase_3_utility_markers.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    for value in (0, 1, 3, 4, 7, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
             "predicate": {"light": {"light": value}},

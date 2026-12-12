@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.69.0-dev
+
+- Added a red enamel barrier marker with open gaps and a closed held-item edge.
+- Added an amber Light icon with readable numerals for all sixteen levels and a shared closed item model.
+- Added a showcase for the marker sprites, the adjoining barrier wall and the Light block levels.
+
 ## 0.68.0-dev
 
 - Added slate structure blocks with a survey dial for the item and distinct artwork for Save, Load, Corner and Data.

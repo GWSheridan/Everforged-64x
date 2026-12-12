@@ -13,7 +13,7 @@ ROOT_MODELS = (
     "bow", "crossbow", "fishing_rod", "carrot_on_a_stick", "warped_fungus_on_a_stick", "brush",
     "breeze_rod", "wind_charge", "mace", "end_crystal",
     "minecart", "chest_minecart", "hopper_minecart", "furnace_minecart", "tnt_minecart",
-    "command_block_minecart", "structure_void",
+    "command_block_minecart", "structure_void", "barrier",
     "bolt_armor_trim_smithing_template", "flow_armor_trim_smithing_template", "ominous_bottle",
     "lantern", "torch", "chain", "soul_lantern", "soul_torch", "campfire", "soul_campfire",
     "cake", *CANDLE_ITEMS,
@@ -41,22 +41,22 @@ class RangedSideFaceTest(unittest.TestCase):
                 with self.subTest(state=state):
                     self.check_model(state)
 
-    def test_navigation_frames_share_closed_case_geometry(self):
-        for family in ("compass", "recovery_compass", "clock"):
+    def test_item_variants_share_closed_case_geometry(self):
+        for family in ("compass", "recovery_compass", "clock", "light"):
             with self.subTest(family=family):
                 root = f"item/{family}"
                 base = json.loads((ASSETS / f"models/{root}.json").read_bytes())
                 shell = f"minecraft:item/everforged_{family}_case"
                 self.assertEqual(base["parent"], shell)
                 self.check_model(root, shell.removeprefix("minecraft:"))
-                mask = self.navigation_mask(base)
+                mask = self.alpha_mask(base)
                 states = {override["model"] for override in base["overrides"]}
                 for state in states:
                     model = json.loads((ASSETS / f"models/{state}.json").read_bytes())
                     self.assertEqual(model["parent"], shell)
-                    self.assertEqual(self.navigation_mask(model), mask)
+                    self.assertEqual(self.alpha_mask(model), mask)
 
-    def navigation_mask(self, model):
+    def alpha_mask(self, model):
         layer = model["textures"]["layer0"].removeprefix("minecraft:")
         with Image.open(ASSETS / f"textures/{layer}.png") as sprite:
             self.assertEqual(sprite.size, (64, 64))

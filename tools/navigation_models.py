@@ -1,4 +1,4 @@
-"""Bake a shared closed case for each family of Everforged navigation frames."""
+"""Bake a shared closed case for each family of Everforged item variants."""
 
 import argparse
 from hashlib import file_digest
@@ -11,7 +11,7 @@ from PIL import Image
 from packlib import target_config, write_json
 from ranged_models import ASSETS, VERSION, model_elements, write_model
 
-FAMILIES = ("compass", "recovery_compass", "clock")
+FAMILIES = ("compass", "recovery_compass", "clock", "light")
 
 
 def main():
@@ -37,7 +37,7 @@ def main():
                     states[model] = read_model(model)
             layer = original["textures"]["layer0"]
             shell = f"item/everforged_{family}_case"
-            with Image.open(ASSETS / "textures" / f"{layer}.png") as frame:
+            with Image.open(ASSETS / "textures" / f"{layer.removeprefix('minecraft:')}.png") as frame:
                 mask = frame.getchannel("A").tobytes()
                 elements = list(model_elements(frame))
             for model, state in states.items():
