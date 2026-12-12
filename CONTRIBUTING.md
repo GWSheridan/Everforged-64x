@@ -173,9 +173,11 @@ Run `/function everforged:phase_3_utility_carts_enter`, then `phase_3_utility_ca
 
 Run `/function everforged:phase_3_command_controls_enter`, then `phase_3_command_controls_gallery` to inspect the animated lamps, conditional chevrons, joins and command block minecart. In a copy of the QA world, run `phase_3_command_controls_use_enter` and `phase_3_command_controls_use`. Power the impulse and repeating blocks and the activator rail, then check the `everforged_cmd` scoreboard.
 
+Run `/function everforged:phase_3_structure_controls_enter`, then `phase_3_structure_controls_gallery` to see the four structure modes, jigsaw orientations and inventory models. In a copy of the QA world, run `phase_3_structure_controls_use_enter` and `phase_3_structure_controls_use`. Use **Detect** in the Save block, then power Save and Load in order to compare the copied blocks and the retained diamond block. Set the jigsaw to one level, turn **Keep Jigsaws** off, then use **Generate** to place a trial chamber panel.
+
 After editing the navigation frames, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every animation frame has the same silhouette.
 
-If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, minecart, chest minecart, hopper minecart, furnace minecart, TNT minecart, command block minecart, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, minecart, chest minecart, hopper minecart, furnace minecart, TNT minecart, command block minecart, structure void, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 

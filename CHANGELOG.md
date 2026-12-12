@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.68.0-dev
+
+- Added slate structure blocks with a survey dial for the item and distinct artwork for Save, Load, Corner and Data.
+- Added jigsaw connectors, locks, couplings and side faces. The slate edges match across orientations and adjacent blocks.
+- Added a red open-frame structure void icon with closed side faces and a showcase for structure capture, placement and jigsaw generation.
+
 ## 0.67.0-dev
 
 - Added distinct animated command block artwork for impulse, chain and repeating blocks. All four face textures per type have matching edges in every rotation.

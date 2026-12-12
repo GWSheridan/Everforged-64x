@@ -4707,6 +4707,75 @@ def main():
     for name, commands in phase_3_command_controls.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    structure_modes = ("save", "load", "corner", "data")
+    jigsaw_orientations = (
+        "up_east", "north_up", "east_up", "south_up", "west_up", "up_north",
+        "down_east", "down_north", "down_south", "down_west", "up_south", "up_west",
+    )
+    structure_gallery = [
+        "fill -14 202 12512 14 216 12559 minecraft:smooth_stone hollow",
+        "kill @e[tag=everforged_structure_gallery]",
+    ]
+    for index, mode in enumerate(structure_modes):
+        x = 5 * index - 8
+        structure_gallery.extend([
+            f"fill {x} 204 12528 {x + 1} 205 12528 minecraft:structure_block[mode={mode}]{{mode:\"{mode.upper()}\"}}",
+            f"fill {x} 204 12529 {x + 1} 204 12530 minecraft:structure_block[mode={mode}]{{mode:\"{mode.upper()}\"}}",
+            f'setblock {x} 208 12532 minecraft:structure_block[mode={mode}]{{mode:"{mode.upper()}"}}',
+        ])
+    for index, orientation in enumerate(jigsaw_orientations):
+        x = -10 + 4 * (index % 6)
+        y = 204 + 3 * (index // 6)
+        structure_gallery.append(f"setblock {x} {y} 12542 minecraft:jigsaw[orientation={orientation}]")
+    for x in range(-2, 2):
+        orientation = "north_up" if x % 2 else "up_east"
+        for y in (204, 205):
+            structure_gallery.append(f"setblock {x} {y} 12538 minecraft:jigsaw[orientation={orientation}]")
+    for x, item in zip((-3, 0, 3), ("structure_block", "structure_void", "jigsaw")):
+        structure_gallery.append(
+            f'summon minecraft:item_display {x + 0.5} 204.5 12521.5 '
+            f'{{item:{{id:"minecraft:{item}",count:1}},Tags:["everforged_structure_gallery"]}}'
+        )
+    structure_gallery.append("tp @s 0.5 203.4 12516.8 0 7")
+
+    structure_name = 'name:"everforged:showcase_structure"'
+    structure_use = [
+        "fill -14 202 12610 14 214 12637 minecraft:smooth_stone hollow",
+        "setblock -8 203 12616 air",
+        "setblock 3 203 12616 air",
+        f'setblock -8 203 12617 minecraft:structure_block[mode=save]{{mode:"SAVE",{structure_name},ignoreEntities:1b}}',
+        f'setblock -9 203 12617 minecraft:structure_block[mode=corner]{{mode:"CORNER",{structure_name}}}',
+        f'setblock -5 205 12620 minecraft:structure_block[mode=corner]{{mode:"CORNER",{structure_name}}}',
+        f'setblock 3 203 12617 minecraft:structure_block[mode=load]{{mode:"LOAD",{structure_name},'
+        'posX:0,posY:1,posZ:1,sizeX:3,sizeY:1,sizeZ:2,ignoreEntities:1b}',
+        'setblock -12 203 12620 minecraft:structure_block[mode=data]{mode:"DATA",metadata:"Everforged showcase"}',
+        "setblock -8 204 12618 minecraft:polished_andesite",
+        "setblock -7 204 12618 minecraft:emerald_block",
+        "setblock -6 204 12618 minecraft:stone_bricks",
+        "setblock -8 204 12619 minecraft:orange_wool",
+        "setblock -7 204 12619 minecraft:structure_void",
+        "setblock -6 204 12619 minecraft:cut_copper",
+        "setblock 4 204 12619 minecraft:diamond_block",
+        'setblock 8 204 12627 minecraft:jigsaw[orientation=up_north]{name:"everforged:showcase_connector",'
+        'target:"minecraft:entrance_cap",pool:"minecraft:trial_chambers/chamber/entrance_cap",final_state:"minecraft:air",joint:"rollable"}',
+        "gamemode creative @s",
+        "tp @s -7.5 203 12614.5 0 22",
+    ]
+    phase_3_structure_controls = {
+        "phase_3_structure_controls_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 217 12530.5",
+        ],
+        "phase_3_structure_controls_gallery": structure_gallery,
+        "phase_3_structure_controls_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 12623.5",
+        ],
+        "phase_3_structure_controls_use": structure_use,
+    }
+    for name, commands in phase_3_structure_controls.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 3, 4, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
