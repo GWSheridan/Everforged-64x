@@ -4974,6 +4974,59 @@ def main():
     for name, commands in phase_3_farm_workshop.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    sticky_gallery = [
+        "fill -14 202 13647 14 217 13697 minecraft:smooth_stone hollow",
+        "fill -9 204 13669 -7 206 13669 minecraft:honey_block",
+        "fill -1 204 13669 1 206 13669 minecraft:slime_block",
+        "fill 7 204 13669 9 206 13669 minecraft:honeycomb_block",
+        "fill -9 204 13670 -7 204 13672 minecraft:honey_block",
+        "fill -1 204 13670 1 204 13672 minecraft:slime_block",
+        "fill 7 204 13670 9 204 13672 minecraft:honeycomb_block",
+        "setblock -5 209 13664 minecraft:honey_block",
+        "setblock 0 209 13664 minecraft:slime_block",
+        "setblock 5 209 13664 minecraft:honeycomb_block",
+    ]
+    for x in (-6, -2, 2, 6):
+        sticky_gallery.extend([
+            f"setblock {x} 204 13686 minecraft:white_concrete",
+            f"setblock {x + 1} 204 13686 minecraft:black_concrete",
+            f"setblock {x} 205 13686 minecraft:black_concrete",
+            f"setblock {x + 1} 205 13686 minecraft:white_concrete",
+        ])
+    for x, block in ((-6, "honey_block"), (-2, "slime_block"), (2, "honeycomb_block")):
+        sticky_gallery.append(f"fill {x} 204 13684 {x + 1} 205 13684 minecraft:{block}")
+    sticky_gallery.append("tp @s .5 206.25 13659.9 0 8")
+    phase_3_sticky_blocks = {
+        "phase_3_sticky_blocks_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 13669.5",
+        ],
+        "phase_3_sticky_blocks_gallery": sticky_gallery,
+        "phase_3_sticky_blocks_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 13748.5",
+        ],
+        "phase_3_sticky_blocks_use": [
+            "fill -14 202 13727 14 217 13776 minecraft:smooth_stone hollow",
+            "setblock -8 205 13737 air",
+            "setblock 2 205 13737 air",
+            "setblock -7 205 13737 minecraft:sticky_piston[facing=east]",
+            "setblock 3 205 13737 minecraft:sticky_piston[facing=east]",
+            "setblock -6 205 13737 minecraft:honey_block",
+            "setblock 4 205 13737 minecraft:slime_block",
+            "setblock -6 206 13737 minecraft:honeycomb_block",
+            "setblock 4 206 13737 minecraft:polished_andesite",
+            "setblock -6 205 13738 minecraft:slime_block",
+            "setblock 4 205 13738 minecraft:honey_block",
+            "fill -9 202 13759 -6 202 13765 minecraft:slime_block",
+            "fill -1 203 13759 -1 213 13765 minecraft:smooth_stone",
+            "fill 7 203 13759 7 213 13765 minecraft:honey_block",
+            "tp @s .5 207 13729 0 21",
+        ],
+    }
+    for name, commands in phase_3_sticky_blocks.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 1, 3, 4, 7, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.73.0-dev
+
+- Added amber honey tops, sides and undersides and green slime gel with the native translucency.
+- Added a repeating opaque beeswax honeycomb texture.
+- Added a showcase for gel and wax faces, piston movement, slime rebound and sliding down honey.
+
 ## 0.72.0-dev
 
 - Added oak composters with fitted rims and separate raw and finished compost textures.

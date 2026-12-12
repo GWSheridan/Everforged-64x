@@ -3629,6 +3629,54 @@
     "source_sha256": "b80f8d81d5d66c4f1b882548c9681ef8e563d641b1073316f1285b025dce354b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/honey_block_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.73.0-dev, Fancy graphics. Reviewed the amber faces, adjoining walls and native translucency. The honey wall slowed a Survival fall. The honey piston moved the honeycomb cargo with the adjacent slime staying in place.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "55ad9a21ece099f8be2a519d10d07b821df23d22c18ce139d1e41e4b5bb51120",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (honey underside with subdued amber eddies)",
+    "source_sha256": "999e528d293500c5d92189e6f7807f707186a4c413e7a6fa128b47622b75c13f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/honey_block_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.73.0-dev, Fancy graphics. Reviewed the amber faces, adjoining walls and native translucency. The honey wall slowed a Survival fall. The honey piston moved the honeycomb cargo with the adjacent slime staying in place.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4cf9ba305c242237ee64ae081908f0adfe9cf72392c96b271f8c026eb908ea79",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (continuous amber honey side with slow-flowing ribbons)",
+    "source_sha256": "c0a0456ca481d7a89db21ab13962866ae2e86d860595675c8bd208fccd97c92c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/honey_block_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.73.0-dev, Fancy graphics. Reviewed the amber faces, adjoining walls and native translucency. The honey wall slowed a Survival fall. The honey piston moved the honeycomb cargo with the adjacent slime staying in place.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "389ee7fdbdb42fd75d4ea02ebcf3d5afc81211d876c7ae3154c66cf07bf39c7b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (golden rippled honey top)",
+    "source_sha256": "601f137272dfd774f08a887287964230a7f5042a5335320fd81cfd78eb0e2a2f",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/honeycomb_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.73.0-dev, Fancy graphics. Reviewed the opaque wax faces and joins, and verified the honey piston carried the wax block on extension and retraction.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "b9419bfc2e31bd1ab2302d09576e679748fcd2ef1769477e6941cb3d92eeb5be",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque wax cells)",
+    "source_sha256": "046a4abbcb90143d5243d3712771408217ddee763862c16381afc3bb55df6df3",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/hopper_inside.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.22.0-dev, Fancy review of hopper openings and all five outlets, hopper locking and barrel-to-barrel transfer, three real crafting outputs and the idle, triggered and crafting states, crafter and barrel faces and repeated surfaces, actual barrel inventory access and closing, and the held hopper sprite",
@@ -6401,6 +6449,18 @@
     "sha256": "26804574bc2a44c67026737ac4eb3153b81086a8fe0786affacbe729e82c2964",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (undyed matching opaque shulker box particle material)",
     "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/slime_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.73.0-dev, Fancy graphics. Reviewed translucent green joins and the pad bounce. The slime piston moved its cargo without pulling the honey. The player rebounded with full health.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "34897104acdf3443e53574b1e13364506e699b1054c96b085a2b17a638f0383c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (green gel with fine bubbles)",
+    "source_sha256": "c5eb8baf1a1f3dfc0586159f3b84ad08bee79640adb25bc6976bf6f5976617b7",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/small_amethyst_bud.png": {

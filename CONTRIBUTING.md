@@ -183,6 +183,8 @@ Run `/function everforged:phase_3_bell_alarms_enter`, then `phase_3_bell_alarms_
 
 Run `/function everforged:phase_3_farm_workshop_enter`, then `phase_3_farm_workshop_gallery` to see the composter levels, hay faces and flower pot variants. In a copy of the QA world, run `phase_3_farm_workshop_use_enter` and `phase_3_farm_workshop_use`. Fill the composter with the supplied pies, then wait for it to mature and harvest the bone meal. Plant and remove a flower, and compare equal-height landings on stone and hay.
 
+Run `/function everforged:phase_3_sticky_blocks_enter`, then `phase_3_sticky_blocks_gallery` to see all faces, joins and the checkerboard behind the translucent blocks. In a copy of the QA world, run `phase_3_sticky_blocks_use_enter` and `phase_3_sticky_blocks_use`. Power both pistons at the back to compare the cargo and the adjacent gel. The slime pad, stone wall and honey wall are in the far end of the room.
+
 After editing the navigation frames or numbered Light sprites, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every frame or level uses the same silhouette.
 
 If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, minecart, chest minecart, hopper minecart, furnace minecart, TNT minecart, command block minecart, structure void, barrier, lever, bell, flower pot, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
