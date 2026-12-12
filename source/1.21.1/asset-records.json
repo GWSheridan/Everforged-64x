@@ -696,6 +696,27 @@
     "source_sha256": "e0511f8b137b5d444069b5896f4bf63acc526517cf33423322427430a7e73fbc",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/bell_bottom.png": {
+    "automated_validation": "passed",
+    "sha256": "ae407cccf3e44ee7f659622d7f1e9c4336ea33448554165f124390d384c3425f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dark cast bronze underside fitted to the native particle texture)",
+    "source_sha256": "6a845d9998ae9cbf1dd15bbaeeb7fc353660793c4c70004e87ffa3b3e3c22fe0",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/block/bell_side.png": {
+    "automated_validation": "passed",
+    "sha256": "ad00479f355b0e6fdd62a389cd3cde4d32af807852e96887752b5e71bbc7dfd7",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hammered bronze body and cast lip in the native particle silhouette)",
+    "source_sha256": "db101946b05ae4b0a7d953315446752edd20c4b2481282a810b6da1fdffa1a58",
+    "stage": "under_refinement"
+  },
+  "assets/minecraft/textures/block/bell_top.png": {
+    "automated_validation": "passed",
+    "sha256": "12d65284a0ab0be20fab9b0af9e7ba0f5f1b2619ed775dfb37fd9bb2362aa8f3",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (hammered bronze cap fitted to the native particle texture)",
+    "source_sha256": "6a845d9998ae9cbf1dd15bbaeeb7fc353660793c4c70004e87ffa3b3e3c22fe0",
+    "stage": "under_refinement"
+  },
   "assets/minecraft/textures/block/big_dripleaf_side.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
@@ -7420,6 +7441,28 @@
     "source_sha256": "70100ce47323c59d6f5cf3a5f16ea6f62b2c5c0a27579bd4bbb3fddd4065ef7d",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/tripwire.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.71.0-dev, Fancy graphics. Reviewed attached and loose joins. Standing on the line powered both hooks, rang the bell and lit a lamp. The full circuit reset after the player left.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "a3dcf82377b305390181a8bbda95a075f02359c3a3a69601b13672585cfad21e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (braided cord in all native UV strips with matched join ends)",
+    "source_sha256": "4692b9bf7c9c2488f0de5544e0d90006f9f43a9f23fe1d009eb2908e8353db77",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tripwire_hook.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.71.0-dev, Fancy graphics. Reviewed attached and loose joins. Standing on the line powered both hooks, rang the bell and lit a lamp. The full circuit reset after the player left.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "9b416a22b4153d9178abd5f969d2d99c62052ae56c0a30fed8b7f053f1ba3981",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (brass tension eyelet with a deliberately open centre)",
+    "source_sha256": "0e758628efa8cecd2d6383526a1e63e3acd394e3344d01867264f27761adae67",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/tuff.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Vanilla Minecraft 1.21.1, Standard 0.2.0-dev, daylight inspection in the Phase 2 gallery and grove",
@@ -8054,6 +8097,17 @@
     "sha256": "2f684cb369699e45fdfbe69b4ceb2bc9cda92d53c8aa15b1dd6313e502f55348",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (neutral scrollable beam for stained-glass colour)",
     "source_sha256": "9dbd3d425da902b6bf2afd2deed6c195863f87fb6d246a002037ff679fed3bf2",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/entity/bell/bell_body.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.71.0-dev, Fancy graphics. Reviewed the bell crowns, flanks and undersides on all four mounts. The swinging native bell animated after a hand ring and again when the tripwire powered it.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "881aad72c301cf7eca14e2956331dfcaf5a45f27b6588102e2cf3bebde5ad80a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (128-pixel rotating bronze atlas assembled from original flank and cap artwork)",
+    "source_sha256": "db101946b05ae4b0a7d953315446752edd20c4b2481282a810b6da1fdffa1a58",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/entity/chest/ender.png": {
@@ -8918,6 +8972,17 @@
     "sha256": "cd64901343ebbea4fdbb0c9c21c7576f41d9b9e14288dc2ca9bed8109b8d7bb4",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (red enamel barrier item and block marker with open gaps)",
     "source_sha256": "2d895d7f14119b5d16e9c922e949ae1592a08ed8822d0020d383406f27ce27a8",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/bell.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.71.0-dev, Fancy graphics. Reviewed the original bell icon and closed held-item sides around the transparent loop.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "4938a662d8d158d817a7cdd20b067ea93e57a6e1aad890d2d356a4d531e79dd1",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged bell item with a transparent hanging loop)",
+    "source_sha256": "07f170e384e7a07d921f78753be7fa3974493996340ea9489de24d07406f93c0",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/black_candle.png": {

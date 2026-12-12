@@ -4874,6 +4874,56 @@ def main():
     for name, commands in phase_3_redstone_inputs.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    phase_3_bell_alarms = {
+        "phase_3_bell_alarms_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 217 13261.5",
+        ],
+        "phase_3_bell_alarms_gallery": [
+            "fill -14 202 13242 14 216 13283 minecraft:smooth_stone hollow",
+            "kill @e[tag=everforged_bell_gallery]",
+            "fill -8 204 13260 -4 204 13260 minecraft:smooth_stone",
+            "setblock -7 205 13260 minecraft:bell[attachment=floor,facing=north]",
+            "setblock -5 205 13260 minecraft:bell[attachment=floor,facing=east]",
+            "setblock -2 205 13261 minecraft:smooth_stone",
+            "setblock -2 205 13260 minecraft:bell[attachment=single_wall,facing=north]",
+            "setblock 1 206 13260 minecraft:smooth_stone",
+            "setblock 3 206 13260 minecraft:smooth_stone",
+            "setblock 2 206 13260 minecraft:bell[attachment=double_wall,facing=east]",
+            "setblock 6 208 13260 minecraft:smooth_stone",
+            "setblock 6 207 13260 minecraft:bell[attachment=ceiling,facing=north]",
+            'summon minecraft:item_display 9.5 205.6 13260.5 {item:{id:"minecraft:bell",count:1},Tags:["everforged_bell_gallery"]}',
+            "setblock -6 203 13270 minecraft:smooth_stone",
+            "setblock 6 203 13270 minecraft:smooth_stone",
+            "setblock -5 203 13270 minecraft:tripwire_hook[facing=east]",
+            "setblock 5 203 13270 minecraft:tripwire_hook[facing=west]",
+            "fill -4 203 13270 4 203 13270 minecraft:tripwire",
+            "fill -3 203 13275 3 203 13275 minecraft:tripwire",
+            "fill 3 203 13276 3 203 13279 minecraft:tripwire",
+            "tp @s .5 206 13251.6 0 8",
+        ],
+        "phase_3_bell_alarms_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 13340.5",
+        ],
+        "phase_3_bell_alarms_use": [
+            "fill -14 202 13324 14 214 13355 minecraft:smooth_stone hollow",
+            "setblock 0 203 13334 minecraft:bell[attachment=floor,facing=north]",
+            "setblock -4 203 13345 minecraft:smooth_stone",
+            "setblock 4 203 13345 minecraft:smooth_stone",
+            "setblock -3 203 13345 minecraft:tripwire_hook[facing=east]",
+            "setblock 3 203 13345 minecraft:tripwire_hook[facing=west]",
+            "fill -2 203 13345 2 203 13345 minecraft:tripwire",
+            "setblock -3 203 13346 minecraft:bell[attachment=floor,facing=north]",
+            "setblock 3 203 13346 minecraft:redstone_lamp",
+            "clear @s",
+            "gamemode survival @s",
+            "tp @s 1.4 203 13332 24 27",
+        ],
+    }
+    for name, commands in phase_3_bell_alarms.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 1, 3, 4, 7, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

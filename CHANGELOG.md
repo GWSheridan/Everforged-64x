@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.71.0-dev
+
+- Added a cast bronze bell body, particle artwork and a matching item with closed sides.
+- Added continuous braided tripwire and a brass hook with an open centre.
+- Added a showcase for all four bell mounts, attached and loose cord, hand ringing and a working tripwire alarm.
+
 ## 0.70.0-dev
 
 - Added woven straw targets with centred scoring rings on top, bottom and all four sides.

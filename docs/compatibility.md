@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.70.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for target and redstone cube faces, adjoining tiles and all three lever mounts. In Survival, the floor, wall and ceiling levers powered their lamps. The redstone block supplied power 15, and arrows generated distinct centre and edge pulses. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.71.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all four bell mounts, the swinging bronze body, joined cord and both hook states. The bell swung after a hand ring in Survival. Standing on the wire powered both hooks, rang a second bell and lit the lamp. The alarm reset after the player left. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |
