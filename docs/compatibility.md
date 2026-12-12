@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.71.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all four bell mounts, the swinging bronze body, joined cord and both hook states. The bell swung after a hand ring in Survival. Standing on the wire powered both hooks, rang a second bell and lit the lamp. The alarm reset after the player left. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.72.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for composter faces and contents, hay joins across all three axes and the empty and planted flower pots. Survival filled the composter, harvested bone meal and planted and removed a poppy. Equal-height falls cost four hearts on stone and one on hay. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

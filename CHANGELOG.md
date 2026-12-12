@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.72.0-dev
+
+- Added oak composters with fitted rims and separate raw and finished compost textures.
+- Added hay bales with tightly bound straw sides and matched ends in all three orientations.
+- Added terracotta flower pots with opaque sides and a matching item, plus a showcase for all three blocks.
+
 ## 0.71.0-dev
 
 - Added a cast bronze bell body, particle artwork and a matching item with closed sides.

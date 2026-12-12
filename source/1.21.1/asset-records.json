@@ -1899,6 +1899,63 @@
     "source_sha256": "9a149e83c6a1d47500c0b58e3398ff8238c0fd7d79390a325979d8c7d46617db",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/composter_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.72.0-dev, Fancy graphics. Reviewed joined oak faces, the open rim and content surfaces through all nine native levels. Seven Survival uses filled the composter, it matured and harvesting dropped bone meal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "da030ea139e28c9a5164cc3a2df3a0eef3493d8d91259a844082b3829e401e70",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque fitted oak floor and underside)",
+    "source_sha256": "ad4ebc18711efe52e5a43f06246a3ce4784eddae573773c0913b6e8771002152",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/composter_compost.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.72.0-dev, Fancy graphics. Reviewed joined oak faces, the open rim and content surfaces through all nine native levels. Seven Survival uses filled the composter, it matured and harvesting dropped bone meal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "ed8f87f0456c59a1d623ad57e8d338ae231abffb74ab4f7b8af0d63ae8be4eb8",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (pressed leaf litter and organic matter on the native content surface)",
+    "source_sha256": "8becd18ad6e0acf3dab7e02b129f404933e7492a93f68484dac1441e72cdc561",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/composter_ready.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.72.0-dev, Fancy graphics. Reviewed joined oak faces, the open rim and content surfaces through all nine native levels. Seven Survival uses filled the composter, it matured and harvesting dropped bone meal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "e70a862f8881ae1123287cda159316f0e17b713c909a8303da90853812cd3ebe",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (finished warm compost with pale flecks on the native content surface)",
+    "source_sha256": "24d2cc551488952dc9095d8a360c469e3f5db7b0c58baaea5a33201f0a8fb3fa",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/composter_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.72.0-dev, Fancy graphics. Reviewed joined oak faces, the open rim and content surfaces through all nine native levels. Seven Survival uses filled the composter, it matured and harvesting dropped bone meal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "ed156cf0e05e82f196e62505ced549ac8172c20d571e50378412f204ac7e5ccd",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (continuous oak staves and iron bands)",
+    "source_sha256": "4380355a603e2b7094849aa97fec2eaaccffe8f4bddf40907cc0a648f63b734e",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/composter_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.72.0-dev, Fancy graphics. Reviewed joined oak faces, the open rim and content surfaces through all nine native levels. Seven Survival uses filled the composter, it matured and harvesting dropped bone meal.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "cdd1e5a499a8961e062a2ebd3a8c137fd8d8bde9fde2606f3e5dcb6b39571699",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (oak rim fitted to the open native top)",
+    "source_sha256": "ad4ebc18711efe52e5a43f06246a3ce4784eddae573773c0913b6e8771002152",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/conduit.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.57.0-dev, Fancy graphics. Reviewed an unframed conduit, both eye states on 16-block and 42-block frames and moving currents. Both framed conduits granted Conduit Power in Survival. The conduit produced light level 15 and stopped renewing power after frame removal.",
@@ -3217,6 +3274,17 @@
     "source_sha256": "37ec61c5d92afe789c6793a5b4012aba1e879e49b03e015453193432e6ff42c3",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/flower_pot.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.72.0-dev, Fancy graphics. Reviewed the empty pot, planted variants and closed item sides. Survival planted and removed a poppy with the pot retained.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "63b5078eb118da26b2cbd1d849c7184a01fc03cddfc112bfbc4544a946ee37e6",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (fired clay fitted to opaque pot faces and an open top)",
+    "source_sha256": "ec62a5aabbff9e725a12b7babe020b413c02dd702391e89d6e6b629d9820f62b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/flowering_azalea_leaves.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -3523,6 +3591,30 @@
     "sha256": "6c8cefce676a895961a3a426c6b59be193fd6e3841f3bc515ab9cf68ed5e8e3c",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "b1603faed6e60f170773206a25cc2ff26f6a3b0cf4eff2e4b02ad0b3f00ba743",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/hay_block_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.72.0-dev, Fancy graphics. Reviewed all three axes, side joins, square ends and undersides. An equal-height Survival fall caused less damage on hay than on stone.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "a5be7e1a6a1a604c125132e293403d38ab8da807913cdaa9d15926d08d25f5f9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (long woven straw and continuous twine wraps)",
+    "source_sha256": "03f8b93bdc92b72fa97f0068e610d5a9e8738354d332210b6adaae9366cb46bd",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/hay_block_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.72.0-dev, Fancy graphics. Reviewed all three axes, side joins, square ends and undersides. An equal-height Survival fall caused less damage on hay than on stone.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "2798c5d1344647c8bb9ffae58a9514d1910c98a0be3c6630d0937054a3f91f68",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (cut straw ends with edges matched to the side)",
+    "source_sha256": "d154e81bcda808a8a87af1de8d02889f06980e5ed407ccc417f880be35f755ed",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/heavy_core.png": {
@@ -10358,6 +10450,17 @@
     "sha256": "8f79d23452004b7bca00bb67d6ed261824a56b1f4fa33f7eef5a9d606ce38e7a",
     "source": "Original OpenAI ImageGen Phase 3 artwork (shard, flow), fitted to Minecraft 1.21.1",
     "source_sha256": "0db467758fd472f16142a8c811d08fffd57edb9ebea184822459ec81d8f9127b",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/flower_pot.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.72.0-dev, Fancy graphics. Reviewed the empty pot, planted variants and closed item sides. Survival planted and removed a poppy with the pot retained.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "de79ff3ca4b09153c454e36412631af8c8194d3d910930753ad4f08a5a79b88d",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (standalone russet terracotta pot on transparent ground)",
+    "source_sha256": "0803dda16e886f4e37e1d0ffbf2046565ea5c61cdad9572a57c35e3b1c0adb32",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/friend_pottery_sherd.png": {

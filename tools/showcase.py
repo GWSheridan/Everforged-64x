@@ -4924,6 +4924,56 @@ def main():
     for name, commands in phase_3_bell_alarms.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    farm_gallery = [
+        "fill -14 202 13440 14 217 13487 minecraft:smooth_stone hollow",
+        "kill @e[tag=everforged_farm_gallery]",
+        "fill -9 204 13451 8 204 13451 minecraft:smooth_stone",
+        "fill -8 204 13460 -5 205 13460 minecraft:composter",
+        "fill -8 204 13461 -5 204 13463 minecraft:composter[level=7]",
+        "fill 4 204 13460 7 206 13460 minecraft:hay_block[axis=y]",
+        "fill 4 204 13461 7 204 13463 minecraft:hay_block[axis=x]",
+        "setblock 3 209 13456 minecraft:hay_block[axis=z]",
+        "setblock -3 209 13456 minecraft:composter",
+        "fill -9 203 13475 9 203 13475 minecraft:smooth_stone",
+        'summon minecraft:item_display 9.5 205 13475.5 {item:{id:"minecraft:flower_pot",count:1},Tags:["everforged_farm_gallery"]}',
+    ]
+    for level in range(9):
+        farm_gallery.append(f"setblock {2 * level - 8} 205 13451 minecraft:composter[level={level}]")
+    pots = ("flower_pot", "potted_poppy", "potted_fern", "potted_oak_sapling",
+            "potted_cactus", "potted_flowering_azalea_bush", "potted_brown_mushroom")
+    for index, pot in enumerate(pots):
+        farm_gallery.append(f"setblock {2 * index - 7} 204 13475 minecraft:{pot}")
+    farm_gallery.append("tp @s .5 207.6 13442.6 0 22")
+    phase_3_farm_workshop = {
+        "phase_3_farm_workshop_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 13460.5",
+        ],
+        "phase_3_farm_workshop_gallery": farm_gallery,
+        "phase_3_farm_workshop_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 13546.5",
+        ],
+        "phase_3_farm_workshop_use": [
+            "fill -14 202 13520 14 216 13571 minecraft:smooth_stone hollow",
+            "kill @e[type=minecraft:item,x=0,y=204,z=13530,distance=..6]",
+            "setblock 0 203 13530 minecraft:composter[level=0]",
+            "setblock 0 203 13527 minecraft:smooth_stone",
+            "setblock -6 203 13542 minecraft:smooth_stone",
+            "setblock -6 204 13542 minecraft:flower_pot",
+            "fill 5 202 13557 9 202 13564 minecraft:hay_block[axis=y]",
+            "scoreboard objectives add everforged_hay dummy",
+            "gamerule fallDamage true",
+            "gamerule naturalRegeneration false",
+            "clear @s",
+            "gamemode survival @s",
+            "item replace entity @s weapon.mainhand with minecraft:pumpkin_pie 7",
+            "tp @s .5 204 13527.4 0 34",
+        ],
+    }
+    for name, commands in phase_3_farm_workshop.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 1, 3, 4, 7, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
