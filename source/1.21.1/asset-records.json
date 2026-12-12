@@ -3795,6 +3795,17 @@
     "source_sha256": "86143999e1828da42274fb60651123f83bba5bd884a56617a095e66a64f962af",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/lever.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.70.0-dev, Fancy graphics. Reviewed both positions on all three mounts and the closed item edges. Survival use powered floor, wall and ceiling lamps, and a second floor use removed power.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "fdbe66b2af712012d7d3ddf4f6df4d1130a3cdadd4763e47735f4abbb1307255",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (lacquered red grip, brass collar and forged shaft fitted to the native lever UV strip)",
+    "source_sha256": "f6043553a2b1211042c1cb7795fb93f33800b8e06c38756605f3e32c31f77c7e",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/light_blue_candle.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.54.0-dev, Fancy graphics. Reviewed 17 candle colours in all four cluster sizes and as candle cakes, in both lighting states. Survival placed, stacked, lit and extinguished all colours, then added each to a whole cake and lit and extinguished it. Checked all cake bite stages and ate a slice from a candle cake, recovering its candle.",
@@ -5613,6 +5624,18 @@
     "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/redstone_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.70.0-dev, Fancy graphics. Reviewed solid faces above and below, adjoining wall and floor joins, power-15 dust and a lit lamp. The signal stopped when the block was removed.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "40188dbcccd3a1e5f49bf590a484437878c8ee5d99ce77eedac0bbd41f8439d2",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (fused ruby mineral with matched tile edges)",
+    "source_sha256": "de675c875e907d93978cf65363ba6cabc14443ee2629e59c0f5cc72c31f3ad1b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/redstone_dust_dot.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.19.0-dev, Fancy review of adjoining crafting tables, six filled solid face directions for all three cubes, furnace fronts with real fuel and iron output, repeated workstation faces, all six observer orientations and live powered outputs, observer pulse and reset, redstone dust junctions and climbs, and held redstone",
@@ -7190,6 +7213,30 @@
     "sha256": "1804c2b4fe270067842ea5f3a7b718f718aeaaabecfad703e1d6579bb000bb3c",
     "source": "Original OpenAI ImageGen two-block grass sprite split at the aligned Minecraft center join",
     "source_sha256": "d8b19ad4322fbd8b46cf4f0330d678f47cba9b927c628f841b4e0274240565e6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/target_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.70.0-dev, Fancy graphics. Reviewed solid faces above and below and adjoining wall and floor joins. A centered arrow produced power 15 and an off-center arrow a weaker pulse. Both returned to zero.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "532ec5d9b701d8a93959952e1b561db10dde720b62f4094a9ccf3894e80969b4",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (coiled straw side with centered dyed scoring rings)",
+    "source_sha256": "bfabdd5b097f98e2b2efa8eb72e9cfbf3bb347c4a472fe3556178f62c0c9b283",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/target_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.70.0-dev, Fancy graphics. Reviewed solid faces above and below and adjoining wall and floor joins. A centered arrow produced power 15 and an off-center arrow a weaker pulse. Both returned to zero.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f6a271dbab4fa57403ccf3c93e0acbc0ef65ed9b4d2ca1d1cb9852ac5de00642",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (braided flax top and bottom with centered red scoring rings)",
+    "source_sha256": "5bc2e87c04b5359ec86f00259516bbb946e0f515e64171d1b0a44bbf590c82ae",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/tnt_bottom.png": {

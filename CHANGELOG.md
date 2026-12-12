@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.70.0-dev
+
+- Added woven straw targets with centred scoring rings on top, bottom and all four sides.
+- Added joined redstone mineral faces and a lacquered lever handle with solid held-item edges.
+- Added a showcase for the block joins, the three lever mounts, constant power and arrow-hit pulses.
+
 ## 0.69.0-dev
 
 - Added a red enamel barrier marker with open gaps and a closed held-item edge.

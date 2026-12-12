@@ -4821,6 +4821,59 @@ def main():
     for name, commands in phase_3_utility_markers.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    redstone_inputs_gallery = [
+        "fill -14 202 13040 14 216 13082 minecraft:smooth_stone hollow",
+        "kill @e[tag=everforged_redstone_gallery]",
+        "fill -7 204 13056 -4 206 13056 minecraft:target",
+        "fill -7 204 13057 -4 204 13060 minecraft:target",
+        "fill 4 204 13056 7 206 13056 minecraft:redstone_block",
+        "fill 4 204 13057 7 204 13060 minecraft:redstone_block",
+        "setblock -5 209 13054 minecraft:target",
+        "setblock 5 209 13054 minecraft:redstone_block",
+        "fill -1 205 13070 0 205 13070 minecraft:smooth_stone",
+        "fill 4 208 13071 5 208 13071 minecraft:smooth_stone",
+        'summon minecraft:item_display 8.5 205.2 13071.5 {item:{id:"minecraft:lever",count:1},Tags:["everforged_redstone_gallery"]}',
+    ]
+    for offset, powered in enumerate(("false", "true")):
+        for face, x, y in (("floor", -5, 203), ("wall", -1, 205), ("ceiling", 4, 207)):
+            redstone_inputs_gallery.append(
+                f"setblock {x + offset} {y} 13071 minecraft:lever[face={face},facing=south,powered={powered}]"
+            )
+    redstone_inputs_gallery.append("tp @s 0.5 205.5 13047.3 0 8")
+    phase_3_redstone_inputs = {
+        "phase_3_redstone_inputs_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 217 13054.5",
+        ],
+        "phase_3_redstone_inputs_gallery": redstone_inputs_gallery,
+        "phase_3_redstone_inputs_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s 0.5 216 13140.5",
+        ],
+        "phase_3_redstone_inputs_use": [
+            "fill -14 202 13127 14 214 13158 minecraft:smooth_stone hollow",
+            "kill @e[tag=everforged_redstone_arrow]",
+            "setblock -7 202 13137 minecraft:redstone_lamp",
+            "setblock 0 204 13138 minecraft:redstone_lamp",
+            "setblock 7 206 13137 minecraft:redstone_lamp",
+            "setblock -7 203 13137 minecraft:lever[face=floor,facing=north]",
+            "setblock 0 204 13137 minecraft:lever[face=wall,facing=north]",
+            "setblock 7 205 13137 minecraft:lever[face=ceiling,facing=north]",
+            "setblock 12 203 13143 air",
+            "setblock 11 203 13143 minecraft:redstone_wire",
+            "setblock 12 203 13144 minecraft:redstone_lamp",
+            "setblock -2 204 13149 minecraft:target",
+            "setblock 2 204 13149 minecraft:target",
+            "setblock -2 204 13150 minecraft:redstone_lamp",
+            "setblock 2 204 13150 minecraft:redstone_lamp",
+            "clear @s",
+            "gamemode survival @s",
+            "tp @s -6.5 203 13134.4 0 24",
+        ],
+    }
+    for name, commands in phase_3_redstone_inputs.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 1, 3, 4, 7, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
