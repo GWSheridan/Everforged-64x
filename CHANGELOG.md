@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.75.0-dev
+
+- Added animated kelp tips and stalks with matching stems across the joins and through the full loop.
+- Added fresh and dried kelp items with closed side faces.
+- Added bound dried kelp blocks with opaque joined sides, tops and undersides, plus a growth and fuel showcase.
+
 ## 0.74.0-dev
 
 - Added porous dry and wet sponges with matching pore shapes and fitted repeat edges.

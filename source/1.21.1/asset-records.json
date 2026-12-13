@@ -2872,6 +2872,42 @@
     "source_sha256": "a0927465414575e3e6be03a899d33550fd0a250b025ae6bff26c15c19e33f6dd",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/dried_kelp_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.75.0-dev, Fancy graphics. Reviewed opaque joined bale sides, tops and undersides. The dried block fuel ran the furnace through one kelp smelt and kept burning afterward.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "d2076339aa279869c1997950378457c92b69a819de61f7b8ee06c9b87058a4d4",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque compressed olive kelp with aligned bale edges)",
+    "source_sha256": "43e83e0f1b10a4983461574384b515f8c577d29300871dc51589dc123198c2ad",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dried_kelp_side.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.75.0-dev, Fancy graphics. Reviewed opaque joined bale sides, tops and undersides. The dried block fuel ran the furnace through one kelp smelt and kept burning afterward.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "0d2ca63656ddb1260570940a26d4159a5eb20275548bb56853ff1d2a93d41661",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque compressed olive kelp with aligned bale edges)",
+    "source_sha256": "8abbcdefa566e7b141e22f3802943477484d9f5b05dd0e5d0345c09a4534357a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dried_kelp_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.75.0-dev, Fancy graphics. Reviewed opaque joined bale sides, tops and undersides. The dried block fuel ran the furnace through one kelp smelt and kept burning afterward.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "623c5aebba99d0bcc67bdde260c5606f62ba433cc56f45ddf9267c98a081ccb9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque compressed olive kelp with aligned bale edges)",
+    "source_sha256": "f062aff2aae01cfd74628626129425a9cb0d3bcc8d10d8a2b37035bcb034b11d",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/dripstone_block.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.18.0-dev, Fancy Dripstone Caves review, all six dripstone block faces and repeated wall and floor, connected and waterlogged dripstone and the two merged tips, planted big and small dripleaf, all four tilt states, stacked stems, native projectile tilt and reset, and held pointed dripstone",
@@ -3891,6 +3927,28 @@
     "sha256": "bfce6f23f27eaf9ca9729efdab18bd6ef9cfa1646ab83083c4749de1558e029a",
     "source": "OpenAI ImageGen original with 64x64 layout and palette finishing",
     "source_sha256": "6df434ab2f22f11a4b35a875b3d853035bff43b67dc010f938c6879cf1830286",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/kelp.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.75.0-dev, Fancy graphics. Reviewed the tip and stalk joins and 20-frame underwater movement. Bone meal grew a new tip and the original tip changed into a stalk.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "fd0b33e827e12c71d9ed487841a9a42b4392e7c2c426e2ead528c52a023e9cb6",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (animated kelp crown with the stalk's fitted basal stem)",
+    "source_sha256": "9587dab2de1aa80a0f488ce6fe176fa260cb8a747184f29e4270d4a3b6a8a4a6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/kelp_plant.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.75.0-dev, Fancy graphics. Reviewed the tip and stalk joins and 20-frame underwater movement. Bone meal grew a new tip and the original tip changed into a stalk.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "0c2d3b91e9b8fcda8e6fc7cb1c7cc83e3b73def8f2ac93aee789f0ea7e68092e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (animated sea-green ribbons with identical top and bottom stem joins)",
+    "source_sha256": "01eb80478ffbbd77f65bf55fc8ec993732b46c24ef1df0e49314aa51a00c9808",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/lantern.png": {
@@ -10477,6 +10535,17 @@
     "source_sha256": "bd3c42b706555b0e409b6a13bdc4b74cd93ee9d0d51c82ce1c5b56baabbbd46f",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/item/dried_kelp.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.75.0-dev, Fancy graphics. Reviewed the fresh and dried inventory sprites and the furnace input and output states.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "830462cd4420faf87d86c80fa5c7ece1ee0a7d98789c19f136f9a65d6ace5c6f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (toasted olive dried fronds)",
+    "source_sha256": "383aa3592ab7880c0750a3fde594266a524dcad2fbb89c87b14bc62cc3aa6faa",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/item/end_crystal.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.62.0-dev, Fancy graphics. Reviewed front and edge views, the held item and Survival placement of the crystal on obsidian in the End.",
@@ -10845,6 +10914,17 @@
     "sha256": "6b417c94facba26dd17dea831fd9a78fe4784dc35d4f5ca1b9351d1cac4f57f0",
     "source": "Original OpenAI ImageGen Phase 3 artwork (iron_sword)",
     "source_sha256": "e425c7f80d01a86353002186c8c679550673d4be4832e0333cd31085789065ff",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/kelp.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.75.0-dev, Fancy graphics. Reviewed the fresh and dried inventory sprites and the furnace input and output states.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "17fe366cfa7979d00164adbd43f4f29b2ac5ec3f06e2af58da34cc631a3694d9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (fresh folded seaweed item silhouette)",
+    "source_sha256": "ebd86c753fedce705197092768c321a7a3f2923e39f6a99b6d6fdb3ef5ea2fcd",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/lantern.png": {

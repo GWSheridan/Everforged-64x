@@ -187,9 +187,11 @@ Run `/function everforged:phase_3_sticky_blocks_enter`, then `phase_3_sticky_blo
 
 Run `/function everforged:phase_3_water_utility_enter`, then `phase_3_water_utility_gallery` to see the dry and wet sponge joins, all three kinds of ice and the contrast backdrop. In a copy of the QA world, run `phase_3_water_utility_use_enter` and `phase_3_water_utility_use`. Place a sponge against the bottom of the tank, dry a wet sponge in the furnace, and compare the three glowstone samples with the shaded ice.
 
+Run `/function everforged:phase_3_kelp_enter`, then `phase_3_kelp_gallery` to inspect the underwater animation, bale joins and items. In a copy of the QA world, run `phase_3_kelp_use_enter` and `phase_3_kelp_use`. Apply bone meal to the underwater tip. Use a dried kelp block as furnace fuel to smelt a fresh kelp item.
+
 After editing the navigation frames or numbered Light sprites, run `python tools/navigation_models.py build/client/1.21.1.jar` to bake each item's closed case and verify that every frame or level uses the same silhouette.
 
-If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, minecart, chest minecart, hopper minecart, furnace minecart, TNT minecart, command block minecart, structure void, barrier, lever, bell, flower pot, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
+If you edit a bow, crossbow, rod, riding lure, brush, trial key, wind charge, mace, End crystal, minecart, chest minecart, hopper minecart, furnace minecart, TNT minecart, command block minecart, structure void, barrier, lever, bell, flower pot, kelp, dried kelp, trial trim template, ominous bottle, torch, lantern, chain, soul lantern, soul torch, campfire, soul campfire, cake or candle sprite, regenerate the closed side faces with `python tools/ranged_models.py build/client/1.21.1.jar` and run the test suite. Use the pinned client from `python tools/everforged.py fetch-client`.
 
 Pass solid block IDs to the face audit when checking full replacement coverage. The audit follows blockstates and inherited model texture references and checks opacity in the built archive.
 

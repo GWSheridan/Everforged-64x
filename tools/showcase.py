@@ -5077,6 +5077,51 @@ def main():
     for name, commands in phase_3_water_utility.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    kelp_gallery = [
+        "fill -14 202 14102 14 216 14155 minecraft:smooth_stone hollow",
+        "fill -10 202 14108 10 212 14125 minecraft:glass outline",
+        "fill -9 203 14109 9 211 14124 minecraft:water",
+        "fill -9 203 14109 9 203 14124 minecraft:sand",
+        "kill @e[tag=everforged_kelp_gallery]",
+        "fill -4 204 14137 4 206 14137 minecraft:dried_kelp_block",
+        "fill -4 204 14138 4 204 14141 minecraft:dried_kelp_block",
+        "setblock 0 209 14134 minecraft:dried_kelp_block",
+        'summon minecraft:item_display -3.5 205.2 14147.5 {item:{id:"minecraft:kelp",count:1},Tags:["everforged_kelp_gallery"]}',
+        'summon minecraft:item_display 3.5 205.2 14147.5 {item:{id:"minecraft:dried_kelp",count:1},Tags:["everforged_kelp_gallery"]}',
+    ]
+    for x, height in zip((-6, -3, 0, 3, 6), (206, 208, 209, 207, 208)):
+        kelp_gallery.extend([
+            f"setblock {x} {height} 14117 minecraft:kelp[age=25]",
+            f"fill {x} 204 14117 {x} {height - 1} 14117 minecraft:kelp_plant",
+        ])
+    kelp_gallery.append("tp @s .5 206.1 14110.5 0 -4")
+    phase_3_kelp = {
+        "phase_3_kelp_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 14123.5",
+        ],
+        "phase_3_kelp_gallery": kelp_gallery,
+        "phase_3_kelp_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 14228.5",
+        ],
+        "phase_3_kelp_use": [
+            "fill -14 202 14205 14 216 14263 minecraft:smooth_stone hollow",
+            "fill -7 203 14213 7 210 14224 minecraft:glass outline",
+            "fill -6 204 14214 6 209 14223 minecraft:water",
+            "fill -6 203 14214 6 203 14223 minecraft:sand",
+            "setblock 0 204 14219 minecraft:kelp[age=0]",
+            "setblock 7 203 14236 minecraft:furnace[facing=north]",
+            "clear @s",
+            "gamemode survival @s",
+            "effect give @s minecraft:water_breathing 120 0 true",
+            "item replace entity @s weapon.mainhand with minecraft:bone_meal",
+            "tp @s .5 204 14216.5 0 22",
+        ],
+    }
+    for name, commands in phase_3_kelp.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 1, 3, 4, 7, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
