@@ -1829,6 +1829,18 @@
     "source_sha256": "ea44608a1c8fa904a7824445dbde22e91f69c7507f0374e745e62c1d2277026b",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/coal_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors. Verified coal-block furnace fuel smelting raw iron into one ingot.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "3c8ef9151268ff8eeae611bd3644e21e7a98d1da77cac33b96a3c800e37ebefc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (compacted anthracite and dark cleavage)",
+    "source_sha256": "4a55a2e8f30ad319fd4d3c300e0e7f150d594b37d47a433b1bdc4d2c183aced6",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/coal_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -3067,6 +3079,18 @@
     "source_sha256": "6b66df8c8582ec26d9d6184e2f7393380c58b4aeec0e05e6c88e1f9227ecc375",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/diamond_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors. Verified the five-material beacon and its paid Speed effect in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "8afe219abbda612f7ef626f5aaeeee3ad3b2e29bef78ae730b239266b97d152f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (ice-blue polished diamond facets)",
+    "source_sha256": "66fbec5276c37847813749e1633fce56ff3a306a9b07a855f7ae930f3e86ad79",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/diamond_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -3206,6 +3230,18 @@
     "sha256": "db1bf217b276f4a5e93d9a42f0beb993df96f49898755a6c670e62cc760cbf9b",
     "source": "Original OpenAI ImageGen Phase 3 artwork (dropper_front_vertical)",
     "source_sha256": "28efc821de5e0f2b881570ddf99711c5b0a924d111a56cace96052b7cbd7b6bf",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/emerald_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors. Verified the five-material beacon and its paid Speed effect in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "107494ea0846da3918c0128baed9e2b3b79d73ecbd1690e03471c7831fa389d2",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (deep green crystalline emerald facets)",
+    "source_sha256": "a8c0c7ca9381deb2a44dfbcfe22ee5de6ac9761798756fad5959849e6698acb6",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/emerald_ore.png": {
@@ -3741,6 +3777,18 @@
     "source_sha256": "555c394892ed605308fc09cc3fdfdb74e7ac55888ae19f39460c3801d4ab4e4c",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/gold_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors. Verified the five-material beacon and its paid Speed effect in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "9d68502b6f1610f64af45dd632ef6581908cdd94d5d7882b48fc86ff589cd992",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (warm planished gold)",
+    "source_sha256": "c33928a9e6fe8d119a9a5bcdce9f578177ef843889ad32e0f38f725cb05d03da",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/gold_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -4109,6 +4157,18 @@
     "source_sha256": "530167f63c2b469ef7b4a48fea2daa9a7e3e13a171bdb95e02a4c42603ab77ab",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/iron_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors. Verified the five-material beacon and its paid Speed effect in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "fc9c95845fe2a41f8ae813152aca4af6fa5440a9c6d54dda939cc11f61576031",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (neutral cool planished iron)",
+    "source_sha256": "aa1f7207d0faa2bd6c5708304a9b57b02e6c31117e75fbbe148ab01d76c1e1eb",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/iron_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -4301,6 +4361,18 @@
     "sha256": "bb0144ec2d6da9b60edad2d4439add47e89d839421723f62ebd7033e9f3f083a",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft 1.21.1 (amber lantern faces and forged caps, with native flicker)",
     "source_sha256": "36b4d7ef71b20463ece8d92903a8b44237f1242cf6c9c4c9e9048a025e55f27a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/lapis_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "a1bebeb2d0209f430b3fbabef8897fdc5bf6c390403fa318ff7bd6794d9bac03",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (ultramarine lapis with small pyrite flecks)",
+    "source_sha256": "36d19b873b8e865011f08acd79b316b440f620ff46da30c5ca5d83ae188897b9",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/lapis_ore.png": {
@@ -5051,6 +5123,18 @@
     "sha256": "b511cc31f9b4b2680868a7ecdbc20c4e5297cb59a4c3a19368abfedcbc6fc64c",
     "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
     "source_sha256": "3d40a905d2c68dde4f56017feefe80bd4c108be5c75542ebe5bf100ca3ad4d54",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/netherite_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors. Verified the five-material beacon and its paid Speed effect in Survival.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "edc8549917585ac8d4245418f644d35fd7550ab20f689c2e42e1d3cb48f5197b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (dark folded alloy with fine heat marks)",
+    "source_sha256": "19edc123f59eb3759205f810ea8044e3dc524f080311fce8cbc11f056e3990c3",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/netherrack.png": {
@@ -6117,6 +6201,42 @@
     "sha256": "7aa31a2466a172a77886430250dbb620f1a6f8a2dcb3fc375b9e717f7593bc28",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
     "source_sha256": "b1c12a5a9897cf7a815d6b23af6110aba84ac5767289023b72bdb45b75117bfc",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/raw_copper_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "1dec885b7ce5135cb8bfd4c3923c6a77ecd1de47e11fdd0f5183c0a6eab34764",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (burnished raw copper with a trace of patina)",
+    "source_sha256": "d34760d1d905b731f576b76f91bc4631d78aa700bee733b9072752dc59bc6a53",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/raw_gold_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors. Replacing refined gold with raw gold deactivated the beacon.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "10225978c0171c6044541038d83cb42ecfd6257fe14828a24d7e6199e4bb2e7d",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (compacted ochre gold nuggets)",
+    "source_sha256": "0b3e9f1d071810f734eaea034cd6e5c8679fbc69a8f73a8855e3f135f18c07e3",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/raw_iron_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.79.0-dev, Fancy graphics. Reviewed all six opaque faces and both axes of repeat on walls and floors.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "0d3ed0ab78c9f76a21f54c4e5cf89da4fc6b9e45289f970a8443c4503650685c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (rough pale iron nodules with rusty seams)",
+    "source_sha256": "5b3d33ab35da4a89442451fc20caf284950d1156f69ba095dd2ffead73536fb9",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/red_candle.png": {

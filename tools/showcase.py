@@ -5315,6 +5315,58 @@ def main():
     for name, commands in phase_3_coral.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    mineral_blocks = (
+        "iron_block", "gold_block", "diamond_block", "emerald_block", "netherite_block",
+        "coal_block", "lapis_block", "raw_iron_block", "raw_gold_block", "raw_copper_block",
+    )
+    mineral_gallery = [
+        "fill -16 201 14749 16 201 14824 minecraft:smooth_stone",
+    ]
+    for index, block in enumerate(mineral_blocks):
+        x = -12 + 6 * (index % 5)
+        wall = 14768 if index < 5 else 14796
+        y = 205 if index < 5 else 211
+        mineral_gallery.extend([
+            f"fill {x - 2} 204 {wall} {x + 2} 207 {wall} minecraft:{block}",
+            f"fill {x - 2} 203 {wall - 5} {x + 2} 203 {wall - 1} minecraft:{block}",
+            f"setblock {x} {y} 14815 minecraft:{block}",
+        ])
+    phase_3_mineral_storage = {
+        "phase_3_mineral_storage_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 219 14781.5",
+        ],
+        "phase_3_mineral_storage_gallery": [
+            *mineral_gallery,
+            "effect give @s minecraft:night_vision 240 0 true",
+            "tp @s .5 206.7 14754 0 11",
+        ],
+        "phase_3_mineral_storage_geology": ["tp @s .5 206.7 14782 0 11"],
+        "phase_3_mineral_storage_faces": ["tp @s .5 211.5 14802.5 0 12"],
+        "phase_3_mineral_storage_undersides": ["tp @s .5 201.8 14825.5 180 -25"],
+        "phase_3_mineral_storage_use_enter": [
+            "effect clear @s minecraft:night_vision",
+            "execute in minecraft:overworld run tp @s .5 219 14862.5",
+        ],
+        "phase_3_mineral_storage_use": [
+            "fill -10 203 14849 10 203 14873 minecraft:smooth_stone",
+            "fill -1 204 14861 1 204 14863 minecraft:iron_block",
+            "setblock -1 204 14861 minecraft:gold_block",
+            "setblock 1 204 14861 minecraft:diamond_block",
+            "setblock -1 204 14863 minecraft:emerald_block",
+            "setblock 1 204 14863 minecraft:netherite_block",
+            "setblock 0 205 14862 minecraft:beacon",
+            "setblock 8 204 14856 minecraft:furnace[facing=north]",
+            "item replace block 8 204 14856 container.0 with minecraft:raw_iron",
+            "item replace block 8 204 14856 container.1 with minecraft:coal_block",
+            "tp @s 4.8 206.3 14855.5 33 14",
+        ],
+        "phase_3_mineral_storage_raw_base": ["setblock -1 204 14861 minecraft:raw_gold_block"],
+        "phase_3_mineral_storage_refined_base": ["setblock -1 204 14861 minecraft:gold_block"],
+    }
+    for name, commands in phase_3_mineral_storage.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

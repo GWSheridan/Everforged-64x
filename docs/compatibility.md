@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.78.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all live and dead coral cube faces and repeated surfaces, plus the plant, floor fan and wall fan cutouts. Native checks covered all four wall orientations and confirmed that every dry coral form died while the submerged samples stayed alive. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.79.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all exposed faces and wall and floor joins on the ten mineral storage blocks. A mixed tier-one beacon granted paid Speed in Survival. Raw gold disabled the beacon and refined gold restored it. Coal-block fuel smelted raw iron into an ingot. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

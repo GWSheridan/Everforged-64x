@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.79.0-dev
+
+- Added iron, gold and netherite alloy surfaces, faceted diamond and emerald, and compressed lapis and coal.
+- Added rough raw copper, iron and gold blocks with opaque faces and fitted repeat edges.
+- Added a storage-block gallery and tested the mixed beacon base and coal-block furnace fuel.
+
 ## 0.78.0-dev
 
 - Added all five live and dead coral families, with fitted repeat edges for the solid coral blocks.
