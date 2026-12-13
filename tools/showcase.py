@@ -5027,6 +5027,56 @@ def main():
     for name, commands in phase_3_sticky_blocks.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    water_gallery = ["fill -14 202 13900 14 217 13954 minecraft:smooth_stone hollow"]
+    water_materials = ("sponge", "wet_sponge", "ice", "packed_ice", "blue_ice")
+    for x, material in zip((-12, -7, -2, 3, 8), water_materials):
+        water_gallery.extend([
+            f"fill {x} 204 13920 {x + 2} 206 13920 minecraft:{material}",
+            f"fill {x} 204 13921 {x + 2} 204 13923 minecraft:{material}",
+            f"setblock {x + 1} 209 13916 minecraft:{material}",
+        ])
+    for x, material in zip((-6, -1, 4), water_materials[2:]):
+        water_gallery.extend([
+            f"setblock {x} 204 13939 minecraft:white_concrete",
+            f"setblock {x + 1} 204 13939 minecraft:black_concrete",
+            f"setblock {x} 205 13939 minecraft:black_concrete",
+            f"setblock {x + 1} 205 13939 minecraft:white_concrete",
+            f"fill {x} 204 13937 {x + 1} 205 13937 minecraft:{material}",
+        ])
+    water_gallery.append("tp @s .5 206.25 13908.1 0 10")
+    phase_3_water_utility = {
+        "phase_3_water_utility_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 13923.5",
+        ],
+        "phase_3_water_utility_gallery": water_gallery,
+        "phase_3_water_utility_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 14029.5",
+        ],
+        "phase_3_water_utility_use": [
+            "fill -14 202 14000 14 216 14067 minecraft:smooth_stone hollow",
+            "fill -8 203 14008 -2 204 14014 minecraft:smooth_stone",
+            "fill -7 204 14009 -3 204 14013 minecraft:water",
+            "fill -11 203 14026 -5 203 14033 minecraft:smooth_stone outline",
+            "setblock -8 203 14029 minecraft:ice",
+            "setblock 0 203 14029 minecraft:packed_ice",
+            "setblock 8 203 14029 minecraft:blue_ice",
+            "setblock -8 203 14030 minecraft:glowstone",
+            "setblock 0 203 14030 minecraft:glowstone",
+            "setblock 8 203 14030 minecraft:glowstone",
+            "setblock 0 203 14056 minecraft:ice",
+            "setblock 0 206 14020 minecraft:smooth_stone",
+            "setblock 4 203 14009 minecraft:furnace[facing=north]",
+            "clear @s",
+            "gamemode survival @s",
+            "item replace entity @s weapon.mainhand with minecraft:sponge",
+            "tp @s -4.5 205 14008.42 0 67",
+        ],
+    }
+    for name, commands in phase_3_water_utility.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 1, 3, 4, 7, 8, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

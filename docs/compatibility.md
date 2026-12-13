@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.73.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for honey and slime translucency, opaque honeycomb, all faces and adjoining tiles. Both pistons moved and returned their cargo and left the adjacent dissimilar block in place. Survival bounced on slime with full health and earned Sticky Situation sliding down honey. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.74.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for dry and wet sponge joins, all three ice textures and regular ice translucency. Survival sponge placement drained the tank and turned the sponge wet. The coal furnace returned one dry sponge. Regular ice melted beside glowstone, and packed, blue and shaded regular ice remained. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

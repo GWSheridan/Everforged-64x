@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.74.0-dev
+
+- Added porous dry and wet sponges with matching pore shapes and fitted repeat edges.
+- Added translucent regular ice, cloudy packed ice and deep blue ice with matching edges.
+- Added a showcase and Survival fixtures for absorption, furnace drying and melting beside glowstone.
+
 ## 0.73.0-dev
 
 - Added amber honey tops, sides and undersides and green slime gel with the native translucency.

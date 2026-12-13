@@ -967,6 +967,18 @@
     "source_sha256": "87655fb12eb53977a7928902c4ada9f8190d13c8d418d862799cb536e6aaa261",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/blue_ice.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.74.0-dev, Fancy graphics. Reviewed faces and joins with a contrast background. Regular ice retained native translucency and melted beside glowstone. Packed, blue and shaded regular ice remained.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c4c73d77bdc1fedcfde858298afc63d097f198631c99d407fd48f70bd70f2d92",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque deep glacial ice)",
+    "source_sha256": "1144fda6573d624fa5570223aee770ea68f1f6521107237ce1db999fd10029b3",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/blue_shulker_box.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.63.0-dev, Fancy graphics. Reviewed the closed and open palettes, adjoining shells, six facings and the living shulker. Survival mined, picked up, placed and reopened the cyan box with its five emeralds.",
@@ -3713,6 +3725,18 @@
     "source_sha256": "aa27f86e6ba3f9af896a1ecbae86eefefd99c00c74b1e90a7e949b137f920953",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/ice.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.74.0-dev, Fancy graphics. Reviewed faces and joins with a contrast background. Regular ice retained native translucency and melted beside glowstone. Packed, blue and shaded regular ice remained.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "2e1f8344782a609b65d5730b21a8ffb91d052de41844baa6ee36e5bfb7e19e0f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (pale ice threads with original native translucency)",
+    "source_sha256": "530167f63c2b469ef7b4a48fea2daa9a7e3e13a171bdb95e02a4c42603ab77ab",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/iron_ore.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Initial daylight visibility and appearance review in a vanilla 1.21.1 Creative world",
@@ -4976,6 +5000,18 @@
     "sha256": "100196b1d066ab1fb087e8bdac4a7c8f6c4222b3f7d2ffd9a889864888c84883",
     "source": "Original OpenAI ImageGen artwork fitted to the native 64px layout",
     "source_sha256": "32da4469f218f5bd1c787e460b580e87d6198657f182d7f1eec5d7c758d34d50",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/packed_ice.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.74.0-dev, Fancy graphics. Reviewed faces and joins with a contrast background. Regular ice retained native translucency and melted beside glowstone. Packed, blue and shaded regular ice remained.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "23c2dae470674d36fad76b2ad32005d1b13d37ac7df6149626cc9af7ac7bd3f1",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque compressed blue frost)",
+    "source_sha256": "ff44052e595cdcfb2eb2dbde0e9c8c9df845b98970857ea4a94ccbd9204b4085",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/packed_mud.png": {
@@ -6803,6 +6839,18 @@
     "source_sha256": "81fd4258ed425056e6138ac0711f5567c7459ac5cf05e47cb52c53dfb1ad5c62",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/sponge.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.74.0-dev, Fancy graphics. Reviewed the matching pores and opaque joins. In Survival the dry sponge drained the tank and became wet. Furnace drying produced one dry sponge.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c29e535f1faaa811591ecb0e75f2a6dd77efbed0b9536ab398eb5a8818625a58",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (golden porous sponge tiles)",
+    "source_sha256": "1ae81d0cb472c1694ec4211edb4bc2741a3645e904a9008447d22011fa6bc65b",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/spore_blossom.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.17.0-dev, Fancy review in Lush Caves of planted and potted azaleas, adjoining foliage and visible inset planes, rooted dirt joins, hanging roots, blossom underside, berry and bare vine stems and tips, native light level 14, and held glow berries",
@@ -8153,6 +8201,18 @@
     "sha256": "5f402cff9ded1b6a2a0e9f2739ffd980ecba7a10cc5e8c3bed3e7781964fa938",
     "source": "Original OpenAI ImageGen artwork fitted to the 64px Minecraft layout",
     "source_sha256": "3cc66b36223a0255a1953bdfdc7b03dcb7c29ffd8fc0657e20c883121d39a1ae",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/wet_sponge.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.74.0-dev, Fancy graphics. Reviewed the matching pores and opaque joins. In Survival the dry sponge drained the tank and became wet. Furnace drying produced one dry sponge.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "67deb6d9a95b27719c1844a28c64af281d067750997668e0f6483bac5d2babb1",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (the original dry pores with waterlogged ImageGen color and subtle moisture)",
+    "source_sha256": "005db5d0344ec2b08756b65694ebb24f2dfd8bca484a865fa34bf783d83ac027",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/white_candle.png": {
