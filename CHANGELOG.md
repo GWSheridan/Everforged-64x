@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.77.0-dev
+
+- Added animated rough prismarine, staggered prismarine bricks and dark prismarine tesserae across blocks, stairs, slabs and walls.
+- Kept the native prismarine colour schedule and matched the repeat edges for large walls and floors.
+- Added a showcase for exposed faces, connected masonry and dry and underwater placement.
+
 ## 0.76.0-dev
 
 - Added swaying short and tall seagrass with a continuous animated join across the tall halves.

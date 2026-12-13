@@ -5188,6 +5188,61 @@ def main():
     for name, commands in phase_3_aquarium_plants.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    prismarine_gallery = [
+        "fill -14 201 14499 14 216 14551 minecraft:smooth_stone hollow",
+    ]
+    for x, material in zip((-9, 0, 9), ("prismarine", "prismarine_bricks", "dark_prismarine")):
+        staircase = "prismarine_brick" if material == "prismarine_bricks" else material
+        prismarine_gallery.extend([
+            f"fill {x - 3} 203 14508 {x + 3} 203 14514 minecraft:{material}",
+            f"fill {x - 3} 204 14515 {x + 3} 209 14515 minecraft:{material}",
+            f"setblock {x} 207 14526 minecraft:{material}",
+            f"fill {x - 2} 203 14533 {x + 2} 203 14537 minecraft:{material}",
+            f"fill {x - 2} 204 14535 {x} 204 14535 minecraft:{staircase}_stairs[facing=south]",
+            f"setblock {x + 1} 204 14535 minecraft:{staircase}_stairs[facing=east]",
+            f"setblock {x + 2} 204 14535 minecraft:{staircase}_stairs[facing=south,half=top]",
+            f"setblock {x - 2} 204 14537 minecraft:{staircase}_slab[type=top]",
+            f"setblock {x - 1} 204 14537 minecraft:{staircase}_slab[type=bottom]",
+            f"setblock {x} 204 14537 minecraft:{staircase}_slab[type=double]",
+        ])
+    prismarine_gallery.extend([
+        "fill -6 203 14540 6 203 14543 minecraft:prismarine",
+        "fill -5 204 14542 5 204 14542 minecraft:prismarine_wall",
+        "setblock 0 204 14541 minecraft:prismarine_wall",
+        "setblock 0 204 14543 minecraft:prismarine_wall",
+        "tp @s .5 205.2 14503.8 0 10",
+    ])
+    phase_3_prismarine = {
+        "phase_3_prismarine_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 14522.5",
+        ],
+        "phase_3_prismarine_gallery": prismarine_gallery,
+        "phase_3_prismarine_above": ["tp @s .5 212.7 14519.8 0 45"],
+        "phase_3_prismarine_below": ["tp @s .5 201.9 14517.9 0 -25"],
+        "phase_3_prismarine_back": ["tp @s .5 205.1 14538.2 180 0"],
+        "phase_3_prismarine_shapes": ["tp @s .5 205.3 14547 180 14"],
+        "phase_3_prismarine_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 14563.5",
+        ],
+        "phase_3_prismarine_use": [
+            "fill -10 202 14554 10 213 14575 minecraft:smooth_stone hollow",
+            "fill -9 203 14555 9 203 14574 minecraft:prismarine_bricks",
+            "fill 1 204 14557 8 210 14571 minecraft:glass outline",
+            "fill 2 204 14558 7 209 14570 minecraft:water",
+            "fill 2 203 14558 7 203 14570 minecraft:dark_prismarine",
+            "setblock -4 204 14566 minecraft:prismarine_brick_slab[type=bottom]",
+            "clear @s",
+            "gamemode survival @s",
+            "effect give @s minecraft:water_breathing 120 0 true",
+            "item replace entity @s weapon.mainhand with minecraft:prismarine_brick_slab",
+            "tp @s -3.5 204 14562.5 0 16",
+        ],
+    }
+    for name, commands in phase_3_prismarine.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

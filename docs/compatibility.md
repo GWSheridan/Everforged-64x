@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.76.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for short and tall seagrass motion and joins, both item sprites, and all dry and waterlogged sea pickle counts. Survival used bone meal to grow tall seagrass and a four-pickle cluster on live coral. The waterlogged counts produced light levels 6, 9, 12 and 15, and all dry counts stayed at zero. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.77.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all prismarine cube faces, repeated walls and floors, the colour cycle, three stair and slab families and connected prismarine walls. In Survival a brick slab merged into a double slab, and dark prismarine stairs placed in source water became waterlogged. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |

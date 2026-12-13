@@ -2598,6 +2598,18 @@
     "source_sha256": "46b1854a2c81c529284e073f4e2a673e439447ec8a09a7556a011c88d972a02c",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/dark_prismarine.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.77.0-dev, Fancy graphics. Reviewed all six orientations and repeating wall and floor faces. The Survival player placed a waterlogged stair in source water.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "2a037fec9f8fb75a43d8f95188100ea234d972ec2f5d69ecfd710aca44ba6d9b",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (fitted deep-teal tesserae and single-width mortar joints)",
+    "source_sha256": "d2f716dcd26a36134312b83b5539469837eb991362101aa5414bf1a2b28acc84",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/daylight_detector_inverted_top.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.58.0-dev, Fancy graphics. Reviewed opaque lamp and detector faces and adjoining tiles in both states. The daylight and inverted circuits switched at noon and midnight. Survival verified manual inversion and a lever-powered lamp transitioning from light level 0 to 15 and back to 0.",
@@ -5565,6 +5577,30 @@
     "sha256": "ee30877a2aa1f86343339034f44a94cf939b33de7fdf0e4894cefef6d8b25afa",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (forged iron rails and oak sleepers with matched end profiles)",
     "source_sha256": "6b66df8c8582ec26d9d6184e2f7393380c58b4aeec0e05e6c88e1f9227ecc375",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/prismarine.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.77.0-dev, Fancy graphics. Reviewed all six orientations and repeating wall and floor faces. Reviewed the colour changes, wall connections and rough stair and slab faces.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "f6e92512981b559cee52b3054869f30d8e7f562499361771976a2a3be24a567d",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (screened repeat edges, fixed stone grain and four shades on the native frame schedule)",
+    "source_sha256": "b0c3b53684fe10fda7911a98674dd9572aab3122a5e9abafcd948761ad12e250",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/prismarine_bricks.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.77.0-dev, Fancy graphics. Reviewed all six orientations and repeating wall and floor faces. The Survival player merged a lower slab with a second brick slab.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "c46ef9a3c46c9b469a4b6917ab3fa23429a8fb9f20e2f22f264b8ca8eca0bd4c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (fitted running bond and single-width mortar joints)",
+    "source_sha256": "17a5625debaa1f076ebb18fd69a5ddfca842d62c9e687f4749271307893d727c",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/pumpkin_side.png": {
