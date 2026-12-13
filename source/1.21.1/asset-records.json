@@ -6509,6 +6509,28 @@
     "source_sha256": "3700fb465eef02439fe3bbda41a2172792539aef79393c796de41a71c73bcffc",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/sea_pickle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.76.0-dev, Fancy graphics. Reviewed all dry and waterlogged counts and their body faces. Live coral supported bone meal growth from one to four. Measured wet light levels 6, 9, 12 and 15 and zero light for all four dry counts.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "905133fa8d8f366dff4f7c22c61f9d44500056d842f0066a05c0cdb6ea6635e4",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (native fitted olive body faces, open cup and translucent-model tip silhouette)",
+    "source_sha256": "f17cddc187b657f785e826f4216891e2cd86edb3c02b559cb4ecb671f56eb2a9",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/seagrass.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.76.0-dev, Fancy graphics. Reviewed short and tall underwater animation, the moving join and Survival bone meal growth into the two linked tall halves.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "e8811347f4f2e762ccddbfcea514780fd74917f46d7d3746aba4ba3ef259e596",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (short rooted seagrass with an 18-frame ripple loop)",
+    "source_sha256": "efc02e899aeda51b854e30b0a82cb1920dfac205a57afcd4e37e2fb961c98dde",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/short_grass.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
@@ -7492,6 +7514,28 @@
     "sha256": "1804c2b4fe270067842ea5f3a7b718f718aeaaabecfad703e1d6579bb000bb3c",
     "source": "Original OpenAI ImageGen two-block grass sprite split at the aligned Minecraft center join",
     "source_sha256": "d8b19ad4322fbd8b46cf4f0330d678f47cba9b927c628f841b4e0274240565e6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tall_seagrass_bottom.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.76.0-dev, Fancy graphics. Reviewed short and tall underwater animation, the moving join and Survival bone meal growth into the two linked tall halves.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "0d33fb7fdb1f664c28ef5e3ca60129b639de127e64bc312cdf9d13ef3490e998",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (rooted lower half with scanline-matched joins to the upper blades)",
+    "source_sha256": "6cf925a4a944be0d1065c15a17c27d1fb174c2f1dc88517854d29ffc8971bd6d",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tall_seagrass_top.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.76.0-dev, Fancy graphics. Reviewed short and tall underwater animation, the moving join and Survival bone meal growth into the two linked tall halves.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "914fc16fae5808437c1221db1ab03f98f32a4e34dcac1fa77c2313370d869437",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (top blades in the shared 19-frame tall plant motion)",
+    "source_sha256": "6cf925a4a944be0d1065c15a17c27d1fb174c2f1dc88517854d29ffc8971bd6d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/target_side.png": {
@@ -12019,6 +12063,28 @@
     "sha256": "380b0d26eee355d0ad6e75136b750b579f6035adbeb0d88df7b0256c595afdcf",
     "source": "Original OpenAI ImageGen Phase 3 artwork (Scrape motif on ImageGen fired-clay sherd), fitted for Minecraft 1.21.1",
     "source_sha256": "d5abd91650fc2c88fda3545944aed69316058a2517237d5ecf57708caf7337d6",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/sea_pickle.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.76.0-dev, Fancy graphics. Reviewed the original inventory sprite and its fitted opaque side faces.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "96b2df375e55664a3bd8b453d24f7790d7b239d43694ddd4ea7a5cd24f9501ef",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (olive tunicate inventory silhouette with an open cup)",
+    "source_sha256": "229821b70eb467d8bb76b7c480c414fd6edaac759aba9b8b579ff1651846c0b7",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/item/seagrass.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.76.0-dev, Fancy graphics. Reviewed the original inventory sprite and its fitted opaque side faces.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "sha256": "cdeaa1d5b81353567554783d546fe9e92a98f0ee26b537bd16fd60d3f625f52a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (compact folded green grass blades)",
+    "source_sha256": "421a00c73afda2511ebbbd437ec50a44409757fbe467c6ab0d11c63483a062f2",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/item/sheaf_pottery_sherd.png": {

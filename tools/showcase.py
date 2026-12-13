@@ -5122,7 +5122,73 @@ def main():
     for name, commands in phase_3_kelp.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
-    for value in (0, 1, 3, 4, 7, 8, 10, 11, 12, 14, 15):
+    aquarium_gallery = [
+        "fill -14 202 14300 14 216 14358 minecraft:smooth_stone hollow",
+        "fill -10 203 14308 10 211 14324 minecraft:glass outline",
+        "fill -9 204 14309 9 210 14323 minecraft:water",
+        "fill -9 203 14309 9 203 14323 minecraft:sand",
+        "fill -10 203 14328 10 211 14342 minecraft:glass outline",
+        "fill -9 204 14329 9 210 14341 minecraft:water",
+        "fill -9 203 14329 9 203 14341 minecraft:sand",
+        "fill -8 204 14347 8 204 14347 minecraft:smooth_stone",
+        "kill @e[tag=everforged_aquarium_gallery]",
+        'summon minecraft:item_display -8.5 205.4 14348.5 {item:{id:"minecraft:seagrass",count:1},Tags:["everforged_aquarium_gallery"]}',
+        'summon minecraft:item_display 8.5 205.4 14348.5 {item:{id:"minecraft:sea_pickle",count:1},Tags:["everforged_aquarium_gallery"]}',
+    ]
+    for x in (-6, -2, 2, 6):
+        aquarium_gallery.append(f"setblock {x} 204 14317 minecraft:seagrass")
+    for x in (-4, 0, 4):
+        aquarium_gallery.extend([
+            f"setblock {x} 204 14317 minecraft:tall_seagrass[half=lower]",
+            f"setblock {x} 205 14317 minecraft:tall_seagrass[half=upper]",
+        ])
+    for count, x in enumerate((6, 2, -2, -6), start=1):
+        aquarium_gallery.extend([
+            f"setblock {x} 204 14337 minecraft:sea_pickle[pickles={count},waterlogged=true]",
+            f"setblock {x} 205 14347 minecraft:sea_pickle[pickles={count},waterlogged=false]",
+        ])
+    aquarium_gallery.append("tp @s .5 204.4 14310.9 0 10")
+    aquarium_use = [
+        "fill -14 202 14402 14 214 14473 minecraft:smooth_stone hollow",
+        "fill -7 203 14407 7 211 14423 minecraft:glass outline",
+        "fill -6 204 14408 6 210 14422 minecraft:water",
+        "fill -6 203 14408 6 203 14422 minecraft:sand",
+        "setblock -3 204 14415 minecraft:seagrass",
+        "fill 2 203 14414 4 203 14416 minecraft:brain_coral_block",
+        "setblock 3 204 14415 minecraft:sea_pickle[pickles=1,waterlogged=true]",
+    ]
+    for count in range(1, 5):
+        z = 14431 + 10 * (count - 1)
+        aquarium_use.extend([
+            f"fill -8 202 {z - 3} -2 211 {z + 3} minecraft:smooth_stone hollow",
+            f"fill 2 202 {z - 3} 8 211 {z + 3} minecraft:smooth_stone hollow",
+            f"fill -7 203 {z - 2} -3 208 {z + 2} minecraft:water",
+            f"setblock -5 203 {z} minecraft:sea_pickle[pickles={count},waterlogged=true]",
+            f"setblock 5 203 {z} minecraft:sea_pickle[pickles={count},waterlogged=false]",
+        ])
+    aquarium_use.extend([
+        "clear @s",
+        "gamemode survival @s",
+        "effect give @s minecraft:water_breathing 120 0 true",
+        "item replace entity @s weapon.mainhand with minecraft:bone_meal 2",
+        "tp @s -2.5 204 14412.5 0 22",
+    ])
+    phase_3_aquarium_plants = {
+        "phase_3_aquarium_plants_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 14324.5",
+        ],
+        "phase_3_aquarium_plants_gallery": aquarium_gallery,
+        "phase_3_aquarium_plants_use_enter": [
+            "gamemode spectator @s",
+            "execute in minecraft:overworld run tp @s .5 218 14432.5",
+        ],
+        "phase_3_aquarium_plants_use": aquarium_use,
+    }
+    for name, commands in phase_3_aquarium_plants.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
+    for value in (0, 1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",
             "predicate": {"light": {"light": value}},

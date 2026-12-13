@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.76.0-dev
+
+- Added swaying short and tall seagrass with a continuous animated join across the tall halves.
+- Added olive sea pickles with solid bodies, open cups and fitted underwater tips for all four counts.
+- Added seagrass and sea pickle items with closed side faces, plus growth and light test rooms.
+
 ## 0.75.0-dev
 
 - Added animated kelp tips and stalks with matching stems across the joins and through the full loop.
