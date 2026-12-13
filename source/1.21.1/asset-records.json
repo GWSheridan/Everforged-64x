@@ -1004,6 +1004,42 @@
     "source_sha256": "07b746894642e454ecae45ca7b863bf810fbd257e58d89e1734d923d79e09e04",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/brain_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "c235370f54543e9d79f590e0d2cc8a2ba3f305799e410709455193c39fb74fa2",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes)",
+    "source_sha256": "e406f59a43f46ca4c6d28335e5aaa7616fa1eff1106b729d9081b16ce20e9289",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/brain_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "0c5b6bfadda557ae7648d41d61ad1cddf29387c7f7bafc6f6dd26a537ac71e7a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges)",
+    "source_sha256": "b31325af021fbb22fa53fe26a37ac5122c64cdcc16e8881d21bf9960f28359cd",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/brain_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "cf6410ecacb778ec6713f18466a28a725ebc950d922abe7af68c33110163a2a0",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans)",
+    "source_sha256": "fffe82202d43e21f3e5daa31a318beeb7b5d0de49fd389d54883da26942c9b6a",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/brewing_stand.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.25.0-dev, Fancy graphics. Reviewed exposed faces, repeated surfaces, the open and closed enchanting book, all eight brewing bottle combinations and all eight cauldron fill states. Filled and drew water, brewed three awkward potions and enchanted a book.",
@@ -1098,6 +1134,42 @@
     "sha256": "1831746def0f416ea5ba6210d3c0dd16479d67d8982b972538ddcafac5bc017c",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (brown matching opaque shulker box particle material)",
     "source_sha256": "6ec57e2ad400070b3265a0c85885348bbe346d060a19081a73e5f856309542b4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bubble_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "09d9aa62866ffb8fe5aa4943d850eb7acfe178810ab1f2c0a419cfe70a50a6c2",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes)",
+    "source_sha256": "228467e8691b23cabebda71dff88a03af60ca7d09d8fec77fb7b55d5e1640cef",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bubble_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "bc61d328a8722ad5373af8221e89642225edd81651322da405596404a2e71e4e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges)",
+    "source_sha256": "8d2f812f1eb2c2725a494dbe652b89a6db9c0685372947f21e30f884db932625",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/bubble_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "37552c00618c5d48506fdff700d83aa191fa1047fd4e337ca8450c166c6038d3",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans)",
+    "source_sha256": "6db8ae1123825737e371c7187d070d76eeb368585290717f01a778b16c255e48",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/budding_amethyst.png": {
@@ -2646,6 +2718,78 @@
     "source_sha256": "9fe95ca178803ba57c3a6c10040dfad1892b047c9df856b820265b13bc30b196",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/dead_brain_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "eb1a735e8f2cae29c1e6afd2f7b31d4c8ee7620f60cb16a99da3e0b2afc5bb18",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes, ash-grey palette)",
+    "source_sha256": "e406f59a43f46ca4c6d28335e5aaa7616fa1eff1106b729d9081b16ce20e9289",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_brain_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "264adf0a2d79ba3b44a864baf04235cd96556dd3f773ea9fb6fae9cb61bff9bd",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges, ash-grey palette)",
+    "source_sha256": "b31325af021fbb22fa53fe26a37ac5122c64cdcc16e8881d21bf9960f28359cd",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_brain_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "83e0147de27aae398292a5f5bac530e7a57723c0dc99347d185ab1089c0773c7",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans, ash-grey palette)",
+    "source_sha256": "fffe82202d43e21f3e5daa31a318beeb7b5d0de49fd389d54883da26942c9b6a",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_bubble_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "522d74855b0b04f0dc10d0e18adf2993fae38121a1b1385efe60ea6c46a63367",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes, ash-grey palette)",
+    "source_sha256": "228467e8691b23cabebda71dff88a03af60ca7d09d8fec77fb7b55d5e1640cef",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_bubble_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "74f441c85777b930df03d0c3b626e5db8d83240aaaa47a9fca29dbf6cac8f6d1",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges, ash-grey palette)",
+    "source_sha256": "8d2f812f1eb2c2725a494dbe652b89a6db9c0685372947f21e30f884db932625",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_bubble_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "709b7f0dd8d6be2449706ab9efadb245a2885704ceb4685b5f001040855f918f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans, ash-grey palette)",
+    "source_sha256": "6db8ae1123825737e371c7187d070d76eeb368585290717f01a778b16c255e48",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/dead_bush.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.5.0-dev, native Fancy graphics gallery, layered canopy, plant alignment, solid faces and adjoining materials",
@@ -2656,6 +2800,114 @@
     "sha256": "ac3ec69972b8655a7a4fe878b49d94915cf54e2f63ffbd147049fd036875abf0",
     "source": "Original OpenAI ImageGen art with 64px palette and edge finishing",
     "source_sha256": "9127a7b444ebb041f80682e4f54c438206611edc30d39c100c3f323ad46ab77c",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_fire_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "d93c62245ff4cf2188bdac806fc4be7a30ee62694c15ee4de967c69e80734830",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes, ash-grey palette)",
+    "source_sha256": "8455830412eeb6e0b6a44232c22fbe5f21907412a53201869cc05cb13c945cd0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_fire_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "22e6294a39bc834b23efbd2376ef7c6711a0213fa188b1f50752f53bcf92515c",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges, ash-grey palette)",
+    "source_sha256": "537b0c47e44c920672b128b84724c43fc59835232b72a14871b8a294df7722b0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_fire_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "790b73d6017aedae7894a9bfaf51e12805f8a4d2d8ed0dfec0d9515475a2e86a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans, ash-grey palette)",
+    "source_sha256": "953dcc93730a3811a51d5e4ff906bf633e84e3a7a7465ad015d12557adeebb53",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_horn_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "513a70ebe30e1597493cfae7df1dc1f8e91da42e9eeb747fee0d6e4b6dbfdb9e",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes, ash-grey palette)",
+    "source_sha256": "2cbbdae867147947dc560a371f305bc68b03540f89f6d0cdebbf393351227562",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_horn_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "4de2c9a73f1d0db97b859d424385df4592dfcf5875f3fae261ebf0910a3183c8",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges, ash-grey palette)",
+    "source_sha256": "b086bdf8e2431e56342a1fc9caa28a38211b5f21d11a40f1543fd69d01f2a213",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_horn_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "2fc23b45e9f28c7ed020c9ed1403a419d52a7f309a81b43cd3cca51441692787",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans, ash-grey palette)",
+    "source_sha256": "f2e4fcd1c8cd63ee130b8d556d6eddd8437d81a11972f2f86a24f8b7df2000f4",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_tube_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "fcd0f60713d42e39eb221070d594fe65944f0e4f21a13565c9eccf3e10dd7495",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes, ash-grey palette)",
+    "source_sha256": "b3d8c48e29a7a689d3dff19d4ce1c757c03ae4ca5fd5e1e9e7a2d74dbe65c1ab",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_tube_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "5270ef369731509dcdcc97efeabafe0c90c9a917efb6bfcc33c3cf25b0eca84f",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges, ash-grey palette)",
+    "source_sha256": "19ab181d6b4d402d7fc8faabb5190f7277eabc12a3b04ee7d2d9db19de7a9821",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/dead_tube_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "489db9a276039c85e9ed98afb60144fb362096cb722f97da1249d84cc3df2b87",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans, ash-grey palette)",
+    "source_sha256": "1d42fd07fd405d130ebfd27d217e776d1d714855990be6e1b76de8a165b8eb2d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/deepslate.png": {
@@ -3298,6 +3550,42 @@
     "source_sha256": "6fe31f3c8b7387de0575674ad545731356222fb8068b96c16d457715aff767fd",
     "stage": "in_game_tested"
   },
+  "assets/minecraft/textures/block/fire_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "47b2ed0a18ea7c04e1f345550bf42c2bf55967496c9aaec4fdf0dba00c56a6f9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes)",
+    "source_sha256": "8455830412eeb6e0b6a44232c22fbe5f21907412a53201869cc05cb13c945cd0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/fire_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "d04c2a6f0c14eb8072a33af9cdbb6c530fb52f4e8f62bc04930a976a1ab4db19",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges)",
+    "source_sha256": "537b0c47e44c920672b128b84724c43fc59835232b72a14871b8a294df7722b0",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/fire_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "47fcb118c5f29b4a885ace9e46f7bc7abeb2177158428747e31e84c17b484aa5",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans)",
+    "source_sha256": "953dcc93730a3811a51d5e4ff906bf633e84e3a7a7465ad015d12557adeebb53",
+    "stage": "in_game_tested"
+  },
   "assets/minecraft/textures/block/fletching_table_front.png": {
     "automated_validation": "passed",
     "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.24.0-dev, Fancy review of the three workstation cubes, their filled sides and undersides, adjoining wood faces and all loom orientations, real loom banner pattern application, two copies of a freshly initialized map with the same map ID, and a villager claiming the tested fletching table",
@@ -3771,6 +4059,42 @@
     "sha256": "6e6d8dc94ff5e59974ee79f8c19fbd99d8d53f2b2516d122fda3a897e87d84dc",
     "source": "Original OpenAI ImageGen Phase 3 artwork (hopper_top)",
     "source_sha256": "aa27f86e6ba3f9af896a1ecbae86eefefd99c00c74b1e90a7e949b137f920953",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/horn_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "75ccc275d13d9be63cbd38e7d921f5f8d46528f59df3c9793043cfeb5a031134",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes)",
+    "source_sha256": "2cbbdae867147947dc560a371f305bc68b03540f89f6d0cdebbf393351227562",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/horn_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "3df76937a78731f08140e705814c706ed7ab8d6a4955a65d30283b1567bf2be9",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges)",
+    "source_sha256": "b086bdf8e2431e56342a1fc9caa28a38211b5f21d11a40f1543fd69d01f2a213",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/horn_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "8d96d9554ddf789f7ff7ca84f19fc8207b1ad11d47354316cfc3325f38b985cc",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans)",
+    "source_sha256": "f2e4fcd1c8cd63ee130b8d556d6eddd8437d81a11972f2f86a24f8b7df2000f4",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/ice.png": {
@@ -7799,6 +8123,42 @@
     "sha256": "9b416a22b4153d9178abd5f969d2d99c62052ae56c0a30fed8b7f053f1ba3981",
     "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (brass tension eyelet with a deliberately open centre)",
     "source_sha256": "0e758628efa8cecd2d6383526a1e63e3acd394e3344d01867264f27761adae67",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tube_coral.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the matching rooted cutouts on the two plant planes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "7bc8b5e4ce8c15fb9c190787ad3a70abd851388ff811fa287de34b2ed90bc25a",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native coral plant planes)",
+    "source_sha256": "b3d8c48e29a7a689d3dff19d4ce1c757c03ae4ca5fd5e1e9e7a2d74dbe65c1ab",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tube_coral_block.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed exposed cube faces and repeating panels on both axes. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": true,
+    "sha256": "118b889f768104c1b0f46dcecb0193b6a38a18d1ed80308fd5c97d3612ac7754",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (opaque coral surface with fitted repeat edges)",
+    "source_sha256": "19ab181d6b4d402d7fc8faabb5190f7277eabc12a3b04ee7d2d9db19de7a9821",
+    "stage": "in_game_tested"
+  },
+  "assets/minecraft/textures/block/tube_coral_fan.png": {
+    "automated_validation": "passed",
+    "in_game_evidence": "Minecraft Java 1.21.1 Standard 0.78.0-dev, Fancy graphics. Reviewed the fitted cutout on the floor and wall fans and verified the native wall rotations. Verified that dry coral changed to its dead form and submerged coral stayed alive.",
+    "in_game_verified_editions": [
+      "standard"
+    ],
+    "seamless": false,
+    "sha256": "29aaa44388ea719fc27fd7cddfaeb14661da0f06b0667aa44ef6c3e3298dc8df",
+    "source": "Original OpenAI ImageGen artwork fitted to Minecraft Java 1.21.1 (anchored cutout for the native wall and floor fans)",
+    "source_sha256": "1d42fd07fd405d130ebfd27d217e776d1d714855990be6e1b76de8a165b8eb2d",
     "stage": "in_game_tested"
   },
   "assets/minecraft/textures/block/tuff.png": {

@@ -5243,6 +5243,78 @@ def main():
     for name, commands in phase_3_prismarine.items():
         function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
 
+    coral_types = ("tube", "brain", "bubble", "fire", "horn")
+    coral_blocks = [
+        "fill -16 200 14597 16 216 14641 minecraft:smooth_stone hollow",
+        "fill -15 201 14598 15 215 14640 minecraft:water",
+    ]
+    coral_forms = [
+        "fill -16 200 14644 16 214 14688 minecraft:smooth_stone hollow",
+        "fill -15 201 14645 15 213 14687 minecraft:water",
+        "fill -15 203 14652 15 203 14684 minecraft:smooth_stone",
+        "fill -14 204 14675 14 207 14675 minecraft:smooth_stone",
+        "setblock 0 205 14682 minecraft:prismarine",
+    ]
+    coral_drying = [
+        "fill -16 202 14696 16 213 14734 minecraft:smooth_stone hollow",
+        "fill -15 203 14716 15 212 14732 minecraft:glass outline",
+        "fill -14 204 14717 14 211 14731 minecraft:water",
+        "fill -14 203 14717 14 203 14731 minecraft:smooth_stone",
+        "fill -14 203 14704 14 203 14713 minecraft:smooth_stone",
+    ]
+    for x, species in zip((-12, -6, 0, 6, 12), coral_types):
+        base = f"{species}_coral"
+        coral_blocks.extend([
+            f"fill {x - 2} 207 14613 {x + 2} 209 14613 minecraft:{base}_block",
+            f"fill {x - 2} 203 14613 {x + 2} 205 14613 minecraft:dead_{base}_block",
+            f"fill {x - 2} 202 14609 {x + 2} 202 14612 minecraft:{base}_block",
+            f"setblock {x - 1} 207 14628 minecraft:{base}_block",
+            f"setblock {x + 1} 207 14628 minecraft:dead_{base}_block",
+        ])
+        for display_x, prefix in ((x - 1, ""), (x + 1, "dead_")):
+            coral = f"minecraft:{prefix}{base}"
+            coral_forms.extend([
+                f"setblock {display_x} 204 14659 {coral}[waterlogged=true]",
+                f"setblock {display_x} 204 14666 {coral}_fan[waterlogged=true]",
+                f"setblock {display_x} 205 14674 {coral}_wall_fan[facing=north,waterlogged=true]",
+            ])
+        for z, waterlogged in ((14706, "false"), (14721, "true")):
+            coral_drying.extend([
+                f"setblock {x} 205 {z + 6} minecraft:smooth_stone",
+                f"setblock {x} 204 {z} minecraft:{base}_block",
+                f"setblock {x} 204 {z + 2} minecraft:{base}[waterlogged={waterlogged}]",
+                f"setblock {x} 204 {z + 4} minecraft:{base}_fan[waterlogged={waterlogged}]",
+                f"setblock {x} 205 {z + 5} minecraft:{base}_wall_fan[facing=north,waterlogged={waterlogged}]",
+            ])
+    for x, z, facing in ((0, 14681, "north"), (1, 14682, "east"),
+                         (0, 14683, "south"), (-1, 14682, "west")):
+        coral_forms.append(
+            f"setblock {x} 205 {z} minecraft:tube_coral_wall_fan[facing={facing},waterlogged=true]"
+        )
+    coral_blocks.append("tp @s .5 203.1 14598.5 0 0")
+    coral_forms.append("tp @s .5 203.4 14646.5 0 4")
+    coral_drying.append("tp @s .5 206.8 14698.8 0 23")
+    phase_3_coral = {
+        "phase_3_coral_enter": [
+            "gamemode spectator @s",
+            "effect give @s minecraft:night_vision 480 0 true",
+            "execute in minecraft:overworld run tp @s .5 218 14617.5",
+        ],
+        "phase_3_coral_blocks": coral_blocks,
+        "phase_3_coral_faces": ["tp @s .5 209.3 14617.2 0 14"],
+        "phase_3_coral_undersides": ["tp @s .5 201.6 14638.8 180 -17"],
+        "phase_3_coral_forms_enter": ["execute in minecraft:overworld run tp @s .5 218 14667.5"],
+        "phase_3_coral_forms": coral_forms,
+        "phase_3_coral_floor_fans": ["tp @s .5 207 14655 0 18"],
+        "phase_3_coral_wall_fans": ["tp @s .5 205.1 14660.4 0 6"],
+        "phase_3_coral_wall_rotations": ["tp @s 4.1 207 14679.1 44 32"],
+        "phase_3_coral_drying_enter": ["execute in minecraft:overworld run tp @s .5 218 14714.5"],
+        "phase_3_coral_drying": coral_drying,
+        "phase_3_coral_water_row": ["tp @s .5 206.8 14717.3 0 29"],
+    }
+    for name, commands in phase_3_coral.items():
+        function.with_name(f"{name}.mcfunction").write_text("\n".join(commands) + "\n", encoding="utf-8")
+
     for value in (0, 1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15):
         write_json(output / "data" / "everforged" / "predicate" / f"light_level_{value}.json", {
             "condition": "minecraft:location_check",

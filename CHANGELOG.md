@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.78.0-dev
+
+- Added all five live and dead coral families, with fitted repeat edges for the solid coral blocks.
+- Added shaped coral plant and fan cutouts for floor and wall placement, with matching silhouettes when they die.
+- Added underwater galleries and side-by-side drying fixtures for all four coral forms.
+
 ## 0.77.0-dev
 
 - Added animated rough prismarine, staggered prismarine bricks and dark prismarine tesserae across blocks, stairs, slabs and walls.

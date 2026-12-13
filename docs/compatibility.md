@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.1 uses resource pack format 34. The archive validato
 
 | Environment | Current evidence |
 | --- | --- |
-| Vanilla 1.21.1, shaders disabled | All three 0.77.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all prismarine cube faces, repeated walls and floors, the colour cycle, three stair and slab families and connected prismarine walls. In Survival a brick slab merged into a double slab, and dark prismarine stairs placed in source water became waterlogged. PBR and Ultimate reached GUI atlas initialization. |
+| Vanilla 1.21.1, shaders disabled | All three 0.78.0-dev ZIPs loaded. Standard was reviewed in Fancy graphics for all live and dead coral cube faces and repeated surfaces, plus the plant, floor fan and wall fan cutouts. Native checks covered all four wall orientations and confirmed that every dry coral form died while the submerged samples stayed alive. PBR and Ultimate reached GUI atlas initialization. |
 | NeoForge, Forge and Fabric | Runtime verification pending |
 | Iris and OptiFine | Material rendering verification pending |
 | Complementary Reimagined, Complementary Unbound, BSL, Kappa, Nostalgia, Arc and AstraLex | Version-specific shader and feature checks pending |
